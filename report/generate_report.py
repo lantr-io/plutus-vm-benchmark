@@ -45,6 +45,7 @@ import csv
 import datetime
 import glob
 import html
+import io
 import json
 import math
 import os
@@ -58,10 +59,28 @@ from html import escape
 
 VM_ORDER = [
     "haskell", "scalus-jit", "scalus-cek", "scalus-js",
-    "aiken", "aiken-wasm", "uplc-turbo",
+    "aiken", "aiken-wasm", "amaru-uplc",
     "plutigo", "blaze-jsc", "blaze-v8",
     "chrysalis", "chrysalis-aot", "julc-java", "plutuz", "llvm-uplc-jit", "uplc-turbo-bc",
 ]
+
+# The image was renamed from uplc-turbo to amaru-uplc. Keep historical result directories and
+# their gate files in the same series as current runs.
+VM_ALIASES = {"uplc-turbo": "amaru-uplc"}
+
+
+def canonical_vm(vm: str) -> str:
+    return VM_ALIASES.get(vm, vm)
+
+
+def canonical_vm_mapping(values: dict) -> dict:
+    """Rename historical VM keys, preferring a current key if both are present."""
+    out = {}
+    for vm, value in values.items():
+        canonical = canonical_vm(vm)
+        if canonical not in out or canonical == vm:
+            out[canonical] = value
+    return out
 
 # The header logo in report/template.html, a file in docs/.
 LOGO = "lantr-logo-dark.png"
@@ -174,7 +193,7 @@ def d3_ranked(present_vms) -> list[str]:
     return [vm for vm in present_vms if vm not in DECODE_CACHED]
 
 VM_LABELS = {
-    "uplc-turbo": "amaru-uplc (Rust)",
+    "amaru-uplc": "amaru-uplc (Rust)",
     "plutigo": "Plutigo (Go)",
     "blaze-jsc": "blaze-plutus (TypeScript / Bun JSC)",
     "blaze-v8": "blaze-plutus (TypeScript / Node V8)",
@@ -202,7 +221,7 @@ VM_FACTS = {
     "scalus-js": {"lang": "Scala.js", "runtime": "Node (V8)", "model": "Interpreter (CEK)"},
     "aiken": {"lang": "Rust", "runtime": "native", "model": "Interpreter (CEK)"},
     "aiken-wasm": {"lang": "Rust → WASM", "runtime": "Node (V8)", "model": "Interpreter (CEK)"},
-    "uplc-turbo": {"lang": "Rust", "runtime": "native", "model": "Interpreter (AST walker)"},
+    "amaru-uplc": {"lang": "Rust", "runtime": "native", "model": "Interpreter (AST walker)"},
     "plutigo": {"lang": "Go", "runtime": "native", "model": "Interpreter (CEK)"},
     "blaze-jsc": {"lang": "TypeScript", "runtime": "Bun (JSC)", "model": "Interpreter (CEK)"},
     "blaze-v8": {"lang": "TypeScript", "runtime": "Node (V8)", "model": "Interpreter (CEK)"},
@@ -246,11 +265,11 @@ VM_SOURCES = {
         "env": "LUCID_UPLC_VERSION", "pattern": r"^(\d+(?:\.\d+)+)", "tag": "0.4.0",
         "version": "@lucid-evolution/uplc {tag}",
         "release": "https://github.com/Anastasia-Labs/lucid-evolution/releases/tag/@lucid-evolution/uplc@{tag}"},
-    "uplc-turbo": {
+    "amaru-uplc": {
         "repo": "https://github.com/pragma-org/amaru", "home": None,
-        "env": "AMARU_UPLC_VERSION", "pattern": r"^(\d+(?:\.\d+)+)", "tag": "0.4.0",
-        "version": "amaru-uplc {tag}", "sha_env": "AMARU_UPLC_SHA",
-        "release": "https://github.com/pragma-org/amaru/tree/{sha}/crates/amaru-uplc"},
+        "env": "AMARU_UPLC_VERSION", "pattern": r"^(\d+(?:\.\d+)+)", "tag": "0.6.0",
+        "version": "amaru-uplc {tag}",
+        "release": "https://crates.io/crates/amaru-uplc/{tag}"},
     "plutigo": {
         "repo": "https://github.com/blinklabs-io/plutigo", "home": None,
         "env": "PLUTIGO_SHA", "pattern": r"#\s*(v\d+(?:\.\d+)+)", "tag": "v0.13.1",
@@ -325,7 +344,7 @@ USED_BY = {
     "aiken-wasm": [
         ("Lucid Evolution", "SDK", "https://github.com/Anastasia-Labs/lucid-evolution",
          "https://github.com/Anastasia-Labs/lucid-evolution/blob/main/packages/lucid/package.json#L63")],
-    "uplc-turbo": [
+    "amaru-uplc": [
         ("Amaru", "node", "https://github.com/pragma-org/amaru",
          "https://github.com/pragma-org/amaru/blob/main/Cargo.toml#L147")],
     "plutigo": [
@@ -352,12 +371,12 @@ def vm_links(env: dict[str, str]) -> dict[str, dict]:
     the .env pin when its pattern matches, else from VM_SOURCES."""
     out = {}
     for vm, s in VM_SOURCES.items():
-        if vm == "uplc-turbo" and "AMARU_UPLC_VERSION" not in env and "UPLC_TURBO_SHA" in env:
-            # Existing result directories keep the original pragma-org/uplc pin in pins.env.
+        # Runs before the rename have UPLC_TURBO_SHA instead of AMARU_UPLC_VERSION. Preserve their
+        # historical source link while exposing it under the canonical VM id.
+        if vm == "amaru-uplc" and not env.get("AMARU_UPLC_VERSION") and env.get("UPLC_TURBO_SHA"):
             s = {
                 "repo": "https://github.com/pragma-org/uplc", "home": None,
-                "env": "UPLC_TURBO_SHA",
-                "pattern": r"#\s*(amaru-uplc-v\d+(?:\.\d+)+)",
+                "env": "UPLC_TURBO_SHA", "pattern": r"#\s*(amaru-uplc-v\d+(?:\.\d+)+)",
                 "tag": "amaru-uplc-v0.4.0", "version": "{tag}",
                 "release": "https://github.com/pragma-org/uplc/releases/tag/{tag}",
             }
@@ -517,7 +536,7 @@ def load_data(run_dir: str):
     data: dict[str, dict[str, int]] = defaultdict(dict)
     with open(unified_path) as f:
         for row in csv.DictReader(f):
-            vm = row["vm"]
+            vm = canonical_vm(row["vm"])
             script = row["script"]
             mean_ns = int(row["mean_ns"])
             data[script][vm] = mean_ns
@@ -542,7 +561,10 @@ def load_gate(run_dir: str) -> dict | None:
         return None
     with open(path) as f:
         gate = json.load(f)
-    return gate if isinstance(gate.get("vms"), dict) else None
+    if not isinstance(gate.get("vms"), dict):
+        return None
+    gate["vms"] = canonical_vm_mapping(gate["vms"])
+    return gate
 
 
 def gate_split(gate: dict | None, vms: list[str]) -> tuple[list[str], dict[str, str]]:
@@ -572,7 +594,7 @@ def load_compile(run_dir: str) -> dict[str, dict[str, int]]:
                 except (KeyError, TypeError, ValueError):
                     continue
                 if ns > 0:
-                    out.setdefault(row["vm"], {})[row["script"]] = ns
+                    out.setdefault(canonical_vm(row["vm"]), {})[row["script"]] = ns
     return out
 
 
@@ -587,7 +609,7 @@ def load_eval(run_dir: str) -> dict[str, dict[str, int]]:
                 except (KeyError, TypeError, ValueError):
                     continue
                 if ns > 0:
-                    out.setdefault(row["vm"], {})[row["script"]] = ns
+                    out.setdefault(canonical_vm(row["vm"]), {})[row["script"]] = ns
     return out
 
 
@@ -611,7 +633,8 @@ def load_drift(run_dir: str) -> dict | None:
 def drift_text(drift: dict | None) -> str:
     if drift is None:
         return ""
-    vm = "Haskell" if drift.get("vm") == "haskell" else drift.get("vm", "?")
+    vm = canonical_vm(drift.get("vm", "?"))
+    vm = "Haskell" if vm == "haskell" else vm
     return (f"Drift ({vm}, end vs start): {drift['percent']:+.1f} % over {len(drift.get('scripts', {}))} "
             f"scripts. The run timed Haskell again at its end; this is the change of its time.")
 
@@ -638,7 +661,7 @@ def load_history(run_dir: str) -> dict:
         data: dict[str, dict[str, int]] = defaultdict(dict)
         with open(unified) as f:
             for row in csv.DictReader(f):
-                data[row["script"]][row["vm"]] = int(row["mean_ns"])
+                data[row["script"]][canonical_vm(row["vm"])] = int(row["mean_ns"])
         vms = sorted({vm for t in data.values() for vm in t})
         shown, _ = gate_split(gate, vms)
         if "haskell" not in shown:
@@ -1022,13 +1045,24 @@ def generate_html(run_dir: str, env_info: str, data, scripts, present_vms, exper
     links = load_vm_links(run_dir)
     vm_list = vm_list_html(vm_list_order(data, scripts, present_vms, experimental, hidden), links, gate,
                            hidden, compile_ns)
-    with open(os.path.join(run_dir, "unified.csv")) as f:
-        lines = f.read().strip().split("\n")
     # An eval-only VM's rows (compiling or decode-cached) leave the CSV: the page gets its times as
     # eval-only (REPORT.eval).
     eval_only = set(compile_ns) | set(DECODE_CACHED)
-    csv_data = "\n".join([lines[0]] + [l for l in lines[1:]
-                                       if l.split(",", 1)[0] in shown and l.split(",", 1)[0] not in eval_only])
+    csv_data = io.StringIO()
+    with open(os.path.join(run_dir, "unified.csv"), newline="") as f:
+        rows = csv.reader(f)
+        writer = csv.writer(csv_data, lineterminator="\n")
+        header = next(rows, None)
+        if header is not None:
+            writer.writerow(header)
+        for row in rows:
+            if not row:
+                continue
+            vm = canonical_vm(row[0])
+            if vm in shown and vm not in eval_only:
+                row[0] = vm
+                writer.writerow(row)
+    csv_data = csv_data.getvalue().rstrip("\n")
 
     report = {
         # The shown VMs in VM_ORDER: a compiling VM has no row in the CSV.
