@@ -121,7 +121,10 @@ jobs:
         run: |
           # Skip a scheduled run when only results/ and the published page (and its sitemap and
           # link-preview image) changed since the last results commit.
-          last=$(git log -1 --format=%H -- results/ || true)
+          # Match the "results: <run>" commit of the finish job, not just any commit under results/:
+          # publish-page's "page: re-render results/<run>" commits also touch results/<run>/index.html,
+          # and taking one as the last run hid the plutigo bump merged before it (2026-12-01 skipped).
+          last=$(git log -1 --format=%H --grep='^results: ' -- results/ || true)
           changed=$(git log --format=%h "${last:+$last..}HEAD" -- . ':!results' ':!docs/index.html' \
             ':!docs/sitemap.xml' ':!docs/og.png' | head -1)
           if [[ "$EVENT" == schedule && "$FORCE" != true && -z "$changed" ]]; then
