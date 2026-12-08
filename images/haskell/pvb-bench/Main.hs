@@ -53,6 +53,10 @@ import UntypedPlutusCore.Evaluation.Machine.Cek qualified as Cek
 
 type Term = UPLC.Term UPLC.NamedDeBruijn UPLC.DefaultUni UPLC.DefaultFun ()
 
+-- | A decoded program: its Plutus Core version and its term. Since plutus 1.71.0.0 evaluateTerm
+-- takes the version (78 scripts are 1.0.0 programs, 11 are 1.1.0), as the ledger passes it.
+type Prog = (UPLC.Version, Term)
+
 -- | Result of one evaluation: status, cpu, mem.
 type Outcome = (String, Integer, Integer)
 
@@ -85,17 +89,17 @@ mainnetContext path = do
       pure ctx
 
 -- | Flat decode, then give every variable a fake name (the term type evaluateTerm takes).
-decode :: FilePath -> BS.ByteString -> Term
+decode :: FilePath -> BS.ByteString -> Prog
 decode file bytes =
   case unflat bytes of
     Left e -> errorWithoutStackTrace ("flat decode failed for " ++ file ++ ": " ++ show e)
     Right (UPLC.UnrestrictedProgram prog) ->
-      UPLC.termMapNames UPLC.fakeNameDeBruijn (UPLC._progTerm prog)
+      (UPLC._progVer prog, UPLC.termMapNames UPLC.fakeNameDeBruijn (UPLC._progTerm prog))
 
-run :: Common.EvaluationContext -> Term -> Cek.CekReport Cek.CountingSt UPLC.NamedDeBruijn UPLC.DefaultUni UPLC.DefaultFun
-run = Common.evaluateTerm Cek.counting Common.vanRossemPV Common.Quiet
+run :: Common.EvaluationContext -> Prog -> Cek.CekReport Cek.CountingSt UPLC.NamedDeBruijn UPLC.DefaultUni UPLC.DefaultFun
+run ctx (ver, term) = Common.evaluateTerm Cek.counting Common.vanRossemPV ver Common.Quiet ctx term
 
-evaluate :: Common.EvaluationContext -> Term -> Outcome
+evaluate :: Common.EvaluationContext -> Prog -> Outcome
 evaluate ctx term =
   case run ctx term of
     Cek.CekReport res (Cek.CountingSt (ExBudget (ExCPU cpu) (ExMemory mem))) _ ->
@@ -112,7 +116,7 @@ decodeAndEvaluate ctx file bytes =
 
 {-| The timed function of the eval group: evaluate a decoded term. Forced like
 'decodeAndEvaluate'. -}
-evaluateDecoded :: Common.EvaluationContext -> Term -> Bool
+evaluateDecoded :: Common.EvaluationContext -> Prog -> Bool
 evaluateDecoded ctx term =
   case run ctx term of
     Cek.CekReport res (Cek.CountingSt budget) _ ->
