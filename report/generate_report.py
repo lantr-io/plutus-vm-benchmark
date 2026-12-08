@@ -222,19 +222,19 @@ _BLAZE_REPO = "https://github.com/butaneprotocol/blaze-cardano"
 VM_SOURCES = {
     "haskell": {
         "repo": "https://github.com/IntersectMBO/plutus", "home": "https://plutus.cardano.intersectmbo.org",
-        "env": "HASKELL_SHA", "pattern": r"release (\d+(?:\.\d+)+)", "tag": "1.70.0.0",
+        "env": "HASKELL_SHA", "pattern": r"release (\d+(?:\.\d+)+)", "tag": "1.71.0.0",
         "release": "https://github.com/IntersectMBO/plutus/releases/tag/{tag}"},
     "scalus-jit": {
         "repo": _SCALUS_REPO, "home": "https://scalus.org",
-        "env": "SCALUS_SHA", "pattern": r"#\s*(v\d+(?:\.\d+)+)", "tag": "v1.4.1",
+        "env": "SCALUS_SHA", "pattern": r"#\s*(v\d+(?:\.\d+)+)", "tag": "v1.5.0",
         "release": _SCALUS_REPO + "/releases/tag/{tag}"},
     "scalus-cek": {
         "repo": _SCALUS_REPO, "home": "https://scalus.org",
-        "env": "SCALUS_VERSION", "pattern": r"^(\d+(?:\.\d+)+)", "tag": "1.4.1", "version": "v{tag}",
+        "env": "SCALUS_VERSION", "pattern": r"^(\d+(?:\.\d+)+)", "tag": "1.5.0", "version": "v{tag}",
         "release": _SCALUS_REPO + "/releases/tag/v{tag}"},
     "scalus-js": {
         "repo": _SCALUS_REPO, "home": "https://scalus.org",
-        "env": "SCALUS_JS_VERSION", "pattern": r"^(\d+(?:\.\d+)+)", "tag": "1.4.1", "version": "scalus {tag} (npm)",
+        "env": "SCALUS_JS_VERSION", "pattern": r"^(\d+(?:\.\d+)+)", "tag": "1.5.0", "version": "scalus {tag} (npm)",
         "release": _SCALUS_REPO + "/releases/tag/v{tag}"},
     "aiken": {
         "repo": "https://github.com/aiken-lang/aiken", "home": "https://aiken-lang.org",
@@ -253,7 +253,7 @@ VM_SOURCES = {
         "release": "https://github.com/pragma-org/amaru/tree/{sha}/crates/amaru-uplc"},
     "plutigo": {
         "repo": "https://github.com/blinklabs-io/plutigo", "home": None,
-        "env": "PLUTIGO_SHA", "pattern": r"#\s*(v\d+(?:\.\d+)+)", "tag": "v0.11.6",
+        "env": "PLUTIGO_SHA", "pattern": r"#\s*(v\d+(?:\.\d+)+)", "tag": "v0.13.1",
         "release": "https://github.com/blinklabs-io/plutigo/releases/tag/{tag}"},
     "blaze-jsc": {
         "repo": _BLAZE_REPO, "home": "https://blaze.butane.dev",

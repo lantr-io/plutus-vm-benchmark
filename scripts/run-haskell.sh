@@ -19,7 +19,7 @@ echo "plutus-core (Haskell / GHC / Criterion)"
 # cardano-node 11.0.1 (97036a6, plutus 1.63.0.0, GHC 9.6.7 from nix/haskell.nix:45) links with
 # -threaded and sets, on x86_64 and aarch64 (cardano-node/cardano-node.cabal:220-226):
 #   -with-rtsopts=-T -I0 -A16m -qg1 -qb1 -N2 --disable-delayed-os-memory-return
-# (unchanged in 11.1.3). pvb-bench is not threaded: the benchmark is one Haskell thread, and the
+# (unchanged in 11.2.1). pvb-bench is not threaded: the benchmark is one Haskell thread, and the
 # Plutus `validation` benchmark is not threaded either. So we use the options that act on a single
 # thread: -A16m (16 MB nursery: fewer minor GCs, the option that changes the timing), -T (RTS
 # statistics, as the node collects them), -I0 (no idle GC) and --disable-delayed-os-memory-return.
