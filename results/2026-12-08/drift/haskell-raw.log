@@ -1,0 +1,53 @@
+RTS options: +RTS -T -I0 -A16m --disable-delayed-os-memory-return -RTS
+--- auction_1-1: process 141
+PlutusV3 cost model parameters: 350
+note: cost model has 350 of 369 parameters; plutus fills the missing ones with maxBound, as on the node
+PVB_LOOP d3 auction_1-1
+benchmarking d3/auction_1-1
+time                 376.0 μs   (373.6 μs .. 377.6 μs)
+                     1.000 R²   (1.000 R² .. 1.000 R²)
+mean                 369.5 μs   (367.9 μs .. 371.3 μs)
+std dev              5.664 μs   (4.874 μs .. 6.690 μs)
+
+--- crowdfunding-success-2: process 147
+PlutusV3 cost model parameters: 350
+note: cost model has 350 of 369 parameters; plutus fills the missing ones with maxBound, as on the node
+PVB_LOOP d3 crowdfunding-success-2
+benchmarking d3/crowdfunding-success-2
+time                 459.3 μs   (454.6 μs .. 463.0 μs)
+                     1.000 R²   (0.999 R² .. 1.000 R²)
+mean                 458.4 μs   (456.5 μs .. 460.2 μs)
+std dev              6.732 μs   (6.040 μs .. 7.698 μs)
+
+--- future-settle-early-1: process 153
+PlutusV3 cost model parameters: 350
+note: cost model has 350 of 369 parameters; plutus fills the missing ones with maxBound, as on the node
+PVB_LOOP d3 future-settle-early-1
+benchmarking d3/future-settle-early-1
+time                 464.0 μs   (459.0 μs .. 467.7 μs)
+                     0.999 R²   (0.999 R² .. 1.000 R²)
+mean                 467.0 μs   (463.9 μs .. 469.9 μs)
+std dev              9.673 μs   (8.216 μs .. 11.62 μs)
+variance introduced by outliers: 12% (moderately inflated)
+
+--- multisig-sm-01: process 159
+PlutusV3 cost model parameters: 350
+note: cost model has 350 of 369 parameters; plutus fills the missing ones with maxBound, as on the node
+PVB_LOOP d3 multisig-sm-01
+benchmarking d3/multisig-sm-01
+time                 987.9 μs   (982.0 μs .. 994.1 μs)
+                     1.000 R²   (1.000 R² .. 1.000 R²)
+mean                 972.3 μs   (967.9 μs .. 977.0 μs)
+std dev              14.66 μs   (12.38 μs .. 18.57 μs)
+
+--- stablecoin_1-2: process 165
+PlutusV3 cost model parameters: 350
+note: cost model has 350 of 369 parameters; plutus fills the missing ones with maxBound, as on the node
+PVB_LOOP d3 stablecoin_1-2
+benchmarking d3/stablecoin_1-2
+time                 355.2 μs   (353.7 μs .. 358.0 μs)
+                     0.999 R²   (0.996 R² .. 1.000 R²)
+mean                 358.1 μs   (355.5 μs .. 365.4 μs)
+std dev              13.12 μs   (4.708 μs .. 26.14 μs)
+variance introduced by outliers: 32% (moderately inflated)
+

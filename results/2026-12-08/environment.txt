@@ -1,0 +1,61 @@
+date: 2026-12-08T17:13:42+00:00
+kernel: Linux 6.18.57
+cpu: AMD EPYC-Milan Processor
+cores: 16
+memory: 61Gi
+cpu flags (selected): hypervisor sse4_2 avx avx2 bmi2 fma sha_ni
+topology: Model name AMD EPYC-Milan Processor; Thread(s) per core 2; Core(s) per socket 8; Socket(s) 1; Hypervisor vendor KVM; Virtualization type full; NUMA node(s) 1
+lscpu mhz: n/a
+cpufreq: none (no cpufreq driver, for example a KVM guest)
+thp: enabled madvise, defrag madvise
+kernel cmdline: BOOT_IMAGE=(hd0,gpt2)//kernels/ipabfanvi3crlh1zf18ss5fzh6lk1glg-linux-6.18.57-bzImage init=/nix/store/1nhkfsbcc9qy7g29vp49w4kxybwmiap0-nixos-system-bench-runner-26.05.20261020.cd4ea8d/init transparent_hugepage=madvise root=fstab loglevel=4 lsm=landlock,yama,bpf
+timers: bench-selfdestruct.timer systemd-tmpfiles-clean.timer
+load avg at start: 0.79 0.30 0.11
+docker: 29.9.1 (linux/amd64)
+docker cpus: 16
+docker memory: 62786 MiB
+docker run flags: --rm --cap-add SYS_NICE --network none
+lanes: 3 (lane0 2,3,4,5; lane1 6,7,8,9; lane2 10,11,12,13; idle cores 14,15)
+parallel: yes (up to 3 VMs at once; haskell and the drift probe run alone on lane0)
+harness: bb5fae69e36c80a8f0038b40586a7ff17bd4df00
+vm order: haskell chrysalis scalus-cek julc-java scalus-jit scalus-js blaze-v8 chrysalis-aot llvm-uplc-jit aiken aiken-wasm uplc-turbo uplc-turbo-bc plutigo plutuz
+bench_quick: 0
+bench_scripts: <all> (89 of 89 scripts)
+bench_loops: d3,eval,check
+bench_timing: normal
+bench_trace: 0
+host cpus: 0,1,14,15
+server qualification: pass, ratio 1.071, attempt 1 of 3, nbg1; rejected: none; haskell geo ratio 1.071 <= 1.15 vs ccx43 reference (harness b0d8a22, 2026-10-22): auction_1-1 1.02, coop-6 1.11, uniswap-1 1.08
+image haskell: ghcr.io/lantr-io/pvb-haskell:c4e84b7bfd9a ghcr.io/lantr-io/pvb-haskell@sha256:f0ee37ea3f84063f50b3b0c07e4b184d9c4c72e8feb3fd112fc3bdc79220821e
+noise haskell: load avg before 0.90 0.43 0.16, steal during run 0.00 % (0 of 1477756 ticks) lane0
+image chrysalis: ghcr.io/lantr-io/pvb-chrysalis:e2b8b3ae047a ghcr.io/lantr-io/pvb-chrysalis@sha256:765e67d6392301a2b977cbc3ed5d3d1481132dfab5c7346294900c8127eb278d
+image scalus-cek: ghcr.io/lantr-io/pvb-scalus-cek:89ca3ef36bf4 ghcr.io/lantr-io/pvb-scalus-cek@sha256:1827017841f7523e87f6ec9c60d8a83ca36eb6d352a178c781c517a13672693a
+image julc-java: ghcr.io/lantr-io/pvb-julc-java:5d99bb6a10a8 ghcr.io/lantr-io/pvb-julc-java@sha256:681c5af463f8c54960935ae618b789ff4e54fcfe57db025775cbd5c75edadeaa
+noise julc-java: load avg before 1.01 1.00 0.73, steal during run 0.00 % (0 of 13205344 ticks) lane2
+image scalus-jit: ghcr.io/lantr-io/pvb-scalus-jit:b439bc95eeef ghcr.io/lantr-io/pvb-scalus-jit@sha256:eb816125bc33cec3e6cb8823ee9ddf2698ab02f4192cd1aa5846bb607676ba10
+noise scalus-cek: load avg before 1.01 1.00 0.73, steal during run 0.00 % (0 of 13296626 ticks) lane1
+image scalus-js: ghcr.io/lantr-io/pvb-scalus-js:8f55659bbe39 ghcr.io/lantr-io/pvb-scalus-js@sha256:59ba04d0cf9804d8804b1379fb14208d7070bbbf7316e210b40af797c18a2aa5
+noise scalus-js: load avg before 3.44 3.29 3.24, steal during run 0.00 % (0 of 6461342 ticks) lane1
+image blaze-v8: ghcr.io/lantr-io/pvb-blaze-v8:c743ca940f93 ghcr.io/lantr-io/pvb-blaze-v8@sha256:3ba639f3d830d8e94d4d89eb945f38fdd382a7503352ed5882e2eec7c2925b84
+noise chrysalis: load avg before 1.01 1.00 0.73, steal during run 0.00 % (0 of 21654655 ticks) lane0
+image chrysalis-aot: ghcr.io/lantr-io/pvb-chrysalis-aot:0b6b2579dcee ghcr.io/lantr-io/pvb-chrysalis-aot@sha256:5ddb9793c4e53f6b32bf6c3a8b9e6d4ade92efc0cc9bfedfd38634c76d5cbe4d
+noise scalus-jit: load avg before 3.35 3.22 3.21, steal during run 0.00 % (0 of 8838675 ticks) lane2
+image llvm-uplc-jit: ghcr.io/lantr-io/pvb-llvm-uplc-jit:4f3d33826b1d ghcr.io/lantr-io/pvb-llvm-uplc-jit@sha256:af55d767e44000db5ce5848545fe8f4833b0aac7b65dde84cdbbaa23cfc4b3ba
+noise llvm-uplc-jit: load avg before 3.09 3.23 3.36, steal during run 0.00 % (0 of 3702570 ticks) lane2
+image aiken: ghcr.io/lantr-io/pvb-aiken:553af555815c ghcr.io/lantr-io/pvb-aiken@sha256:b1328c3825f56f452b1f7de6b156b45729d56979ab8afb122e9223fad02a5660
+noise blaze-v8: load avg before 3.62 3.50 3.53, steal during run 0.00 % (0 of 6188631 ticks) lane1
+image aiken-wasm: ghcr.io/lantr-io/pvb-aiken-wasm:0770cbcc5dd3 ghcr.io/lantr-io/pvb-aiken-wasm@sha256:8251a1aae91e85e8add5850bff0be3ad6bab70c681f38e22b721b019a4ea86df
+noise chrysalis-aot: load avg before 3.43 3.35 3.43, steal during run 0.00 % (0 of 5277299 ticks) lane0
+image uplc-turbo: ghcr.io/lantr-io/pvb-uplc-turbo:c621f09f097e ghcr.io/lantr-io/pvb-uplc-turbo@sha256:83c2af47530f4dccd69d10ed4cbc16aaf05b0385b26b3e8126061f3e89befea4
+noise aiken: load avg before 3.10 3.07 3.02, steal during run 0.00 % (0 of 2998113 ticks) lane2
+image uplc-turbo-bc: ghcr.io/lantr-io/pvb-uplc-turbo-bc:04b6cc170f17 ghcr.io/lantr-io/pvb-uplc-turbo-bc@sha256:97678a9fa315fd3b9c935237f85ac0dbf551d6a1b3b8f4f7cfaad876448e6133
+noise aiken-wasm: load avg before 3.01 3.04 3.01, steal during run 0.00 % (0 of 3038122 ticks) lane1
+image plutigo: ghcr.io/lantr-io/pvb-plutigo:ced91052d4e1 ghcr.io/lantr-io/pvb-plutigo@sha256:3a0de587b083366688830ae25cfa1c2c6b0c2336f5505953c552f79a04c2d0e3
+noise uplc-turbo: load avg before 3.00 3.02 3.00, steal during run 0.00 % (0 of 3029996 ticks) lane0
+image plutuz: ghcr.io/lantr-io/pvb-plutuz:78e70bdbc120 ghcr.io/lantr-io/pvb-plutuz@sha256:3f145d66b434529cc15320f0081ee9c12b177c5bd9eceb1a141f44ce6da8d1af
+noise plutigo: load avg before 3.16 3.19 3.10, steal during run 0.00 % (0 of 1703037 ticks) lane1
+noise plutuz: load avg before 3.51 3.22 3.12, steal during run 0.00 % (0 of 1428563 ticks) lane0
+noise uplc-turbo-bc: load avg before 3.25 3.17 3.09, steal during run 0.00 % (0 of 2912814 ticks) lane2
+steal during the whole run: 0.00 % (0 of 33266600 ticks)
+load avg at end: 1.38 1.75 2.39
+drift (haskell, end vs start): -2.0 % over 5 scripts

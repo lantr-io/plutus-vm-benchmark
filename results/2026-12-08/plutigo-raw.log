@@ -1,0 +1,890 @@
+--- auction_1-1: process 123
+PVB_LOOP d3 auction_1-1
+goos: linux
+goarch: amd64
+pkg: github.com/blinklabs-io/plutigo/tests
+cpu: AMD EPYC-Milan Processor
+BenchmarkPvbFlatFiles/auction_1-1-4         	   41030	    142265 ns/op	     369 B/op	      14 allocs/op
+PVB_LOOP eval auction_1-1
+BenchmarkPvbEval/auction_1-1-4              	   60342	     92369 ns/op	      62 B/op	       3 allocs/op
+PASS
+--- auction_1-2: process 134
+PVB_LOOP d3 auction_1-2
+goos: linux
+goarch: amd64
+pkg: github.com/blinklabs-io/plutigo/tests
+cpu: AMD EPYC-Milan Processor
+BenchmarkPvbFlatFiles/auction_1-2-4         	   12960	    463019 ns/op	    2475 B/op	      52 allocs/op
+PVB_LOOP eval auction_1-2
+BenchmarkPvbEval/auction_1-2-4              	   18630	    325793 ns/op	    1902 B/op	      19 allocs/op
+PASS
+--- auction_1-3: process 145
+PVB_LOOP d3 auction_1-3
+goos: linux
+goarch: amd64
+pkg: github.com/blinklabs-io/plutigo/tests
+cpu: AMD EPYC-Milan Processor
+BenchmarkPvbFlatFiles/auction_1-3-4         	   13088	    456579 ns/op	    1514 B/op	      36 allocs/op
+PVB_LOOP eval auction_1-3
+BenchmarkPvbEval/auction_1-3-4              	   18699	    319229 ns/op	    1005 B/op	       4 allocs/op
+PASS
+--- auction_1-4: process 156
+PVB_LOOP d3 auction_1-4
+goos: linux
+goarch: amd64
+pkg: github.com/blinklabs-io/plutigo/tests
+cpu: AMD EPYC-Milan Processor
+BenchmarkPvbFlatFiles/auction_1-4-4         	   36424	    166007 ns/op	     499 B/op	      16 allocs/op
+PVB_LOOP eval auction_1-4
+BenchmarkPvbEval/auction_1-4-4              	   53515	    112585 ns/op	      63 B/op	       3 allocs/op
+PASS
+--- auction_2-1: process 167
+PVB_LOOP d3 auction_2-1
+goos: linux
+goarch: amd64
+pkg: github.com/blinklabs-io/plutigo/tests
+cpu: AMD EPYC-Milan Processor
+BenchmarkPvbFlatFiles/auction_2-1-4         	   41584	    142161 ns/op	     368 B/op	      14 allocs/op
+PVB_LOOP eval auction_2-1
+BenchmarkPvbEval/auction_2-1-4              	   66584	     91017 ns/op	      62 B/op	       3 allocs/op
+PASS
+--- auction_2-2: process 178
+PVB_LOOP d3 auction_2-2
+goos: linux
+goarch: amd64
+pkg: github.com/blinklabs-io/plutigo/tests
+cpu: AMD EPYC-Milan Processor
+BenchmarkPvbFlatFiles/auction_2-2-4         	   12820	    471719 ns/op	    2476 B/op	      52 allocs/op
+PVB_LOOP eval auction_2-2
+BenchmarkPvbEval/auction_2-2-4              	   18417	    328999 ns/op	    1902 B/op	      19 allocs/op
+PASS
+--- auction_2-3: process 189
+PVB_LOOP d3 auction_2-3
+goos: linux
+goarch: amd64
+pkg: github.com/blinklabs-io/plutigo/tests
+cpu: AMD EPYC-Milan Processor
+BenchmarkPvbFlatFiles/auction_2-3-4         	   10791	    554470 ns/op	    2592 B/op	      53 allocs/op
+PVB_LOOP eval auction_2-3
+BenchmarkPvbEval/auction_2-3-4              	   14325	    423330 ns/op	    1943 B/op	      19 allocs/op
+PASS
+--- auction_2-4: process 201
+PVB_LOOP d3 auction_2-4
+goos: linux
+goarch: amd64
+pkg: github.com/blinklabs-io/plutigo/tests
+cpu: AMD EPYC-Milan Processor
+BenchmarkPvbFlatFiles/auction_2-4-4         	   13180	    455637 ns/op	    1513 B/op	      36 allocs/op
+PVB_LOOP eval auction_2-4
+BenchmarkPvbEval/auction_2-4-4              	   18781	    325151 ns/op	    1005 B/op	       4 allocs/op
+PASS
+--- auction_2-5: process 212
+PVB_LOOP d3 auction_2-5
+goos: linux
+goarch: amd64
+pkg: github.com/blinklabs-io/plutigo/tests
+cpu: AMD EPYC-Milan Processor
+BenchmarkPvbFlatFiles/auction_2-5-4         	   36514	    165958 ns/op	     497 B/op	      16 allocs/op
+PVB_LOOP eval auction_2-5
+BenchmarkPvbEval/auction_2-5-4              	   53916	    111710 ns/op	      63 B/op	       3 allocs/op
+PASS
+--- coop-1: process 223
+PVB_LOOP d3 coop-1
+goos: linux
+goarch: amd64
+pkg: github.com/blinklabs-io/plutigo/tests
+cpu: AMD EPYC-Milan Processor
+BenchmarkPvbFlatFiles/coop-1-4         	   38138	    159689 ns/op	    3855 B/op	      56 allocs/op
+PVB_LOOP eval coop-1
+BenchmarkPvbEval/coop-1-4              	   50922	    116475 ns/op	    1449 B/op	       4 allocs/op
+PASS
+--- coop-2: process 234
+PVB_LOOP d3 coop-2
+goos: linux
+goarch: amd64
+pkg: github.com/blinklabs-io/plutigo/tests
+cpu: AMD EPYC-Milan Processor
+BenchmarkPvbFlatFiles/coop-2-4         	   10000	    528083 ns/op	   21754 B/op	     293 allocs/op
+PVB_LOOP eval coop-2
+BenchmarkPvbEval/coop-2-4              	   14536	    403104 ns/op	   11257 B/op	     197 allocs/op
+PASS
+--- coop-3: process 246
+PVB_LOOP d3 coop-3
+goos: linux
+goarch: amd64
+pkg: github.com/blinklabs-io/plutigo/tests
+cpu: AMD EPYC-Milan Processor
+BenchmarkPvbFlatFiles/coop-3-4         	    4886	   1221990 ns/op	    9384 B/op	      97 allocs/op
+PVB_LOOP eval coop-3
+BenchmarkPvbEval/coop-3-4              	    5390	   1109269 ns/op	    2267 B/op	       4 allocs/op
+PASS
+--- coop-4: process 257
+PVB_LOOP d3 coop-4
+goos: linux
+goarch: amd64
+pkg: github.com/blinklabs-io/plutigo/tests
+cpu: AMD EPYC-Milan Processor
+BenchmarkPvbFlatFiles/coop-4-4         	   10000	    597562 ns/op	   14350 B/op	     192 allocs/op
+PVB_LOOP eval coop-4
+BenchmarkPvbEval/coop-4-4              	   13198	    453258 ns/op	    4286 B/op	      82 allocs/op
+PASS
+--- coop-5: process 268
+PVB_LOOP d3 coop-5
+goos: linux
+goarch: amd64
+pkg: github.com/blinklabs-io/plutigo/tests
+cpu: AMD EPYC-Milan Processor
+BenchmarkPvbFlatFiles/coop-5-4         	   19744	    303044 ns/op	    5284 B/op	      85 allocs/op
+PVB_LOOP eval coop-5
+BenchmarkPvbEval/coop-5-4              	   30118	    200266 ns/op	    1463 B/op	       4 allocs/op
+PASS
+--- coop-6: process 279
+PVB_LOOP d3 coop-6
+goos: linux
+goarch: amd64
+pkg: github.com/blinklabs-io/plutigo/tests
+cpu: AMD EPYC-Milan Processor
+BenchmarkPvbFlatFiles/coop-6-4         	   13038	    465977 ns/op	   21343 B/op	     284 allocs/op
+PVB_LOOP eval coop-6
+BenchmarkPvbEval/coop-6-4              	   17053	    356892 ns/op	   11243 B/op	     197 allocs/op
+PASS
+--- coop-7: process 290
+PVB_LOOP d3 coop-7
+goos: linux
+goarch: amd64
+pkg: github.com/blinklabs-io/plutigo/tests
+cpu: AMD EPYC-Milan Processor
+BenchmarkPvbFlatFiles/coop-7-4         	   26071	    224618 ns/op	    7521 B/op	      79 allocs/op
+PVB_LOOP eval coop-7
+BenchmarkPvbEval/coop-7-4              	   36326	    161452 ns/op	    2608 B/op	       5 allocs/op
+PASS
+--- crowdfunding-success-1: process 301
+PVB_LOOP d3 crowdfunding-success-1
+goos: linux
+goarch: amd64
+pkg: github.com/blinklabs-io/plutigo/tests
+cpu: AMD EPYC-Milan Processor
+BenchmarkPvbFlatFiles/crowdfunding-success-1-4         	   34839	    170006 ns/op	     360 B/op	       9 allocs/op
+PVB_LOOP eval crowdfunding-success-1
+BenchmarkPvbEval/crowdfunding-success-1-4              	   55345	    106970 ns/op	      63 B/op	       3 allocs/op
+PASS
+--- crowdfunding-success-2: process 312
+PVB_LOOP d3 crowdfunding-success-2
+goos: linux
+goarch: amd64
+pkg: github.com/blinklabs-io/plutigo/tests
+cpu: AMD EPYC-Milan Processor
+BenchmarkPvbFlatFiles/crowdfunding-success-2-4         	   35462	    170846 ns/op	     362 B/op	       9 allocs/op
+PVB_LOOP eval crowdfunding-success-2
+BenchmarkPvbEval/crowdfunding-success-2-4              	   56654	    107390 ns/op	      63 B/op	       3 allocs/op
+PASS
+--- crowdfunding-success-3: process 323
+PVB_LOOP d3 crowdfunding-success-3
+goos: linux
+goarch: amd64
+pkg: github.com/blinklabs-io/plutigo/tests
+cpu: AMD EPYC-Milan Processor
+BenchmarkPvbFlatFiles/crowdfunding-success-3-4         	   35604	    168803 ns/op	     362 B/op	       9 allocs/op
+PVB_LOOP eval crowdfunding-success-3
+BenchmarkPvbEval/crowdfunding-success-3-4              	   56404	    106385 ns/op	      63 B/op	       3 allocs/op
+PASS
+--- currency-1: process 334
+PVB_LOOP d3 currency-1
+goos: linux
+goarch: amd64
+pkg: github.com/blinklabs-io/plutigo/tests
+cpu: AMD EPYC-Milan Processor
+BenchmarkPvbFlatFiles/currency-1-4         	   31419	    188711 ns/op	     185 B/op	      11 allocs/op
+PVB_LOOP eval currency-1
+BenchmarkPvbEval/currency-1-4              	   47198	    127766 ns/op	      67 B/op	       3 allocs/op
+PASS
+--- escrow-redeem_1-1: process 345
+PVB_LOOP d3 escrow-redeem_1-1
+goos: linux
+goarch: amd64
+pkg: github.com/blinklabs-io/plutigo/tests
+cpu: AMD EPYC-Milan Processor
+BenchmarkPvbFlatFiles/escrow-redeem_1-1-4         	   23433	    255071 ns/op	     472 B/op	      15 allocs/op
+PVB_LOOP eval escrow-redeem_1-1
+BenchmarkPvbEval/escrow-redeem_1-1-4              	   35119	    170419 ns/op	      72 B/op	       3 allocs/op
+PASS
+--- escrow-redeem_1-2: process 356
+PVB_LOOP d3 escrow-redeem_1-2
+goos: linux
+goarch: amd64
+pkg: github.com/blinklabs-io/plutigo/tests
+cpu: AMD EPYC-Milan Processor
+BenchmarkPvbFlatFiles/escrow-redeem_1-2-4         	   23553	    254494 ns/op	     472 B/op	      15 allocs/op
+PVB_LOOP eval escrow-redeem_1-2
+BenchmarkPvbEval/escrow-redeem_1-2-4              	   35168	    170530 ns/op	      72 B/op	       3 allocs/op
+PASS
+--- escrow-redeem_2-1: process 367
+PVB_LOOP d3 escrow-redeem_2-1
+goos: linux
+goarch: amd64
+pkg: github.com/blinklabs-io/plutigo/tests
+cpu: AMD EPYC-Milan Processor
+BenchmarkPvbFlatFiles/escrow-redeem_2-1-4         	   21325	    282235 ns/op	     545 B/op	      16 allocs/op
+PVB_LOOP eval escrow-redeem_2-1
+BenchmarkPvbEval/escrow-redeem_2-1-4              	   30106	    200050 ns/op	      79 B/op	       3 allocs/op
+PASS
+--- escrow-redeem_2-2: process 378
+PVB_LOOP d3 escrow-redeem_2-2
+goos: linux
+goarch: amd64
+pkg: github.com/blinklabs-io/plutigo/tests
+cpu: AMD EPYC-Milan Processor
+BenchmarkPvbFlatFiles/escrow-redeem_2-2-4         	   21177	    284664 ns/op	     533 B/op	      16 allocs/op
+PVB_LOOP eval escrow-redeem_2-2
+BenchmarkPvbEval/escrow-redeem_2-2-4              	   30182	    197866 ns/op	      79 B/op	       3 allocs/op
+PASS
+--- escrow-redeem_2-3: process 389
+PVB_LOOP d3 escrow-redeem_2-3
+goos: linux
+goarch: amd64
+pkg: github.com/blinklabs-io/plutigo/tests
+cpu: AMD EPYC-Milan Processor
+BenchmarkPvbFlatFiles/escrow-redeem_2-3-4         	   21393	    282882 ns/op	     533 B/op	      16 allocs/op
+PVB_LOOP eval escrow-redeem_2-3
+BenchmarkPvbEval/escrow-redeem_2-3-4              	   30837	    194741 ns/op	      78 B/op	       3 allocs/op
+PASS
+--- escrow-refund-1: process 400
+PVB_LOOP d3 escrow-refund-1
+goos: linux
+goarch: amd64
+pkg: github.com/blinklabs-io/plutigo/tests
+cpu: AMD EPYC-Milan Processor
+BenchmarkPvbFlatFiles/escrow-refund-1-4         	   35641	    169728 ns/op	     264 B/op	      12 allocs/op
+PVB_LOOP eval escrow-refund-1
+BenchmarkPvbEval/escrow-refund-1-4              	   65490	     91578 ns/op	      62 B/op	       3 allocs/op
+PASS
+--- future-increase-margin-1: process 411
+PVB_LOOP d3 future-increase-margin-1
+goos: linux
+goarch: amd64
+pkg: github.com/blinklabs-io/plutigo/tests
+cpu: AMD EPYC-Milan Processor
+BenchmarkPvbFlatFiles/future-increase-margin-1-4         	   31904	    186332 ns/op	     185 B/op	      11 allocs/op
+PVB_LOOP eval future-increase-margin-1
+BenchmarkPvbEval/future-increase-margin-1-4              	   46940	    125818 ns/op	      67 B/op	       3 allocs/op
+PASS
+--- future-increase-margin-2: process 422
+PVB_LOOP d3 future-increase-margin-2
+goos: linux
+goarch: amd64
+pkg: github.com/blinklabs-io/plutigo/tests
+cpu: AMD EPYC-Milan Processor
+BenchmarkPvbFlatFiles/future-increase-margin-2-4         	   17348	    343611 ns/op	     819 B/op	      20 allocs/op
+PVB_LOOP eval future-increase-margin-2
+BenchmarkPvbEval/future-increase-margin-2-4              	   23684	    254738 ns/op	      91 B/op	       3 allocs/op
+PASS
+--- future-increase-margin-3: process 433
+PVB_LOOP d3 future-increase-margin-3
+goos: linux
+goarch: amd64
+pkg: github.com/blinklabs-io/plutigo/tests
+cpu: AMD EPYC-Milan Processor
+BenchmarkPvbFlatFiles/future-increase-margin-3-4         	   16770	    354503 ns/op	     807 B/op	      20 allocs/op
+PVB_LOOP eval future-increase-margin-3
+BenchmarkPvbEval/future-increase-margin-3-4              	   23305	    256359 ns/op	      92 B/op	       3 allocs/op
+PASS
+--- future-increase-margin-4: process 444
+PVB_LOOP d3 future-increase-margin-4
+goos: linux
+goarch: amd64
+pkg: github.com/blinklabs-io/plutigo/tests
+cpu: AMD EPYC-Milan Processor
+BenchmarkPvbFlatFiles/future-increase-margin-4-4         	   13478	    444623 ns/op	    5547 B/op	     100 allocs/op
+PVB_LOOP eval future-increase-margin-4
+BenchmarkPvbEval/future-increase-margin-4-4              	   21284	    281894 ns/op	    5291 B/op	      71 allocs/op
+PASS
+--- future-increase-margin-5: process 455
+PVB_LOOP d3 future-increase-margin-5
+goos: linux
+goarch: amd64
+pkg: github.com/blinklabs-io/plutigo/tests
+cpu: AMD EPYC-Milan Processor
+BenchmarkPvbFlatFiles/future-increase-margin-5-4         	   10000	    564950 ns/op	    1679 B/op	      42 allocs/op
+PVB_LOOP eval future-increase-margin-5
+BenchmarkPvbEval/future-increase-margin-5-4              	   15148	    395322 ns/op	    1204 B/op	      10 allocs/op
+PASS
+--- future-pay-out-1: process 466
+PVB_LOOP d3 future-pay-out-1
+goos: linux
+goarch: amd64
+pkg: github.com/blinklabs-io/plutigo/tests
+cpu: AMD EPYC-Milan Processor
+BenchmarkPvbFlatFiles/future-pay-out-1-4         	   32234	    186352 ns/op	     185 B/op	      11 allocs/op
+PVB_LOOP eval future-pay-out-1
+BenchmarkPvbEval/future-pay-out-1-4              	   48201	    124780 ns/op	      67 B/op	       3 allocs/op
+PASS
+--- future-pay-out-2: process 477
+PVB_LOOP d3 future-pay-out-2
+goos: linux
+goarch: amd64
+pkg: github.com/blinklabs-io/plutigo/tests
+cpu: AMD EPYC-Milan Processor
+BenchmarkPvbFlatFiles/future-pay-out-2-4         	   17457	    343392 ns/op	     819 B/op	      20 allocs/op
+PVB_LOOP eval future-pay-out-2
+BenchmarkPvbEval/future-pay-out-2-4              	   22941	    256121 ns/op	      93 B/op	       3 allocs/op
+PASS
+--- future-pay-out-3: process 488
+PVB_LOOP d3 future-pay-out-3
+goos: linux
+goarch: amd64
+pkg: github.com/blinklabs-io/plutigo/tests
+cpu: AMD EPYC-Milan Processor
+BenchmarkPvbFlatFiles/future-pay-out-3-4         	   17306	    346242 ns/op	     819 B/op	      20 allocs/op
+PVB_LOOP eval future-pay-out-3
+BenchmarkPvbEval/future-pay-out-3-4              	   23794	    253127 ns/op	      91 B/op	       3 allocs/op
+PASS
+--- future-pay-out-4: process 499
+PVB_LOOP d3 future-pay-out-4
+goos: linux
+goarch: amd64
+pkg: github.com/blinklabs-io/plutigo/tests
+cpu: AMD EPYC-Milan Processor
+BenchmarkPvbFlatFiles/future-pay-out-4-4         	   10447	    575291 ns/op	    1673 B/op	      42 allocs/op
+PVB_LOOP eval future-pay-out-4
+BenchmarkPvbEval/future-pay-out-4-4              	   14854	    400569 ns/op	    1206 B/op	      10 allocs/op
+PASS
+--- future-settle-early-1: process 510
+PVB_LOOP d3 future-settle-early-1
+goos: linux
+goarch: amd64
+pkg: github.com/blinklabs-io/plutigo/tests
+cpu: AMD EPYC-Milan Processor
+BenchmarkPvbFlatFiles/future-settle-early-1-4         	   32370	    185532 ns/op	     180 B/op	      11 allocs/op
+PVB_LOOP eval future-settle-early-1
+BenchmarkPvbEval/future-settle-early-1-4              	   48642	    124255 ns/op	      67 B/op	       3 allocs/op
+PASS
+--- future-settle-early-2: process 521
+PVB_LOOP d3 future-settle-early-2
+goos: linux
+goarch: amd64
+pkg: github.com/blinklabs-io/plutigo/tests
+cpu: AMD EPYC-Milan Processor
+BenchmarkPvbFlatFiles/future-settle-early-2-4         	   17432	    343684 ns/op	     819 B/op	      20 allocs/op
+PVB_LOOP eval future-settle-early-2
+BenchmarkPvbEval/future-settle-early-2-4              	   23602	    254148 ns/op	      92 B/op	       3 allocs/op
+PASS
+--- future-settle-early-3: process 532
+PVB_LOOP d3 future-settle-early-3
+goos: linux
+goarch: amd64
+pkg: github.com/blinklabs-io/plutigo/tests
+cpu: AMD EPYC-Milan Processor
+BenchmarkPvbFlatFiles/future-settle-early-3-4         	   17286	    346060 ns/op	     819 B/op	      20 allocs/op
+PVB_LOOP eval future-settle-early-3
+BenchmarkPvbEval/future-settle-early-3-4              	   23568	    253136 ns/op	      92 B/op	       3 allocs/op
+PASS
+--- future-settle-early-4: process 543
+PVB_LOOP d3 future-settle-early-4
+goos: linux
+goarch: amd64
+pkg: github.com/blinklabs-io/plutigo/tests
+cpu: AMD EPYC-Milan Processor
+BenchmarkPvbFlatFiles/future-settle-early-4-4         	   12864	    466156 ns/op	    1482 B/op	      39 allocs/op
+PVB_LOOP eval future-settle-early-4
+BenchmarkPvbEval/future-settle-early-4-4              	   19500	    304830 ns/op	    1094 B/op	       8 allocs/op
+PASS
+--- game-sm-success_1-1: process 554
+PVB_LOOP d3 game-sm-success_1-1
+goos: linux
+goarch: amd64
+pkg: github.com/blinklabs-io/plutigo/tests
+cpu: AMD EPYC-Milan Processor
+BenchmarkPvbFlatFiles/game-sm-success_1-1-4         	   17696	    338647 ns/op	    2270 B/op	      51 allocs/op
+PVB_LOOP eval game-sm-success_1-1
+BenchmarkPvbEval/game-sm-success_1-1-4              	   28610	    208032 ns/op	    1708 B/op	      18 allocs/op
+PASS
+--- game-sm-success_1-2: process 565
+PVB_LOOP d3 game-sm-success_1-2
+goos: linux
+goarch: amd64
+pkg: github.com/blinklabs-io/plutigo/tests
+cpu: AMD EPYC-Milan Processor
+BenchmarkPvbFlatFiles/game-sm-success_1-2-4         	   42369	    142929 ns/op	     486 B/op	      11 allocs/op
+PVB_LOOP eval game-sm-success_1-2
+BenchmarkPvbEval/game-sm-success_1-2-4              	   61384	     97727 ns/op	      62 B/op	       3 allocs/op
+PASS
+--- game-sm-success_1-3: process 576
+PVB_LOOP d3 game-sm-success_1-3
+goos: linux
+goarch: amd64
+pkg: github.com/blinklabs-io/plutigo/tests
+cpu: AMD EPYC-Milan Processor
+BenchmarkPvbFlatFiles/game-sm-success_1-3-4         	   13016	    460343 ns/op	    2583 B/op	      57 allocs/op
+PVB_LOOP eval game-sm-success_1-3
+BenchmarkPvbEval/game-sm-success_1-3-4              	   18495	    320644 ns/op	    1813 B/op	      21 allocs/op
+PASS
+--- game-sm-success_1-4: process 587
+PVB_LOOP d3 game-sm-success_1-4
+goos: linux
+goarch: amd64
+pkg: github.com/blinklabs-io/plutigo/tests
+cpu: AMD EPYC-Milan Processor
+BenchmarkPvbFlatFiles/game-sm-success_1-4-4         	   37410	    159994 ns/op	     614 B/op	      13 allocs/op
+PVB_LOOP eval game-sm-success_1-4
+BenchmarkPvbEval/game-sm-success_1-4-4              	   54280	    110310 ns/op	      63 B/op	       3 allocs/op
+PASS
+--- game-sm-success_2-1: process 598
+PVB_LOOP d3 game-sm-success_2-1
+goos: linux
+goarch: amd64
+pkg: github.com/blinklabs-io/plutigo/tests
+cpu: AMD EPYC-Milan Processor
+BenchmarkPvbFlatFiles/game-sm-success_2-1-4         	   17612	    339512 ns/op	    2271 B/op	      51 allocs/op
+PVB_LOOP eval game-sm-success_2-1
+BenchmarkPvbEval/game-sm-success_2-1-4              	   28417	    208321 ns/op	    1708 B/op	      18 allocs/op
+PASS
+--- game-sm-success_2-2: process 609
+PVB_LOOP d3 game-sm-success_2-2
+goos: linux
+goarch: amd64
+pkg: github.com/blinklabs-io/plutigo/tests
+cpu: AMD EPYC-Milan Processor
+BenchmarkPvbFlatFiles/game-sm-success_2-2-4         	   41008	    144481 ns/op	     486 B/op	      11 allocs/op
+PVB_LOOP eval game-sm-success_2-2
+BenchmarkPvbEval/game-sm-success_2-2-4              	   62096	     96795 ns/op	      62 B/op	       3 allocs/op
+PASS
+--- game-sm-success_2-3: process 620
+PVB_LOOP d3 game-sm-success_2-3
+goos: linux
+goarch: amd64
+pkg: github.com/blinklabs-io/plutigo/tests
+cpu: AMD EPYC-Milan Processor
+BenchmarkPvbFlatFiles/game-sm-success_2-3-4         	   12999	    464047 ns/op	    2583 B/op	      57 allocs/op
+PVB_LOOP eval game-sm-success_2-3
+BenchmarkPvbEval/game-sm-success_2-3-4              	   18700	    322564 ns/op	    1812 B/op	      21 allocs/op
+PASS
+--- game-sm-success_2-4: process 631
+PVB_LOOP d3 game-sm-success_2-4
+goos: linux
+goarch: amd64
+pkg: github.com/blinklabs-io/plutigo/tests
+cpu: AMD EPYC-Milan Processor
+BenchmarkPvbFlatFiles/game-sm-success_2-4-4         	   37324	    158918 ns/op	     617 B/op	      13 allocs/op
+PVB_LOOP eval game-sm-success_2-4
+BenchmarkPvbEval/game-sm-success_2-4-4              	   54038	    110280 ns/op	      63 B/op	       3 allocs/op
+PASS
+--- game-sm-success_2-5: process 642
+PVB_LOOP d3 game-sm-success_2-5
+goos: linux
+goarch: amd64
+pkg: github.com/blinklabs-io/plutigo/tests
+cpu: AMD EPYC-Milan Processor
+BenchmarkPvbFlatFiles/game-sm-success_2-5-4         	   12921	    462144 ns/op	    2583 B/op	      57 allocs/op
+PVB_LOOP eval game-sm-success_2-5
+BenchmarkPvbEval/game-sm-success_2-5-4              	   18901	    315757 ns/op	    1812 B/op	      21 allocs/op
+PASS
+--- game-sm-success_2-6: process 653
+PVB_LOOP d3 game-sm-success_2-6
+goos: linux
+goarch: amd64
+pkg: github.com/blinklabs-io/plutigo/tests
+cpu: AMD EPYC-Milan Processor
+BenchmarkPvbFlatFiles/game-sm-success_2-6-4         	   37635	    158657 ns/op	     616 B/op	      13 allocs/op
+PVB_LOOP eval game-sm-success_2-6
+BenchmarkPvbEval/game-sm-success_2-6-4              	   53785	    111964 ns/op	      63 B/op	       3 allocs/op
+PASS
+--- guardrail-sorted-large: process 664
+PVB_LOOP d3 guardrail-sorted-large
+goos: linux
+goarch: amd64
+pkg: github.com/blinklabs-io/plutigo/tests
+cpu: AMD EPYC-Milan Processor
+BenchmarkPvbFlatFiles/guardrail-sorted-large-4         	   10000	    697449 ns/op	   80188 B/op	      15 allocs/op
+PVB_LOOP eval guardrail-sorted-large
+BenchmarkPvbEval/guardrail-sorted-large-4              	   20332	    289908 ns/op	   21069 B/op	       6 allocs/op
+PASS
+--- guardrail-sorted-small: process 676
+PVB_LOOP d3 guardrail-sorted-small
+goos: linux
+goarch: amd64
+pkg: github.com/blinklabs-io/plutigo/tests
+cpu: AMD EPYC-Milan Processor
+BenchmarkPvbFlatFiles/guardrail-sorted-small-4         	   73938	     78697 ns/op	    1223 B/op	       6 allocs/op
+PVB_LOOP eval guardrail-sorted-small
+BenchmarkPvbEval/guardrail-sorted-small-4              	  116343	     47122 ns/op	     931 B/op	       3 allocs/op
+PASS
+--- guardrail-unsorted-large: process 687
+PVB_LOOP d3 guardrail-unsorted-large
+goos: linux
+goarch: amd64
+pkg: github.com/blinklabs-io/plutigo/tests
+cpu: AMD EPYC-Milan Processor
+BenchmarkPvbFlatFiles/guardrail-unsorted-large-4         	    8502	    796452 ns/op	   80199 B/op	      15 allocs/op
+PVB_LOOP eval guardrail-unsorted-large
+BenchmarkPvbEval/guardrail-unsorted-large-4              	   15253	    389872 ns/op	   21099 B/op	       6 allocs/op
+PASS
+--- guardrail-unsorted-small: process 699
+PVB_LOOP d3 guardrail-unsorted-small
+goos: linux
+goarch: amd64
+pkg: github.com/blinklabs-io/plutigo/tests
+cpu: AMD EPYC-Milan Processor
+BenchmarkPvbFlatFiles/guardrail-unsorted-small-4         	   79722	     76975 ns/op	    1222 B/op	       6 allocs/op
+PVB_LOOP eval guardrail-unsorted-small
+BenchmarkPvbEval/guardrail-unsorted-small-4              	  125950	     45654 ns/op	     931 B/op	       3 allocs/op
+PASS
+--- multisig-sm-01: process 710
+PVB_LOOP d3 multisig-sm-01
+goos: linux
+goarch: amd64
+pkg: github.com/blinklabs-io/plutigo/tests
+cpu: AMD EPYC-Milan Processor
+BenchmarkPvbFlatFiles/multisig-sm-01-4         	   16142	    369967 ns/op	    4139 B/op	      79 allocs/op
+PVB_LOOP eval multisig-sm-01
+BenchmarkPvbEval/multisig-sm-01-4              	   25954	    228532 ns/op	    3827 B/op	      50 allocs/op
+PASS
+--- multisig-sm-02: process 721
+PVB_LOOP d3 multisig-sm-02
+goos: linux
+goarch: amd64
+pkg: github.com/blinklabs-io/plutigo/tests
+cpu: AMD EPYC-Milan Processor
+BenchmarkPvbFlatFiles/multisig-sm-02-4         	   16268	    369473 ns/op	    4546 B/op	      85 allocs/op
+PVB_LOOP eval multisig-sm-02
+BenchmarkPvbEval/multisig-sm-02-4              	   27235	    224042 ns/op	    4169 B/op	      55 allocs/op
+PASS
+--- multisig-sm-03: process 732
+PVB_LOOP d3 multisig-sm-03
+goos: linux
+goarch: amd64
+pkg: github.com/blinklabs-io/plutigo/tests
+cpu: AMD EPYC-Milan Processor
+BenchmarkPvbFlatFiles/multisig-sm-03-4         	   16015	    372360 ns/op	    4715 B/op	      88 allocs/op
+PVB_LOOP eval multisig-sm-03
+BenchmarkPvbEval/multisig-sm-03-4              	   25798	    231501 ns/op	    4290 B/op	      57 allocs/op
+PASS
+--- multisig-sm-04: process 743
+PVB_LOOP d3 multisig-sm-04
+goos: linux
+goarch: amd64
+pkg: github.com/blinklabs-io/plutigo/tests
+cpu: AMD EPYC-Milan Processor
+BenchmarkPvbFlatFiles/multisig-sm-04-4         	   16137	    369407 ns/op	    4914 B/op	      91 allocs/op
+PVB_LOOP eval multisig-sm-04
+BenchmarkPvbEval/multisig-sm-04-4              	   26944	    223004 ns/op	    4409 B/op	      59 allocs/op
+PASS
+--- multisig-sm-05: process 754
+PVB_LOOP d3 multisig-sm-05
+goos: linux
+goarch: amd64
+pkg: github.com/blinklabs-io/plutigo/tests
+cpu: AMD EPYC-Milan Processor
+BenchmarkPvbFlatFiles/multisig-sm-05-4         	   13912	    431258 ns/op	    1492 B/op	      37 allocs/op
+PVB_LOOP eval multisig-sm-05
+BenchmarkPvbEval/multisig-sm-05-4              	   20367	    292803 ns/op	    1075 B/op	       6 allocs/op
+PASS
+--- multisig-sm-06: process 765
+PVB_LOOP d3 multisig-sm-06
+goos: linux
+goarch: amd64
+pkg: github.com/blinklabs-io/plutigo/tests
+cpu: AMD EPYC-Milan Processor
+BenchmarkPvbFlatFiles/multisig-sm-06-4         	   16057	    370610 ns/op	    4140 B/op	      79 allocs/op
+PVB_LOOP eval multisig-sm-06
+BenchmarkPvbEval/multisig-sm-06-4              	   25861	    227290 ns/op	    3827 B/op	      50 allocs/op
+PASS
+--- multisig-sm-07: process 777
+PVB_LOOP d3 multisig-sm-07
+goos: linux
+goarch: amd64
+pkg: github.com/blinklabs-io/plutigo/tests
+cpu: AMD EPYC-Milan Processor
+BenchmarkPvbFlatFiles/multisig-sm-07-4         	   16302	    367025 ns/op	    4546 B/op	      85 allocs/op
+PVB_LOOP eval multisig-sm-07
+BenchmarkPvbEval/multisig-sm-07-4              	   27045	    222845 ns/op	    4169 B/op	      55 allocs/op
+PASS
+--- multisig-sm-08: process 788
+PVB_LOOP d3 multisig-sm-08
+goos: linux
+goarch: amd64
+pkg: github.com/blinklabs-io/plutigo/tests
+cpu: AMD EPYC-Milan Processor
+BenchmarkPvbFlatFiles/multisig-sm-08-4         	   16454	    370936 ns/op	    4714 B/op	      88 allocs/op
+PVB_LOOP eval multisig-sm-08
+BenchmarkPvbEval/multisig-sm-08-4              	   27112	    226186 ns/op	    4289 B/op	      57 allocs/op
+PASS
+--- multisig-sm-09: process 799
+PVB_LOOP d3 multisig-sm-09
+goos: linux
+goarch: amd64
+pkg: github.com/blinklabs-io/plutigo/tests
+cpu: AMD EPYC-Milan Processor
+BenchmarkPvbFlatFiles/multisig-sm-09-4         	   16270	    368961 ns/op	    4914 B/op	      91 allocs/op
+PVB_LOOP eval multisig-sm-09
+BenchmarkPvbEval/multisig-sm-09-4              	   26233	    226042 ns/op	    4410 B/op	      59 allocs/op
+PASS
+--- multisig-sm-10: process 810
+PVB_LOOP d3 multisig-sm-10
+goos: linux
+goarch: amd64
+pkg: github.com/blinklabs-io/plutigo/tests
+cpu: AMD EPYC-Milan Processor
+BenchmarkPvbFlatFiles/multisig-sm-10-4         	   13790	    434260 ns/op	    1516 B/op	      37 allocs/op
+PVB_LOOP eval multisig-sm-10
+BenchmarkPvbEval/multisig-sm-10-4              	   20085	    295057 ns/op	    1075 B/op	       6 allocs/op
+PASS
+--- ping-pong-1: process 821
+PVB_LOOP d3 ping-pong-1
+goos: linux
+goarch: amd64
+pkg: github.com/blinklabs-io/plutigo/tests
+cpu: AMD EPYC-Milan Processor
+BenchmarkPvbFlatFiles/ping-pong-1-4         	   19569	    302376 ns/op	    1289 B/op	      35 allocs/op
+PVB_LOOP eval ping-pong-1
+BenchmarkPvbEval/ping-pong-1-4              	   33313	    178880 ns/op	    1057 B/op	       7 allocs/op
+PASS
+--- ping-pong-2: process 832
+PVB_LOOP d3 ping-pong-2
+goos: linux
+goarch: amd64
+pkg: github.com/blinklabs-io/plutigo/tests
+cpu: AMD EPYC-Milan Processor
+BenchmarkPvbFlatFiles/ping-pong-2-4         	   19884	    301729 ns/op	    1274 B/op	      34 allocs/op
+PVB_LOOP eval ping-pong-2
+BenchmarkPvbEval/ping-pong-2-4              	   32799	    183684 ns/op	    1049 B/op	       6 allocs/op
+PASS
+--- ping-pong_2-1: process 843
+PVB_LOOP d3 ping-pong_2-1
+goos: linux
+goarch: amd64
+pkg: github.com/blinklabs-io/plutigo/tests
+cpu: AMD EPYC-Milan Processor
+BenchmarkPvbFlatFiles/ping-pong_2-1-4         	   24849	    242021 ns/op	    1124 B/op	      31 allocs/op
+PVB_LOOP eval ping-pong_2-1
+BenchmarkPvbEval/ping-pong_2-1-4              	   48237	    124666 ns/op	     960 B/op	       4 allocs/op
+PASS
+--- prism-1: process 854
+PVB_LOOP d3 prism-1
+goos: linux
+goarch: amd64
+pkg: github.com/blinklabs-io/plutigo/tests
+cpu: AMD EPYC-Milan Processor
+BenchmarkPvbFlatFiles/prism-1-4         	   48228	    124860 ns/op	     228 B/op	       7 allocs/op
+PVB_LOOP eval prism-1
+BenchmarkPvbEval/prism-1-4              	   72045	     83542 ns/op	      61 B/op	       3 allocs/op
+PASS
+--- prism-2: process 865
+PVB_LOOP d3 prism-2
+goos: linux
+goarch: amd64
+pkg: github.com/blinklabs-io/plutigo/tests
+cpu: AMD EPYC-Milan Processor
+BenchmarkPvbFlatFiles/prism-2-4         	   16776	    353358 ns/op	    1668 B/op	      40 allocs/op
+PVB_LOOP eval prism-2
+BenchmarkPvbEval/prism-2-4              	   27842	    216826 ns/op	    1057 B/op	       6 allocs/op
+PASS
+--- prism-3: process 876
+PVB_LOOP d3 prism-3
+goos: linux
+goarch: amd64
+pkg: github.com/blinklabs-io/plutigo/tests
+cpu: AMD EPYC-Milan Processor
+BenchmarkPvbFlatFiles/prism-3-4         	   25012	    239543 ns/op	     624 B/op	      13 allocs/op
+PVB_LOOP eval prism-3
+BenchmarkPvbEval/prism-3-4              	   33014	    177055 ns/op	      73 B/op	       3 allocs/op
+PASS
+--- pubkey-1: process 887
+PVB_LOOP d3 pubkey-1
+goos: linux
+goarch: amd64
+pkg: github.com/blinklabs-io/plutigo/tests
+cpu: AMD EPYC-Milan Processor
+BenchmarkPvbFlatFiles/pubkey-1-4         	   50790	    117543 ns/op	     163 B/op	       6 allocs/op
+PVB_LOOP eval pubkey-1
+BenchmarkPvbEval/pubkey-1-4              	   76734	     74490 ns/op	      61 B/op	       3 allocs/op
+PASS
+--- stablecoin_1-1: process 898
+PVB_LOOP d3 stablecoin_1-1
+goos: linux
+goarch: amd64
+pkg: github.com/blinklabs-io/plutigo/tests
+cpu: AMD EPYC-Milan Processor
+BenchmarkPvbFlatFiles/stablecoin_1-1-4         	    9013	    668655 ns/op	    4029 B/op	      85 allocs/op
+PVB_LOOP eval stablecoin_1-1
+BenchmarkPvbEval/stablecoin_1-1-4              	   13098	    455936 ns/op	    3289 B/op	      47 allocs/op
+PASS
+--- stablecoin_1-2: process 909
+PVB_LOOP d3 stablecoin_1-2
+goos: linux
+goarch: amd64
+pkg: github.com/blinklabs-io/plutigo/tests
+cpu: AMD EPYC-Milan Processor
+BenchmarkPvbFlatFiles/stablecoin_1-2-4         	   42499	    141146 ns/op	     484 B/op	      11 allocs/op
+PVB_LOOP eval stablecoin_1-2
+BenchmarkPvbEval/stablecoin_1-2-4              	   63055	     95796 ns/op	      62 B/op	       3 allocs/op
+PASS
+--- stablecoin_1-3: process 920
+PVB_LOOP d3 stablecoin_1-3
+goos: linux
+goarch: amd64
+pkg: github.com/blinklabs-io/plutigo/tests
+cpu: AMD EPYC-Milan Processor
+BenchmarkPvbFlatFiles/stablecoin_1-3-4         	    8188	    721280 ns/op	    4020 B/op	      85 allocs/op
+PVB_LOOP eval stablecoin_1-3
+BenchmarkPvbEval/stablecoin_1-3-4              	   10000	    517283 ns/op	    3334 B/op	      47 allocs/op
+PASS
+--- stablecoin_1-4: process 931
+PVB_LOOP d3 stablecoin_1-4
+goos: linux
+goarch: amd64
+pkg: github.com/blinklabs-io/plutigo/tests
+cpu: AMD EPYC-Milan Processor
+BenchmarkPvbFlatFiles/stablecoin_1-4-4         	   41065	    146390 ns/op	     551 B/op	      12 allocs/op
+PVB_LOOP eval stablecoin_1-4
+BenchmarkPvbEval/stablecoin_1-4-4              	   60508	     99732 ns/op	      62 B/op	       3 allocs/op
+PASS
+--- stablecoin_1-5: process 942
+PVB_LOOP d3 stablecoin_1-5
+goos: linux
+goarch: amd64
+pkg: github.com/blinklabs-io/plutigo/tests
+cpu: AMD EPYC-Milan Processor
+BenchmarkPvbFlatFiles/stablecoin_1-5-4         	    7017	    854680 ns/op	    4342 B/op	      88 allocs/op
+PVB_LOOP eval stablecoin_1-5
+BenchmarkPvbEval/stablecoin_1-5-4              	    8016	    665012 ns/op	    3407 B/op	      47 allocs/op
+PASS
+--- stablecoin_1-6: process 953
+PVB_LOOP d3 stablecoin_1-6
+goos: linux
+goarch: amd64
+pkg: github.com/blinklabs-io/plutigo/tests
+cpu: AMD EPYC-Milan Processor
+BenchmarkPvbFlatFiles/stablecoin_1-6-4         	   35598	    170022 ns/op	     745 B/op	      15 allocs/op
+PVB_LOOP eval stablecoin_1-6
+BenchmarkPvbEval/stablecoin_1-6-4              	   49035	    120302 ns/op	      64 B/op	       3 allocs/op
+PASS
+--- stablecoin_2-1: process 964
+PVB_LOOP d3 stablecoin_2-1
+goos: linux
+goarch: amd64
+pkg: github.com/blinklabs-io/plutigo/tests
+cpu: AMD EPYC-Milan Processor
+BenchmarkPvbFlatFiles/stablecoin_2-1-4         	    8917	    664194 ns/op	    4030 B/op	      85 allocs/op
+PVB_LOOP eval stablecoin_2-1
+BenchmarkPvbEval/stablecoin_2-1-4              	   13557	    443733 ns/op	    3286 B/op	      47 allocs/op
+PASS
+--- stablecoin_2-2: process 975
+PVB_LOOP d3 stablecoin_2-2
+goos: linux
+goarch: amd64
+pkg: github.com/blinklabs-io/plutigo/tests
+cpu: AMD EPYC-Milan Processor
+BenchmarkPvbFlatFiles/stablecoin_2-2-4         	   42788	    140038 ns/op	     486 B/op	      11 allocs/op
+PVB_LOOP eval stablecoin_2-2
+BenchmarkPvbEval/stablecoin_2-2-4              	   59782	     96485 ns/op	      62 B/op	       3 allocs/op
+PASS
+--- stablecoin_2-3: process 986
+PVB_LOOP d3 stablecoin_2-3
+goos: linux
+goarch: amd64
+pkg: github.com/blinklabs-io/plutigo/tests
+cpu: AMD EPYC-Milan Processor
+BenchmarkPvbFlatFiles/stablecoin_2-3-4         	    8239	    725344 ns/op	    4069 B/op	      85 allocs/op
+PVB_LOOP eval stablecoin_2-3
+BenchmarkPvbEval/stablecoin_2-3-4              	   11574	    515538 ns/op	    3317 B/op	      47 allocs/op
+PASS
+--- stablecoin_2-4: process 997
+PVB_LOOP d3 stablecoin_2-4
+goos: linux
+goarch: amd64
+pkg: github.com/blinklabs-io/plutigo/tests
+cpu: AMD EPYC-Milan Processor
+BenchmarkPvbFlatFiles/stablecoin_2-4-4         	   40359	    152001 ns/op	     549 B/op	      12 allocs/op
+PVB_LOOP eval stablecoin_2-4
+BenchmarkPvbEval/stablecoin_2-4-4              	   58047	    101653 ns/op	      62 B/op	       3 allocs/op
+PASS
+--- token-account-1: process 1008
+PVB_LOOP d3 token-account-1
+goos: linux
+goarch: amd64
+pkg: github.com/blinklabs-io/plutigo/tests
+cpu: AMD EPYC-Milan Processor
+BenchmarkPvbFlatFiles/token-account-1-4         	   37593	    158623 ns/op	     178 B/op	      11 allocs/op
+PVB_LOOP eval token-account-1
+BenchmarkPvbEval/token-account-1-4              	   60579	     98991 ns/op	      62 B/op	       3 allocs/op
+PASS
+--- token-account-2: process 1019
+PVB_LOOP d3 token-account-2
+goos: linux
+goarch: amd64
+pkg: github.com/blinklabs-io/plutigo/tests
+cpu: AMD EPYC-Milan Processor
+BenchmarkPvbFlatFiles/token-account-2-4         	   27013	    222529 ns/op	     436 B/op	      10 allocs/op
+PVB_LOOP eval token-account-2
+BenchmarkPvbEval/token-account-2-4              	   36642	    161917 ns/op	      71 B/op	       3 allocs/op
+PASS
+--- uniswap-1: process 1030
+PVB_LOOP d3 uniswap-1
+goos: linux
+goarch: amd64
+pkg: github.com/blinklabs-io/plutigo/tests
+cpu: AMD EPYC-Milan Processor
+BenchmarkPvbFlatFiles/uniswap-1-4         	   23196	    259808 ns/op	     138 B/op	      10 allocs/op
+PVB_LOOP eval uniswap-1
+BenchmarkPvbEval/uniswap-1-4              	   30166	    197934 ns/op	      80 B/op	       3 allocs/op
+PASS
+--- uniswap-2: process 1041
+PVB_LOOP d3 uniswap-2
+goos: linux
+goarch: amd64
+pkg: github.com/blinklabs-io/plutigo/tests
+cpu: AMD EPYC-Milan Processor
+BenchmarkPvbFlatFiles/uniswap-2-4         	   34282	    174501 ns/op	     242 B/op	      12 allocs/op
+PVB_LOOP eval uniswap-2
+BenchmarkPvbEval/uniswap-2-4              	   53617	    113175 ns/op	      65 B/op	       3 allocs/op
+PASS
+--- uniswap-3: process 1052
+PVB_LOOP d3 uniswap-3
+goos: linux
+goarch: amd64
+pkg: github.com/blinklabs-io/plutigo/tests
+cpu: AMD EPYC-Milan Processor
+BenchmarkPvbFlatFiles/uniswap-3-4         	    5112	   1078006 ns/op	   12122 B/op	     237 allocs/op
+PVB_LOOP eval uniswap-3
+BenchmarkPvbEval/uniswap-3-4              	    6697	    883493 ns/op	    9653 B/op	     177 allocs/op
+PASS
+--- uniswap-4: process 1063
+PVB_LOOP d3 uniswap-4
+goos: linux
+goarch: amd64
+pkg: github.com/blinklabs-io/plutigo/tests
+cpu: AMD EPYC-Milan Processor
+BenchmarkPvbFlatFiles/uniswap-4-4         	   27744	    213233 ns/op	    1130 B/op	      24 allocs/op
+PVB_LOOP eval uniswap-4
+BenchmarkPvbEval/uniswap-4-4              	   38100	    155880 ns/op	      72 B/op	       3 allocs/op
+PASS
+--- uniswap-5: process 1074
+PVB_LOOP d3 uniswap-5
+goos: linux
+goarch: amd64
+pkg: github.com/blinklabs-io/plutigo/tests
+cpu: AMD EPYC-Milan Processor
+BenchmarkPvbFlatFiles/uniswap-5-4         	    6934	    757788 ns/op	    4799 B/op	     124 allocs/op
+PVB_LOOP eval uniswap-5
+BenchmarkPvbEval/uniswap-5-4              	    9068	    571690 ns/op	    2590 B/op	      67 allocs/op
+PASS
+--- uniswap-6: process 1085
+PVB_LOOP d3 uniswap-6
+goos: linux
+goarch: amd64
+pkg: github.com/blinklabs-io/plutigo/tests
+cpu: AMD EPYC-Milan Processor
+BenchmarkPvbFlatFiles/uniswap-6-4         	   29347	    204275 ns/op	     995 B/op	      22 allocs/op
+PVB_LOOP eval uniswap-6
+BenchmarkPvbEval/uniswap-6-4              	   39952	    148254 ns/op	      70 B/op	       3 allocs/op
+PASS
+--- vesting-1: process 1096
+PVB_LOOP d3 vesting-1
+goos: linux
+goarch: amd64
+pkg: github.com/blinklabs-io/plutigo/tests
+cpu: AMD EPYC-Milan Processor
+BenchmarkPvbFlatFiles/vesting-1-4         	   22938	    257861 ns/op	     254 B/op	       8 allocs/op
+PVB_LOOP eval vesting-1
+BenchmarkPvbEval/vesting-1-4              	   34542	    173671 ns/op	      73 B/op	       3 allocs/op
+PASS

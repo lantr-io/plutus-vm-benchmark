@@ -1,0 +1,357 @@
+--- auction_1-1: process 120
+auction_1-1: compile 5577.822 ms
+auction_1-1: median 44.167 us, 109050 iterations
+--- auction_1-2: process 123
+auction_1-2: compile 16835.945 ms
+auction_1-2: median 192.580 us, 25470 iterations
+--- auction_1-3: process 126
+auction_1-3: compile 16334.337 ms
+auction_1-3: median 191.048 us, 25797 iterations
+--- auction_1-4: process 129
+auction_1-4: compile 5636.493 ms
+auction_1-4: median 56.155 us, 86866 iterations
+--- auction_2-1: process 132
+auction_2-1: compile 5668.174 ms
+auction_2-1: median 42.824 us, 113428 iterations
+--- auction_2-2: process 135
+auction_2-2: compile 16449.373 ms
+auction_2-2: median 190.697 us, 25747 iterations
+--- auction_2-3: process 138
+auction_2-3: compile 16683.151 ms
+auction_2-3: median 252.159 us, 19680 iterations
+--- auction_2-4: process 141
+auction_2-4: compile 16634.522 ms
+auction_2-4: median 191.378 us, 25746 iterations
+--- auction_2-5: process 144
+auction_2-5: compile 5583.094 ms
+auction_2-5: median 56.365 us, 86542 iterations
+--- coop-1: process 147
+coop-1: compile 1517.142 ms
+coop-1: median 62.284 us, 78526 iterations
+--- coop-2: process 150
+coop-2: compile 4076.155 ms
+coop-2: median 208.143 us, 23567 iterations
+--- coop-3: process 153
+coop-3: compile 4075.878 ms
+coop-3: median 749.118 us, 6654 iterations
+--- coop-4: process 156
+coop-4: compile 4677.782 ms
+coop-4: median 280.272 us, 17784 iterations
+--- coop-5: process 159
+coop-5: compile 4501.339 ms
+coop-5: median 113.791 us, 42972 iterations
+--- coop-6: process 162
+coop-6: compile 1592.050 ms
+coop-6: median 188.333 us, 26011 iterations
+--- coop-7: process 165
+coop-7: compile 1603.793 ms
+coop-7: median 86.840 us, 55868 iterations
+--- crowdfunding-success-1: process 168
+crowdfunding-success-1: compile 6127.357 ms
+crowdfunding-success-1: median 55.704 us, 87760 iterations
+--- crowdfunding-success-2: process 171
+crowdfunding-success-2: compile 6138.139 ms
+crowdfunding-success-2: median 53.460 us, 90694 iterations
+--- crowdfunding-success-3: process 174
+crowdfunding-success-3: compile 6463.778 ms
+crowdfunding-success-3: median 52.519 us, 92383 iterations
+--- currency-1: process 177
+currency-1: compile 6383.827 ms
+currency-1: median 65.278 us, 73561 iterations
+--- escrow-redeem_1-1: process 180
+escrow-redeem_1-1: compile 8527.229 ms
+escrow-redeem_1-1: median 90.396 us, 53776 iterations
+--- escrow-redeem_1-2: process 183
+escrow-redeem_1-2: compile 8755.201 ms
+escrow-redeem_1-2: median 93.812 us, 51733 iterations
+--- escrow-redeem_2-1: process 186
+escrow-redeem_2-1: compile 9198.975 ms
+escrow-redeem_2-1: median 113.080 us, 42627 iterations
+--- escrow-redeem_2-2: process 189
+escrow-redeem_2-2: compile 8903.647 ms
+escrow-redeem_2-2: median 113.219 us, 43195 iterations
+--- escrow-redeem_2-3: process 192
+escrow-redeem_2-3: compile 8720.879 ms
+escrow-redeem_2-3: median 113.271 us, 43059 iterations
+--- escrow-refund-1: process 195
+escrow-refund-1: compile 8595.300 ms
+escrow-refund-1: median 37.095 us, 131659 iterations
+--- future-increase-margin-1: process 198
+future-increase-margin-1: compile 6306.985 ms
+future-increase-margin-1: median 66.231 us, 73325 iterations
+--- future-increase-margin-2: process 201
+future-increase-margin-2: compile 8640.687 ms
+future-increase-margin-2: median 154.011 us, 31690 iterations
+--- future-increase-margin-3: process 204
+future-increase-margin-3: compile 8703.655 ms
+future-increase-margin-3: median 151.839 us, 32081 iterations
+--- future-increase-margin-4: process 207
+future-increase-margin-4: compile 19960.228 ms
+future-increase-margin-4: median 148.043 us, 32886 iterations
+--- future-increase-margin-5: process 210
+future-increase-margin-5: compile 20894.627 ms
+future-increase-margin-5: median 288.215 us, 17232 iterations
+--- future-pay-out-1: process 213
+future-pay-out-1: compile 6465.681 ms
+future-pay-out-1: median 64.547 us, 75514 iterations
+--- future-pay-out-2: process 216
+future-pay-out-2: compile 8791.437 ms
+future-pay-out-2: median 152.630 us, 31995 iterations
+--- future-pay-out-3: process 219
+future-pay-out-3: compile 8647.342 ms
+future-pay-out-3: median 152.911 us, 31826 iterations
+--- future-pay-out-4: process 222
+future-pay-out-4: compile 19918.422 ms
+future-pay-out-4: median 291.649 us, 17126 iterations
+--- future-settle-early-1: process 225
+future-settle-early-1: compile 6565.249 ms
+future-settle-early-1: median 65.217 us, 74424 iterations
+--- future-settle-early-2: process 228
+future-settle-early-2: compile 8978.698 ms
+future-settle-early-2: median 153.210 us, 32032 iterations
+--- future-settle-early-3: process 231
+future-settle-early-3: compile 8931.213 ms
+future-settle-early-3: median 153.029 us, 31831 iterations
+--- future-settle-early-4: process 234
+future-settle-early-4: compile 20091.705 ms
+future-settle-early-4: median 211.879 us, 23097 iterations
+--- game-sm-success_1-1: process 237
+game-sm-success_1-1: compile 15183.182 ms
+game-sm-success_1-1: median 109.494 us, 44376 iterations
+--- game-sm-success_1-2: process 240
+game-sm-success_1-2: compile 4383.170 ms
+game-sm-success_1-2: median 48.523 us, 100618 iterations
+--- game-sm-success_1-3: process 243
+game-sm-success_1-3: compile 15728.610 ms
+game-sm-success_1-3: median 188.965 us, 26043 iterations
+--- game-sm-success_1-4: process 246
+game-sm-success_1-4: compile 4343.576 ms
+game-sm-success_1-4: median 57.025 us, 85779 iterations
+--- game-sm-success_2-1: process 249
+game-sm-success_2-1: compile 15819.183 ms
+game-sm-success_2-1: median 108.684 us, 44877 iterations
+--- game-sm-success_2-2: process 252
+game-sm-success_2-2: compile 4449.582 ms
+game-sm-success_2-2: median 49.945 us, 97759 iterations
+--- game-sm-success_2-3: process 255
+game-sm-success_2-3: compile 15639.713 ms
+game-sm-success_2-3: median 189.745 us, 25976 iterations
+--- game-sm-success_2-4: process 258
+game-sm-success_2-4: compile 4524.760 ms
+game-sm-success_2-4: median 56.535 us, 86172 iterations
+--- game-sm-success_2-5: process 261
+game-sm-success_2-5: compile 15787.710 ms
+game-sm-success_2-5: median 188.033 us, 26079 iterations
+--- game-sm-success_2-6: process 264
+game-sm-success_2-6: compile 4355.194 ms
+game-sm-success_2-6: median 56.706 us, 85956 iterations
+--- guardrail-sorted-large: process 267
+guardrail-sorted-large: compile 1662.427 ms
+guardrail-sorted-large: median 236.245 us, 20965 iterations
+--- guardrail-sorted-small: process 270
+guardrail-sorted-small: compile 1680.295 ms
+guardrail-sorted-small: median 17.287 us, 280120 iterations
+--- guardrail-unsorted-large: process 273
+guardrail-unsorted-large: compile 1638.904 ms
+guardrail-unsorted-large: median 301.384 us, 16616 iterations
+--- guardrail-unsorted-small: process 276
+guardrail-unsorted-small: compile 1653.685 ms
+guardrail-unsorted-small: median 16.425 us, 296875 iterations
+--- multisig-sm-01: process 279
+multisig-sm-01: compile 17253.194 ms
+multisig-sm-01: median 115.354 us, 41838 iterations
+--- multisig-sm-02: process 282
+multisig-sm-02: compile 17253.192 ms
+multisig-sm-02: median 111.879 us, 43501 iterations
+--- multisig-sm-03: process 285
+multisig-sm-03: compile 17634.973 ms
+multisig-sm-03: median 113.440 us, 42950 iterations
+--- multisig-sm-04: process 288
+multisig-sm-04: compile 17500.807 ms
+multisig-sm-04: median 116.805 us, 41753 iterations
+--- multisig-sm-05: process 291
+multisig-sm-05: compile 17373.666 ms
+multisig-sm-05: median 167.482 us, 29204 iterations
+--- multisig-sm-06: process 294
+multisig-sm-06: compile 17214.769 ms
+multisig-sm-06: median 113.782 us, 42780 iterations
+--- multisig-sm-07: process 297
+multisig-sm-07: compile 17765.219 ms
+multisig-sm-07: median 112.148 us, 43387 iterations
+--- multisig-sm-08: process 300
+multisig-sm-08: compile 18170.983 ms
+multisig-sm-08: median 115.564 us, 42289 iterations
+--- multisig-sm-09: process 303
+multisig-sm-09: compile 18028.240 ms
+multisig-sm-09: median 110.817 us, 43801 iterations
+--- multisig-sm-10: process 306
+multisig-sm-10: compile 17995.897 ms
+multisig-sm-10: median 167.512 us, 29178 iterations
+--- ping-pong-1: process 309
+ping-pong-1: compile 14657.761 ms
+ping-pong-1: median 92.460 us, 52192 iterations
+--- ping-pong-2: process 312
+ping-pong-2: compile 14503.752 ms
+ping-pong-2: median 91.537 us, 53307 iterations
+--- ping-pong_2-1: process 315
+ping-pong_2-1: compile 14335.375 ms
+ping-pong_2-1: median 54.281 us, 89625 iterations
+--- prism-1: process 318
+prism-1: compile 3802.015 ms
+prism-1: median 39.669 us, 122562 iterations
+--- prism-2: process 321
+prism-2: compile 15517.207 ms
+prism-2: median 117.786 us, 41334 iterations
+--- prism-3: process 324
+prism-3: compile 6517.290 ms
+prism-3: median 99.680 us, 48820 iterations
+--- pubkey-1: process 327
+pubkey-1: compile 4426.640 ms
+pubkey-1: median 33.941 us, 143427 iterations
+--- stablecoin_1-1: process 330
+stablecoin_1-1: compile 24427.228 ms
+stablecoin_1-1: median 326.271 us, 15068 iterations
+--- stablecoin_1-2: process 333
+stablecoin_1-2: compile 4229.557 ms
+stablecoin_1-2: median 47.872 us, 101739 iterations
+--- stablecoin_1-3: process 336
+stablecoin_1-3: compile 24091.597 ms
+stablecoin_1-3: median 345.340 us, 14187 iterations
+--- stablecoin_1-4: process 339
+stablecoin_1-4: compile 4220.949 ms
+stablecoin_1-4: median 51.117 us, 95313 iterations
+--- stablecoin_1-5: process 342
+stablecoin_1-5: compile 24649.887 ms
+stablecoin_1-5: median 420.102 us, 11767 iterations
+--- stablecoin_1-6: process 345
+stablecoin_1-6: compile 4433.473 ms
+stablecoin_1-6: median 65.518 us, 74149 iterations
+--- stablecoin_2-1: process 348
+stablecoin_2-1: compile 24705.953 ms
+stablecoin_2-1: median 329.607 us, 14935 iterations
+--- stablecoin_2-2: process 351
+stablecoin_2-2: compile 4544.140 ms
+stablecoin_2-2: median 50.365 us, 96726 iterations
+--- stablecoin_2-3: process 354
+stablecoin_2-3: compile 25947.491 ms
+stablecoin_2-3: median 349.435 us, 14128 iterations
+--- stablecoin_2-4: process 357
+stablecoin_2-4: compile 4579.166 ms
+stablecoin_2-4: median 52.909 us, 87317 iterations
+--- token-account-1: process 360
+token-account-1: compile 6634.601 ms
+token-account-1: median 47.141 us, 103074 iterations
+--- token-account-2: process 363
+token-account-2: compile 5664.995 ms
+token-account-2: median 92.900 us, 52468 iterations
+--- uniswap-1: process 366
+uniswap-1: compile 6395.580 ms
+uniswap-1: median 115.554 us, 42128 iterations
+--- uniswap-2: process 369
+uniswap-2: compile 6337.499 ms
+uniswap-2: median 57.226 us, 85529 iterations
+--- uniswap-3: process 372
+uniswap-3: compile 17009.325 ms
+uniswap-3: median 445.490 us, 11179 iterations
+--- uniswap-4: process 375
+uniswap-4: compile 4641.791 ms
+uniswap-4: median 82.614 us, 58992 iterations
+--- uniswap-5: process 378
+uniswap-5: compile 16956.028 ms
+uniswap-5: median 300.652 us, 16541 iterations
+--- uniswap-6: process 381
+uniswap-6: compile 4686.671 ms
+uniswap-6: median 82.884 us, 58785 iterations
+--- vesting-1: process 384
+vesting-1: compile 8851.248 ms
+vesting-1: median 95.735 us, 50657 iterations
+=== check
+auction_1-1: ok cpu=185243960 mem=831092
+auction_1-2: ok cpu=628192291 mem=3455036
+auction_1-3: ok cpu=634004628 mem=3463550
+auction_1-4: ok cpu=239873979 mem=1053348
+auction_2-1: ok cpu=185243960 mem=831092
+auction_2-2: ok cpu=628192291 mem=3455036
+auction_2-3: ok cpu=829358119 mem=4603050
+auction_2-4: ok cpu=634004628 mem=3463550
+auction_2-5: ok cpu=239873979 mem=1053348
+coop-1: ok cpu=261690778 mem=1002314
+coop-2: ok cpu=771378523 mem=3075549
+coop-3: ok cpu=2146553523 mem=11725239
+coop-4: ok cpu=896329242 mem=3989698
+coop-5: ok cpu=415168389 mem=1716514
+coop-6: ok cpu=731324990 mem=2859657
+coop-7: ok cpu=368455190 mem=1382935
+crowdfunding-success-1: ok cpu=215172293 mem=959418
+crowdfunding-success-2: ok cpu=215172293 mem=959418
+crowdfunding-success-3: ok cpu=215172293 mem=959418
+currency-1: ok cpu=260867407 mem=1365668
+escrow-redeem_1-1: ok cpu=354980023 mem=1791342
+escrow-redeem_1-2: ok cpu=354980023 mem=1791342
+escrow-redeem_2-1: ok cpu=414701543 mem=2106710
+escrow-redeem_2-2: ok cpu=414701543 mem=2106710
+escrow-redeem_2-3: ok cpu=414701543 mem=2106710
+escrow-refund-1: ok cpu=158714514 mem=719208
+future-increase-margin-1: ok cpu=260892271 mem=1365668
+future-increase-margin-2: ok cpu=550162284 mem=2880706
+future-increase-margin-3: ok cpu=550162284 mem=2880706
+future-increase-margin-4: ok cpu=476262153 mem=2541290
+future-increase-margin-5: ok cpu=801539739 mem=4102467
+future-pay-out-1: ok cpu=260892271 mem=1365668
+future-pay-out-2: ok cpu=550162284 mem=2880706
+future-pay-out-3: ok cpu=550162284 mem=2880706
+future-pay-out-4: ok cpu=800034975 mem=4094663
+future-settle-early-1: ok cpu=260892271 mem=1365668
+future-settle-early-2: ok cpu=550162284 mem=2880706
+future-settle-early-3: ok cpu=550162284 mem=2880706
+future-settle-early-4: ok cpu=598224552 mem=2916171
+game-sm-success_1-1: ok cpu=378390466 mem=1931718
+game-sm-success_1-2: ok cpu=208348058 mem=918246
+game-sm-success_1-3: ok cpu=633795192 mem=3426302
+game-sm-success_1-4: ok cpu=242120569 mem=1065558
+game-sm-success_2-1: ok cpu=378390466 mem=1931718
+game-sm-success_2-2: ok cpu=208348058 mem=918246
+game-sm-success_2-3: ok cpu=633795192 mem=3426302
+game-sm-success_2-4: ok cpu=242120569 mem=1065558
+game-sm-success_2-5: ok cpu=633817780 mem=3426302
+game-sm-success_2-6: ok cpu=242120569 mem=1065558
+guardrail-sorted-large: ok cpu=400248968 mem=2047130
+guardrail-sorted-small: ok cpu=60413664 mem=277418
+guardrail-unsorted-large: ok cpu=562613823 mem=2920065
+guardrail-unsorted-small: ok cpu=58731921 mem=268019
+multisig-sm-01: ok cpu=385936325 mem=2022360
+multisig-sm-02: ok cpu=374468532 mem=1947414
+multisig-sm-03: ok cpu=378665957 mem=1969308
+multisig-sm-04: ok cpu=382863382 mem=1991202
+multisig-sm-05: ok cpu=545327785 mem=2965986
+multisig-sm-06: ok cpu=385936325 mem=2022360
+multisig-sm-07: ok cpu=374468532 mem=1947414
+multisig-sm-08: ok cpu=378665957 mem=1969308
+multisig-sm-09: ok cpu=382863382 mem=1991202
+multisig-sm-10: ok cpu=545327785 mem=2965986
+ping-pong-1: ok cpu=324464526 mem=1680090
+ping-pong-2: ok cpu=324464526 mem=1680090
+ping-pong_2-1: ok cpu=201666086 mem=981952
+prism-1: ok cpu=174276007 mem=764974
+prism-2: ok cpu=407908488 mem=2066140
+prism-3: ok cpu=379936672 mem=1910858
+pubkey-1: ok cpu=148251224 mem=648826
+stablecoin_1-1: ok cpu=827551021 mem=3706110
+stablecoin_1-2: ok cpu=203638059 mem=897094
+stablecoin_1-3: ok cpu=951554273 mem=4342742
+stablecoin_1-4: ok cpu=216086468 mem=951808
+stablecoin_1-5: ok cpu=1206898458 mem=5587098
+stablecoin_1-6: ok cpu=266443981 mem=1173858
+stablecoin_2-1: ok cpu=827551021 mem=3706110
+stablecoin_2-2: ok cpu=203638059 mem=897094
+stablecoin_2-3: ok cpu=951554273 mem=4342742
+stablecoin_2-4: ok cpu=216086468 mem=951808
+token-account-1: ok cpu=195373694 mem=978444
+token-account-2: ok cpu=355866023 mem=1826496
+uniswap-1: ok cpu=443304976 mem=2449452
+uniswap-2: ok cpu=230772794 mem=1126608
+uniswap-3: ok cpu=1650842606 mem=8675126
+uniswap-4: ok cpu=347527720 mem=1535808
+uniswap-5: ok cpu=1083644672 mem=5520347
+uniswap-6: ok cpu=332999979 mem=1488850
+vesting-1: ok cpu=351952372 mem=1861958

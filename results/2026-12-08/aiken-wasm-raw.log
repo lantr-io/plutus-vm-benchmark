@@ -1,0 +1,714 @@
+aiken-wasm (Aiken uplc -> WASM / Node.js v24.22.1 / V8), @lucid-evolution/uplc 0.4.0
+uplc_build_info: {"uplc":"1.1.24 git+https://github.com/colll78/aiken.git?rev=28e42883b9192d123406d9c8fb79cb2817e98b9c#28e42883b9192d123406d9c8fb79cb2817e98b9c","protocolMajorVersion":11,"costModelLengths":{"PlutusV1":332,"PlutusV2":332,"PlutusV3":350},"semanticsDigest":"4bb8c1b89842447eeeec7886667322a0b673ee21dedebe43ab686688bc9aaecf","selfTest":"pass"}
+--- auction_1-1: process 145
+PVB_LOOP d3 auction_1-1
+d3 auction_1-1 pid 145 warm-up: 6.00 s, 16340 ops, 367232 ns/op, 6 slices, steady
+PVB_WARMUP {"script":"auction_1-1","loop":"d3","slices":[{"ops":2448,"ns":1000186764.9999999},{"ops":2771,"ns":1000178582},{"ops":2787,"ns":1000061014.9999998},{"ops":2777,"ns":1000118839.0000002},{"ops":2779,"ns":1000014221.0000004},{"ops":2778,"ns":1000010575.0000002}],"capped":false,"end":"steady"}
+d3 auction_1-1 pid 145 round 1: 5.00 s, 13929 ops, 358971 ns/op
+d3 auction_1-1 pid 145 round 2: 5.00 s, 13961 ops, 358147 ns/op
+d3 auction_1-1 pid 145 round 3: 5.00 s, 13908 ops, 359515 ns/op
+PVB_RESULT {"script":"auction_1-1","loop":"d3","pid":145,"warmup":{"ops":16340,"ns":6000569997},"rounds":[{"ops":13929,"ns":5000103325},{"ops":13961,"ns":5000083570.000001},{"ops":13908,"ns":5000137937.000001}]}
+--- auction_1-2: process 153
+PVB_LOOP d3 auction_1-2
+d3 auction_1-2 pid 153 warm-up: 6.01 s, 3782 ops, 1587785 ns/op, 6 slices, steady
+PVB_WARMUP {"script":"auction_1-2","loop":"d3","slices":[{"ops":589,"ns":1000121615},{"ops":637,"ns":1000810502},{"ops":638,"ns":1000567665.9999999},{"ops":640,"ns":1001478446.0000001},{"ops":637,"ns":1000695286.9999995},{"ops":641,"ns":1001329951.0000006}],"capped":false,"end":"steady"}
+d3 auction_1-2 pid 153 round 1: 5.00 s, 3218 ops, 1553940 ns/op
+d3 auction_1-2 pid 153 round 2: 5.00 s, 3215 ops, 1555379 ns/op
+d3 auction_1-2 pid 153 round 3: 5.00 s, 3203 ops, 1561186 ns/op
+PVB_RESULT {"script":"auction_1-2","loop":"d3","pid":153,"warmup":{"ops":3782,"ns":6005003467.000001},"rounds":[{"ops":3218,"ns":5000579740.000001},{"ops":3215,"ns":5000545054},{"ops":3203,"ns":5000479512.999998}]}
+--- auction_1-3: process 161
+PVB_LOOP d3 auction_1-3
+d3 auction_1-3 pid 161 warm-up: 6.00 s, 3762 ops, 1596169 ns/op, 6 slices, steady
+PVB_WARMUP {"script":"auction_1-3","loop":"d3","slices":[{"ops":588,"ns":1000557413},{"ops":636,"ns":1000207353.9999999},{"ops":633,"ns":1000854288},{"ops":633,"ns":1000590019.0000002},{"ops":633,"ns":1001292606.0000005},{"ops":639,"ns":1001287647.0000001}],"capped":false,"end":"steady"}
+d3 auction_1-3 pid 161 round 1: 5.00 s, 3182 ops, 1571362 ns/op
+d3 auction_1-3 pid 161 round 2: 5.00 s, 3179 ops, 1572947 ns/op
+d3 auction_1-3 pid 161 round 3: 5.00 s, 3157 ops, 1584139 ns/op
+PVB_RESULT {"script":"auction_1-3","loop":"d3","pid":161,"warmup":{"ops":3762,"ns":6004789327},"rounds":[{"ops":3182,"ns":5000072489},{"ops":3179,"ns":5000398718},{"ops":3157,"ns":5001126070.000002}]}
+--- auction_1-4: process 169
+PVB_LOOP d3 auction_1-4
+d3 auction_1-4 pid 169 warm-up: 6.00 s, 12981 ops, 462297 ns/op, 6 slices, steady
+PVB_WARMUP {"script":"auction_1-4","loop":"d3","slices":[{"ops":1948,"ns":1000258825.0000001},{"ops":2205,"ns":1000100775.0000001},{"ops":2208,"ns":1000232622.9999999},{"ops":2202,"ns":1000299022.0000001},{"ops":2198,"ns":1000110997.9999996},{"ops":2220,"ns":1000069886.0000002}],"capped":false,"end":"steady"}
+d3 auction_1-4 pid 169 round 1: 5.00 s, 11128 ops, 449355 ns/op
+d3 auction_1-4 pid 169 round 2: 5.00 s, 11082 ops, 451213 ns/op
+d3 auction_1-4 pid 169 round 3: 5.00 s, 11121 ops, 449628 ns/op
+PVB_RESULT {"script":"auction_1-4","loop":"d3","pid":169,"warmup":{"ops":12981,"ns":6001072129},"rounds":[{"ops":11128,"ns":5000425517},{"ops":11082,"ns":5000347216.999999},{"ops":11121,"ns":5000311452.000002}]}
+--- auction_2-1: process 177
+PVB_LOOP d3 auction_2-1
+d3 auction_2-1 pid 177 warm-up: 6.00 s, 16291 ops, 368371 ns/op, 6 slices, steady
+PVB_WARMUP {"script":"auction_2-1","loop":"d3","slices":[{"ops":2466,"ns":1000101529.9999999},{"ops":2761,"ns":1000160737.0000001},{"ops":2772,"ns":1000155298.0000001},{"ops":2755,"ns":1000297510.9999998},{"ops":2760,"ns":1000126441.9999998},{"ops":2777,"ns":1000295626.9999995}],"capped":false,"end":"steady"}
+d3 auction_2-1 pid 177 round 1: 5.00 s, 13954 ops, 358341 ns/op
+d3 auction_2-1 pid 177 round 2: 5.00 s, 13920 ops, 359197 ns/op
+d3 auction_2-1 pid 177 round 3: 5.00 s, 13907 ops, 359553 ns/op
+PVB_RESULT {"script":"auction_2-1","loop":"d3","pid":177,"warmup":{"ops":16291,"ns":6001137145},"rounds":[{"ops":13954,"ns":5000295309.999999},{"ops":13920,"ns":5000015750.000001},{"ops":13907,"ns":5000306777.000002}]}
+--- auction_2-2: process 185
+PVB_LOOP d3 auction_2-2
+d3 auction_2-2 pid 185 warm-up: 5.00 s, 3115 ops, 1606424 ns/op, 5 slices, steady
+PVB_WARMUP {"script":"auction_2-2","loop":"d3","slices":[{"ops":613,"ns":1000197806},{"ops":627,"ns":1000670576.9999999},{"ops":627,"ns":1001118911.9999999},{"ops":620,"ns":1000978909.9999998},{"ops":628,"ns":1001044326.9999996}],"capped":false,"end":"steady"}
+d3 auction_2-2 pid 185 round 1: 5.00 s, 3192 ops, 1566738 ns/op
+d3 auction_2-2 pid 185 round 2: 5.00 s, 3191 ops, 1567308 ns/op
+d3 auction_2-2 pid 185 round 3: 5.00 s, 3109 ops, 1608435 ns/op
+PVB_RESULT {"script":"auction_2-2","loop":"d3","pid":185,"warmup":{"ops":3115,"ns":5004010532},"rounds":[{"ops":3192,"ns":5001028884.000001},{"ops":3191,"ns":5001279149},{"ops":3109,"ns":5000624404.000002}]}
+--- auction_2-3: process 193
+PVB_LOOP d3 auction_2-3
+d3 auction_2-3 pid 193 warm-up: 6.01 s, 2855 ops, 2103432 ns/op, 6 slices, steady
+PVB_WARMUP {"script":"auction_2-3","loop":"d3","slices":[{"ops":451,"ns":1001446220.9999999},{"ops":487,"ns":1000140924},{"ops":482,"ns":1001682834.0000002},{"ops":483,"ns":1001021818.9999996},{"ops":480,"ns":1000723398.0000001},{"ops":472,"ns":1000284286.0000001}],"capped":false,"end":"steady"}
+d3 auction_2-3 pid 193 round 1: 5.00 s, 2432 ops, 2056157 ns/op
+d3 auction_2-3 pid 193 round 2: 5.00 s, 2397 ops, 2086037 ns/op
+d3 auction_2-3 pid 193 round 3: 5.00 s, 2430 ops, 2057682 ns/op
+PVB_RESULT {"script":"auction_2-3","loop":"d3","pid":193,"warmup":{"ops":2855,"ns":6005299482},"rounds":[{"ops":2432,"ns":5000574085.999999},{"ops":2397,"ns":5000229546.999999},{"ops":2430,"ns":5000167094.000002}]}
+--- auction_2-4: process 201
+PVB_LOOP d3 auction_2-4
+d3 auction_2-4 pid 201 warm-up: 6.01 s, 3771 ops, 1592691 ns/op, 6 slices, steady
+PVB_WARMUP {"script":"auction_2-4","loop":"d3","slices":[{"ops":585,"ns":1000309271.9999999},{"ops":634,"ns":1000946811},{"ops":640,"ns":1001523588.9999999},{"ops":640,"ns":1000743723.9999999},{"ops":641,"ns":1001053379.9999994},{"ops":631,"ns":1001459189.0000001}],"capped":false,"end":"steady"}
+d3 auction_2-4 pid 201 round 1: 5.00 s, 3165 ops, 1580136 ns/op
+d3 auction_2-4 pid 201 round 2: 5.00 s, 3166 ops, 1579307 ns/op
+d3 auction_2-4 pid 201 round 3: 5.00 s, 3163 ops, 1580894 ns/op
+PVB_RESULT {"script":"auction_2-4","loop":"d3","pid":201,"warmup":{"ops":3771,"ns":6006035964.999999},"rounds":[{"ops":3165,"ns":5001130874},{"ops":3166,"ns":5000085201},{"ops":3163,"ns":5000368790.999999}]}
+--- auction_2-5: process 209
+PVB_LOOP d3 auction_2-5
+d3 auction_2-5 pid 209 warm-up: 6.00 s, 12931 ops, 464132 ns/op, 6 slices, steady
+PVB_WARMUP {"script":"auction_2-5","loop":"d3","slices":[{"ops":1966,"ns":1000161344},{"ops":2205,"ns":1000363288.0000002},{"ops":2200,"ns":1000352750},{"ops":2207,"ns":1000310376.0000004},{"ops":2166,"ns":1000260779.9999996},{"ops":2187,"ns":1000237593.9999993}],"capped":false,"end":"steady"}
+d3 auction_2-5 pid 209 round 1: 5.00 s, 11067 ops, 451801 ns/op
+d3 auction_2-5 pid 209 round 2: 5.00 s, 11130 ops, 449252 ns/op
+d3 auction_2-5 pid 209 round 3: 5.00 s, 11127 ops, 449388 ns/op
+PVB_RESULT {"script":"auction_2-5","loop":"d3","pid":209,"warmup":{"ops":12931,"ns":6001686131.999999},"rounds":[{"ops":11067,"ns":5000085254},{"ops":11130,"ns":5000177674.000001},{"ops":11127,"ns":5000341383.999999}]}
+--- coop-1: process 217
+PVB_LOOP d3 coop-1
+d3 coop-1 pid 217 warm-up: 6.00 s, 14347 ops, 418315 ns/op, 6 slices, steady
+PVB_WARMUP {"script":"coop-1","loop":"d3","slices":[{"ops":2148,"ns":1000358265},{"ops":2433,"ns":1000154268},{"ops":2448,"ns":1000199275},{"ops":2447,"ns":1000264702.0000004},{"ops":2437,"ns":1000234465.9999999},{"ops":2434,"ns":1000355837.9999995}],"capped":false,"end":"steady"}
+d3 coop-1 pid 217 round 1: 5.00 s, 12182 ops, 410474 ns/op
+d3 coop-1 pid 217 round 2: 5.00 s, 12170 ops, 410867 ns/op
+d3 coop-1 pid 217 round 3: 5.00 s, 12097 ops, 413351 ns/op
+PVB_RESULT {"script":"coop-1","loop":"d3","pid":217,"warmup":{"ops":14347,"ns":6001566814},"rounds":[{"ops":12182,"ns":5000394847},{"ops":12170,"ns":5000247046},{"ops":12097,"ns":5000305558}]}
+--- coop-2: process 225
+PVB_LOOP d3 coop-2
+d3 coop-2 pid 225 warm-up: 6.00 s, 3982 ops, 1507729 ns/op, 6 slices, steady
+PVB_WARMUP {"script":"coop-2","loop":"d3","slices":[{"ops":620,"ns":1000407385.9999999},{"ops":668,"ns":1000172160.0000001},{"ops":671,"ns":1001189131.0000001},{"ops":673,"ns":1001249601.9999999},{"ops":673,"ns":1000346711.0000001},{"ops":677,"ns":1000411708.0000006}],"capped":false,"end":"steady"}
+d3 coop-2 pid 225 round 1: 5.00 s, 3396 ops, 1472725 ns/op
+d3 coop-2 pid 225 round 2: 5.00 s, 3383 ops, 1478066 ns/op
+d3 coop-2 pid 225 round 3: 5.00 s, 3285 ops, 1522303 ns/op
+PVB_RESULT {"script":"coop-2","loop":"d3","pid":225,"warmup":{"ops":3982,"ns":6003776698.000001},"rounds":[{"ops":3396,"ns":5001373689},{"ops":3383,"ns":5000296370.999998},{"ops":3285,"ns":5000765531.000001}]}
+--- coop-3: process 233
+PVB_LOOP d3 coop-3
+d3 coop-3 pid 233 warm-up: 6.02 s, 1039 ops, 5790671 ns/op, 6 slices, steady
+PVB_WARMUP {"script":"coop-3","loop":"d3","slices":[{"ops":167,"ns":1003316622},{"ops":172,"ns":1003852057},{"ops":174,"ns":1000188328.9999996},{"ops":175,"ns":1002455552.9999998},{"ops":175,"ns":1002146928.0000001},{"ops":176,"ns":1004548012.9999996}],"capped":false,"end":"steady"}
+d3 coop-3 pid 233 round 1: 5.01 s, 888 ops, 5636446 ns/op
+d3 coop-3 pid 233 round 2: 5.00 s, 886 ops, 5648176 ns/op
+d3 coop-3 pid 233 round 3: 5.00 s, 891 ops, 5616989 ns/op
+PVB_RESULT {"script":"coop-3","loop":"d3","pid":233,"warmup":{"ops":1039,"ns":6016507501.999999},"rounds":[{"ops":888,"ns":5005164449.999999},{"ops":886,"ns":5004283598},{"ops":891,"ns":5004737595.999999}]}
+--- coop-4: process 241
+PVB_LOOP d3 coop-4
+d3 coop-4 pid 241 warm-up: 6.01 s, 2953 ops, 2034099 ns/op, 6 slices, steady
+PVB_WARMUP {"script":"coop-4","loop":"d3","slices":[{"ops":461,"ns":1000315679.9999999},{"ops":498,"ns":1000476230},{"ops":497,"ns":1000732975.9999998},{"ops":500,"ns":1001899072.9999996},{"ops":499,"ns":1001727673.0000004},{"ops":498,"ns":1001541291.9999999}],"capped":false,"end":"steady"}
+d3 coop-4 pid 241 round 1: 5.00 s, 2502 ops, 1998648 ns/op
+d3 coop-4 pid 241 round 2: 5.00 s, 2506 ops, 1995246 ns/op
+d3 coop-4 pid 241 round 3: 5.00 s, 2507 ops, 1995076 ns/op
+PVB_RESULT {"script":"coop-4","loop":"d3","pid":241,"warmup":{"ops":2953,"ns":6006692924},"rounds":[{"ops":2502,"ns":5000618509.999999},{"ops":2506,"ns":5000087215.000001},{"ops":2507,"ns":5001656092.000001}]}
+--- coop-5: process 249
+PVB_LOOP d3 coop-5
+d3 coop-5 pid 249 warm-up: 6.00 s, 6934 ops, 865779 ns/op, 6 slices, steady
+PVB_WARMUP {"script":"coop-5","loop":"d3","slices":[{"ops":1065,"ns":1000512444},{"ops":1196,"ns":1000142125.0000001},{"ops":1189,"ns":1000797291.0000004},{"ops":1159,"ns":1000576357.9999998},{"ops":1159,"ns":1000788727.0000001},{"ops":1166,"ns":1000494502.9999999}],"capped":false,"end":"steady"}
+d3 coop-5 pid 249 round 1: 5.00 s, 5972 ops, 837287 ns/op
+d3 coop-5 pid 249 round 2: 5.00 s, 5946 ops, 840934 ns/op
+d3 coop-5 pid 249 round 3: 5.00 s, 5974 ops, 836996 ns/op
+PVB_RESULT {"script":"coop-5","loop":"d3","pid":249,"warmup":{"ops":6934,"ns":6003311448},"rounds":[{"ops":5972,"ns":5000280740},{"ops":5946,"ns":5000194947},{"ops":5974,"ns":5000211647}]}
+--- coop-6: process 257
+PVB_LOOP d3 coop-6
+d3 coop-6 pid 257 warm-up: 10.01 s, 7848 ops, 1275217 ns/op, 10 slices, steady
+PVB_WARMUP {"script":"coop-6","loop":"d3","slices":[{"ops":748,"ns":1001168699},{"ops":791,"ns":1001236822.0000001},{"ops":805,"ns":1000057113.9999998},{"ops":804,"ns":1001130831},{"ops":808,"ns":1000121149.9999995},{"ops":778,"ns":1001043237.9999993},{"ops":778,"ns":1000645397.9999996},{"ops":781,"ns":1000867433.0000004},{"ops":779,"ns":1001076766.0000011},{"ops":776,"ns":1000553778.9999999}],"capped":false,"end":"steady"}
+d3 coop-6 pid 257 round 1: 5.00 s, 3975 ops, 1257907 ns/op
+d3 coop-6 pid 257 round 2: 5.00 s, 4003 ops, 1249263 ns/op
+d3 coop-6 pid 257 round 3: 5.00 s, 3952 ops, 1265472 ns/op
+PVB_RESULT {"script":"coop-6","loop":"d3","pid":257,"warmup":{"ops":7848,"ns":10007901230},"rounds":[{"ops":3975,"ns":5000181369},{"ops":4003,"ns":5000798143.999998},{"ops":3952,"ns":5001144672.999999}]}
+--- coop-7: process 265
+PVB_LOOP d3 coop-7
+d3 coop-7 pid 265 warm-up: 6.00 s, 9416 ops, 637368 ns/op, 6 slices, steady
+PVB_WARMUP {"script":"coop-7","loop":"d3","slices":[{"ops":1497,"ns":1000261329},{"ops":1580,"ns":1000534771.0000001},{"ops":1574,"ns":1000170290.9999999},{"ops":1589,"ns":1000022569.0000002},{"ops":1590,"ns":1000060075.0000004},{"ops":1586,"ns":1000407326.9999999}],"capped":false,"end":"steady"}
+d3 coop-7 pid 265 round 1: 5.00 s, 7914 ops, 631831 ns/op
+d3 coop-7 pid 265 round 2: 5.00 s, 7919 ops, 631468 ns/op
+d3 coop-7 pid 265 round 3: 5.00 s, 7921 ops, 631283 ns/op
+PVB_RESULT {"script":"coop-7","loop":"d3","pid":265,"warmup":{"ops":9416,"ns":6001456362},"rounds":[{"ops":7914,"ns":5000307251.000001},{"ops":7919,"ns":5000596145},{"ops":7921,"ns":5000394457.000002}]}
+--- crowdfunding-success-1: process 273
+PVB_LOOP d3 crowdfunding-success-1
+d3 crowdfunding-success-1 pid 273 warm-up: 6.00 s, 12313 ops, 487379 ns/op, 6 slices, steady
+PVB_WARMUP {"script":"crowdfunding-success-1","loop":"d3","slices":[{"ops":1890,"ns":1000261900.0000001},{"ops":2077,"ns":1000132913.9999998},{"ops":2078,"ns":1000003149.0000001},{"ops":2081,"ns":1000280534.9999999},{"ops":2089,"ns":1000054464.9999993},{"ops":2098,"ns":1000366093.0000006}],"capped":false,"end":"steady"}
+d3 crowdfunding-success-1 pid 273 round 1: 5.00 s, 10376 ops, 481918 ns/op
+d3 crowdfunding-success-1 pid 273 round 2: 5.00 s, 10352 ops, 483012 ns/op
+d3 crowdfunding-success-1 pid 273 round 3: 5.00 s, 10349 ops, 483177 ns/op
+PVB_RESULT {"script":"crowdfunding-success-1","loop":"d3","pid":273,"warmup":{"ops":12313,"ns":6001099056},"rounds":[{"ops":10376,"ns":5000376601.999999},{"ops":10352,"ns":5000140083.999999},{"ops":10349,"ns":5000403557}]}
+--- crowdfunding-success-2: process 281
+PVB_LOOP d3 crowdfunding-success-2
+d3 crowdfunding-success-2 pid 281 warm-up: 6.00 s, 12374 ops, 485008 ns/op, 6 slices, steady
+PVB_WARMUP {"script":"crowdfunding-success-2","loop":"d3","slices":[{"ops":1893,"ns":1000219475.0000001},{"ops":2091,"ns":1000419976.9999998},{"ops":2099,"ns":1000220815.0000001},{"ops":2103,"ns":1000190810},{"ops":2095,"ns":1000276639.0000001},{"ops":2093,"ns":1000156165.9999998}],"capped":false,"end":"steady"}
+d3 crowdfunding-success-2 pid 281 round 1: 5.00 s, 10549 ops, 474020 ns/op
+d3 crowdfunding-success-2 pid 281 round 2: 5.00 s, 10565 ops, 473288 ns/op
+d3 crowdfunding-success-2 pid 281 round 3: 5.00 s, 10561 ops, 473459 ns/op
+PVB_RESULT {"script":"crowdfunding-success-2","loop":"d3","pid":281,"warmup":{"ops":12374,"ns":6001483882},"rounds":[{"ops":10549,"ns":5000439985.000001},{"ops":10565,"ns":5000283286},{"ops":10561,"ns":5000204075.999998}]}
+--- crowdfunding-success-3: process 289
+PVB_LOOP d3 crowdfunding-success-3
+d3 crowdfunding-success-3 pid 289 warm-up: 6.00 s, 12220 ops, 491193 ns/op, 6 slices, steady
+PVB_WARMUP {"script":"crowdfunding-success-3","loop":"d3","slices":[{"ops":1895,"ns":1000331183},{"ops":2062,"ns":1000406545.9999999},{"ops":2069,"ns":1000474348.0000002},{"ops":2066,"ns":1000403851},{"ops":2067,"ns":1000383248.9999995},{"ops":2061,"ns":1000381276.0000001}],"capped":false,"end":"steady"}
+d3 crowdfunding-success-3 pid 289 round 1: 5.00 s, 10536 ops, 474578 ns/op
+d3 crowdfunding-success-3 pid 289 round 2: 5.00 s, 10542 ops, 474297 ns/op
+d3 crowdfunding-success-3 pid 289 round 3: 5.00 s, 10540 ops, 474407 ns/op
+PVB_RESULT {"script":"crowdfunding-success-3","loop":"d3","pid":289,"warmup":{"ops":12220,"ns":6002380453},"rounds":[{"ops":10536,"ns":5000150159},{"ops":10542,"ns":5000043525.000001},{"ops":10540,"ns":5000248154.000001}]}
+--- currency-1: process 297
+PVB_LOOP d3 currency-1
+d3 currency-1 pid 297 warm-up: 6.00 s, 9634 ops, 622948 ns/op, 6 slices, steady
+PVB_WARMUP {"script":"currency-1","loop":"d3","slices":[{"ops":1552,"ns":1000524124},{"ops":1619,"ns":1000173075.0000001},{"ops":1622,"ns":1000223388.9999998},{"ops":1613,"ns":1000138662.9999998},{"ops":1612,"ns":1000212812.9999996},{"ops":1616,"ns":1000212951.9999999}],"capped":false,"end":"steady"}
+d3 currency-1 pid 297 round 1: 5.00 s, 8111 ops, 616500 ns/op
+d3 currency-1 pid 297 round 2: 5.00 s, 8096 ops, 617629 ns/op
+d3 currency-1 pid 297 round 3: 5.00 s, 8039 ops, 621979 ns/op
+PVB_RESULT {"script":"currency-1","loop":"d3","pid":297,"warmup":{"ops":9634,"ns":6001485016},"rounds":[{"ops":8111,"ns":5000432165.000001},{"ops":8096,"ns":5000326614},{"ops":8039,"ns":5000089257.000002}]}
+--- escrow-redeem_1-1: process 305
+PVB_LOOP d3 escrow-redeem_1-1
+d3 escrow-redeem_1-1 pid 305 warm-up: 5.00 s, 6149 ops, 813395 ns/op, 5 slices, steady
+PVB_WARMUP {"script":"escrow-redeem_1-1","loop":"d3","slices":[{"ops":1204,"ns":1000127177},{"ops":1237,"ns":1000681180.9999999},{"ops":1237,"ns":1000126365.0000001},{"ops":1234,"ns":1000085833.0000001},{"ops":1237,"ns":1000547388.0000004}],"capped":false,"end":"steady"}
+d3 escrow-redeem_1-1 pid 305 round 1: 5.00 s, 6255 ops, 799367 ns/op
+d3 escrow-redeem_1-1 pid 305 round 2: 5.00 s, 6278 ops, 796517 ns/op
+d3 escrow-redeem_1-1 pid 305 round 3: 5.00 s, 6292 ops, 794664 ns/op
+PVB_RESULT {"script":"escrow-redeem_1-1","loop":"d3","pid":305,"warmup":{"ops":6149,"ns":5001567944},"rounds":[{"ops":6255,"ns":5000037657},{"ops":6278,"ns":5000535546.000001},{"ops":6292,"ns":5000028072.000001}]}
+--- escrow-redeem_1-2: process 313
+PVB_LOOP d3 escrow-redeem_1-2
+d3 escrow-redeem_1-2 pid 313 warm-up: 6.00 s, 7353 ops, 816346 ns/op, 6 slices, steady
+PVB_WARMUP {"script":"escrow-redeem_1-2","loop":"d3","slices":[{"ops":1122,"ns":1000705329},{"ops":1242,"ns":1000677696.9999999},{"ops":1248,"ns":1000768503.0000002},{"ops":1248,"ns":1000235159.0000002},{"ops":1246,"ns":1000054286.9999999},{"ops":1247,"ns":1000150241.0000002}],"capped":false,"end":"steady"}
+d3 escrow-redeem_1-2 pid 313 round 1: 5.00 s, 6209 ops, 805327 ns/op
+d3 escrow-redeem_1-2 pid 313 round 2: 5.00 s, 6214 ops, 804744 ns/op
+d3 escrow-redeem_1-2 pid 313 round 3: 5.00 s, 6234 ops, 802146 ns/op
+PVB_RESULT {"script":"escrow-redeem_1-2","loop":"d3","pid":313,"warmup":{"ops":7353,"ns":6002591216},"rounds":[{"ops":6209,"ns":5000273467.999999},{"ops":6214,"ns":5000676805.000001},{"ops":6234,"ns":5000575291.999998}]}
+--- escrow-redeem_2-1: process 321
+PVB_LOOP d3 escrow-redeem_2-1
+d3 escrow-redeem_2-1 pid 321 warm-up: 6.00 s, 6119 ops, 981095 ns/op, 6 slices, steady
+PVB_WARMUP {"script":"escrow-redeem_2-1","loop":"d3","slices":[{"ops":957,"ns":1000248411.9999999},{"ops":1031,"ns":1000858018.9999998},{"ops":1036,"ns":1000800882},{"ops":1030,"ns":1000126076},{"ops":1034,"ns":1000741012},{"ops":1031,"ns":1000543784.0000004}],"capped":false,"end":"steady"}
+d3 escrow-redeem_2-1 pid 321 round 1: 5.00 s, 5177 ops, 965856 ns/op
+d3 escrow-redeem_2-1 pid 321 round 2: 5.00 s, 5185 ops, 964320 ns/op
+d3 escrow-redeem_2-1 pid 321 round 3: 5.00 s, 5189 ops, 963668 ns/op
+PVB_RESULT {"script":"escrow-redeem_2-1","loop":"d3","pid":321,"warmup":{"ops":6119,"ns":6003318185},"rounds":[{"ops":5177,"ns":5000236588.999999},{"ops":5185,"ns":5000001136.000001},{"ops":5189,"ns":5000474809.000001}]}
+--- escrow-redeem_2-2: process 329
+PVB_LOOP d3 escrow-redeem_2-2
+d3 escrow-redeem_2-2 pid 329 warm-up: 5.00 s, 5128 ops, 975656 ns/op, 5 slices, steady
+PVB_WARMUP {"script":"escrow-redeem_2-2","loop":"d3","slices":[{"ops":1004,"ns":1000736509.0000001},{"ops":1032,"ns":1000876089.0000001},{"ops":1032,"ns":1000637788.9999999},{"ops":1027,"ns":1000396306.0000001},{"ops":1033,"ns":1000515874.0000006}],"capped":false,"end":"steady"}
+d3 escrow-redeem_2-2 pid 329 round 1: 5.00 s, 5129 ops, 975025 ns/op
+d3 escrow-redeem_2-2 pid 329 round 2: 5.00 s, 5122 ops, 976260 ns/op
+d3 escrow-redeem_2-2 pid 329 round 3: 5.00 s, 5125 ops, 975693 ns/op
+PVB_RESULT {"script":"escrow-redeem_2-2","loop":"d3","pid":329,"warmup":{"ops":5128,"ns":5003162567.000001},"rounds":[{"ops":5129,"ns":5000903916},{"ops":5122,"ns":5000403533.000001},{"ops":5125,"ns":5000426267.999999}]}
+--- escrow-redeem_2-3: process 337
+PVB_LOOP d3 escrow-redeem_2-3
+d3 escrow-redeem_2-3 pid 337 warm-up: 6.00 s, 5957 ops, 1007675 ns/op, 6 slices, steady
+PVB_WARMUP {"script":"escrow-redeem_2-3","loop":"d3","slices":[{"ops":923,"ns":1000165780.9999999},{"ops":995,"ns":1000449548.9999998},{"ops":999,"ns":1000995349.0000002},{"ops":1007,"ns":1000179200.9999999},{"ops":1017,"ns":1000753815},{"ops":1016,"ns":1000178157.9999998}],"capped":false,"end":"steady"}
+d3 escrow-redeem_2-3 pid 337 round 1: 5.00 s, 5078 ops, 984833 ns/op
+d3 escrow-redeem_2-3 pid 337 round 2: 5.00 s, 5011 ops, 997902 ns/op
+d3 escrow-redeem_2-3 pid 337 round 3: 5.00 s, 5038 ops, 992483 ns/op
+PVB_RESULT {"script":"escrow-redeem_2-3","loop":"d3","pid":337,"warmup":{"ops":5957,"ns":6002721853},"rounds":[{"ops":5078,"ns":5000983326.000001},{"ops":5011,"ns":5000485868.000002},{"ops":5038,"ns":5000131745.000001}]}
+--- escrow-refund-1: process 345
+PVB_LOOP d3 escrow-refund-1
+d3 escrow-refund-1 pid 345 warm-up: 6.00 s, 15814 ops, 379483 ns/op, 6 slices, steady
+PVB_WARMUP {"script":"escrow-refund-1","loop":"d3","slices":[{"ops":2388,"ns":1000143920.9999999},{"ops":2682,"ns":1000007745.9999998},{"ops":2674,"ns":1000239745.0000004},{"ops":2715,"ns":1000316660},{"ops":2680,"ns":1000318663.9999994},{"ops":2675,"ns":1000124491.0000005}],"capped":false,"end":"steady"}
+d3 escrow-refund-1 pid 345 round 1: 5.00 s, 13551 ops, 368983 ns/op
+d3 escrow-refund-1 pid 345 round 2: 5.00 s, 13534 ops, 369462 ns/op
+d3 escrow-refund-1 pid 345 round 3: 5.00 s, 13611 ops, 367356 ns/op
+PVB_RESULT {"script":"escrow-refund-1","loop":"d3","pid":345,"warmup":{"ops":15814,"ns":6001151227},"rounds":[{"ops":13551,"ns":5000090404},{"ops":13534,"ns":5000300099.999998},{"ops":13611,"ns":5000078828.999998}]}
+--- future-increase-margin-1: process 353
+PVB_LOOP d3 future-increase-margin-1
+d3 future-increase-margin-1 pid 353 warm-up: 7.00 s, 10935 ops, 640324 ns/op, 7 slices, steady
+PVB_WARMUP {"script":"future-increase-margin-1","loop":"d3","slices":[{"ops":1421,"ns":1000538438.0000001},{"ops":1527,"ns":1000058345.0000001},{"ops":1605,"ns":1000135951.0000002},{"ops":1628,"ns":1000376453.0000004},{"ops":1570,"ns":1000086056.0000001},{"ops":1573,"ns":1000261970.0000005},{"ops":1611,"ns":1000484773.9999995}],"capped":false,"end":"steady"}
+d3 future-increase-margin-1 pid 353 round 1: 5.00 s, 7800 ops, 641091 ns/op
+d3 future-increase-margin-1 pid 353 round 2: 5.00 s, 7813 ops, 639983 ns/op
+d3 future-increase-margin-1 pid 353 round 3: 5.00 s, 7687 ops, 650521 ns/op
+PVB_RESULT {"script":"future-increase-margin-1","loop":"d3","pid":353,"warmup":{"ops":10935,"ns":7001941987.000002},"rounds":[{"ops":7800,"ns":5000511230},{"ops":7813,"ns":5000184909.999998},{"ops":7687,"ns":5000552815.000003}]}
+--- future-increase-margin-2: process 361
+PVB_LOOP d3 future-increase-margin-2
+d3 future-increase-margin-2 pid 361 warm-up: 6.01 s, 4710 ops, 1275005 ns/op, 6 slices, steady
+PVB_WARMUP {"script":"future-increase-margin-2","loop":"d3","slices":[{"ops":748,"ns":1001059995.0000001},{"ops":788,"ns":1001231093.0000001},{"ops":798,"ns":1000427904.0000001},{"ops":797,"ns":1000572771.0000001},{"ops":797,"ns":1000725570.0000005},{"ops":782,"ns":1001253885.0000001}],"capped":false,"end":"steady"}
+d3 future-increase-margin-2 pid 361 round 1: 5.00 s, 3938 ops, 1269722 ns/op
+d3 future-increase-margin-2 pid 361 round 2: 5.00 s, 3957 ops, 1263752 ns/op
+d3 future-increase-margin-2 pid 361 round 3: 5.00 s, 3970 ops, 1259472 ns/op
+PVB_RESULT {"script":"future-increase-margin-2","loop":"d3","pid":361,"warmup":{"ops":4710,"ns":6005271218.000001},"rounds":[{"ops":3938,"ns":5000166975.999999},{"ops":3957,"ns":5000667873},{"ops":3970,"ns":5000104756.999999}]}
+--- future-increase-margin-3: process 369
+PVB_LOOP d3 future-increase-margin-3
+d3 future-increase-margin-3 pid 369 warm-up: 6.00 s, 4645 ops, 1292448 ns/op, 6 slices, steady
+PVB_WARMUP {"script":"future-increase-margin-3","loop":"d3","slices":[{"ops":716,"ns":1000033842.9999999},{"ops":783,"ns":1001078615.9999998},{"ops":788,"ns":1000403850.0000001},{"ops":787,"ns":1000668769.9999998},{"ops":784,"ns":1000383028.0000002},{"ops":787,"ns":1000851272.9999993}],"capped":false,"end":"steady"}
+d3 future-increase-margin-3 pid 369 round 1: 5.00 s, 3887 ops, 1286386 ns/op
+d3 future-increase-margin-3 pid 369 round 2: 5.00 s, 3820 ops, 1309208 ns/op
+d3 future-increase-margin-3 pid 369 round 3: 5.00 s, 3748 ops, 1334328 ns/op
+PVB_RESULT {"script":"future-increase-margin-3","loop":"d3","pid":369,"warmup":{"ops":4645,"ns":6003419379.999998},"rounds":[{"ops":3887,"ns":5000183779},{"ops":3820,"ns":5001172950},{"ops":3748,"ns":5001059842.999999}]}
+--- future-increase-margin-4: process 377
+PVB_LOOP d3 future-increase-margin-4
+d3 future-increase-margin-4 pid 377 warm-up: 6.00 s, 4941 ops, 1214865 ns/op, 6 slices, steady
+PVB_WARMUP {"script":"future-increase-margin-4","loop":"d3","slices":[{"ops":799,"ns":1000344433.9999999},{"ops":826,"ns":1000587841},{"ops":832,"ns":1000758687.9999999},{"ops":831,"ns":1000219424.9999998},{"ops":832,"ns":1000103901.9999999},{"ops":821,"ns":1000635341.0000001}],"capped":false,"end":"steady"}
+d3 future-increase-margin-4 pid 377 round 1: 5.00 s, 4131 ops, 1210445 ns/op
+d3 future-increase-margin-4 pid 377 round 2: 5.00 s, 4079 ops, 1226058 ns/op
+d3 future-increase-margin-4 pid 377 round 3: 5.00 s, 4052 ops, 1234204 ns/op
+PVB_RESULT {"script":"future-increase-margin-4","loop":"d3","pid":377,"warmup":{"ops":4941,"ns":6002649631},"rounds":[{"ops":4131,"ns":5000347784},{"ops":4079,"ns":5001091196.000001},{"ops":4052,"ns":5000995324.000001}]}
+--- future-increase-margin-5: process 385
+PVB_LOOP d3 future-increase-margin-5
+d3 future-increase-margin-5 pid 385 warm-up: 6.00 s, 2760 ops, 2175542 ns/op, 6 slices, steady
+PVB_WARMUP {"script":"future-increase-margin-5","loop":"d3","slices":[{"ops":434,"ns":1000062754.9999999},{"ops":461,"ns":1000232669.9999999},{"ops":466,"ns":1002110647},{"ops":467,"ns":1001817005.0000004},{"ops":466,"ns":1000116775.0000004},{"ops":466,"ns":1000155973.0000008}],"capped":false,"end":"steady"}
+d3 future-increase-margin-5 pid 385 round 1: 5.00 s, 2260 ops, 2212895 ns/op
+d3 future-increase-margin-5 pid 385 round 2: 5.00 s, 2261 ops, 2212273 ns/op
+d3 future-increase-margin-5 pid 385 round 3: 5.00 s, 2258 ops, 2214569 ns/op
+PVB_RESULT {"script":"future-increase-margin-5","loop":"d3","pid":385,"warmup":{"ops":2760,"ns":6004495825.000002},"rounds":[{"ops":2260,"ns":5001143099.999999},{"ops":2261,"ns":5001949728.000001},{"ops":2258,"ns":5000496682.999999}]}
+--- future-pay-out-1: process 393
+PVB_LOOP d3 future-pay-out-1
+d3 future-pay-out-1 pid 393 warm-up: 6.00 s, 10074 ops, 595790 ns/op, 6 slices, steady
+PVB_WARMUP {"script":"future-pay-out-1","loop":"d3","slices":[{"ops":1631,"ns":1000235880.0000001},{"ops":1697,"ns":1000575089.9999998},{"ops":1680,"ns":1000451712.9999999},{"ops":1689,"ns":1000311834.0000001},{"ops":1690,"ns":1000012982.9999996},{"ops":1687,"ns":1000400265.0000002}],"capped":false,"end":"steady"}
+d3 future-pay-out-1 pid 393 round 1: 5.00 s, 8433 ops, 592923 ns/op
+d3 future-pay-out-1 pid 393 round 2: 5.00 s, 8438 ops, 592568 ns/op
+d3 future-pay-out-1 pid 393 round 3: 5.00 s, 8430 ops, 593180 ns/op
+PVB_RESULT {"script":"future-pay-out-1","loop":"d3","pid":393,"warmup":{"ops":10074,"ns":6001987765},"rounds":[{"ops":8433,"ns":5000119951},{"ops":8438,"ns":5000087555},{"ops":8430,"ns":5000506489.000001}]}
+--- future-pay-out-2: process 401
+PVB_LOOP d3 future-pay-out-2
+d3 future-pay-out-2 pid 401 warm-up: 15.01 s, 11573 ops, 1297277 ns/op, 15 slices, steady
+PVB_WARMUP {"script":"future-pay-out-2","loop":"d3","slices":[{"ops":710,"ns":1001209930},{"ops":749,"ns":1001090549.9999999},{"ops":785,"ns":1001027946.0000001},{"ops":775,"ns":1000270014.0000001},{"ops":751,"ns":1000988446.9999998},{"ops":784,"ns":1001143407.9999999},{"ops":787,"ns":1000814323.0000005},{"ops":787,"ns":1000612828.9999996},{"ops":786,"ns":1000638428.0000002},{"ops":751,"ns":1000121549.9999999},{"ops":788,"ns":1001179512.0000006},{"ops":788,"ns":1000683704.9999994},{"ops":776,"ns":1001241594.000001},{"ops":774,"ns":1001141552.9999995},{"ops":782,"ns":1001228203.0000006}],"capped":false,"end":"steady"}
+d3 future-pay-out-2 pid 401 round 1: 5.00 s, 3923 ops, 1274624 ns/op
+d3 future-pay-out-2 pid 401 round 2: 5.00 s, 3939 ops, 1269430 ns/op
+d3 future-pay-out-2 pid 401 round 3: 5.00 s, 3931 ops, 1271975 ns/op
+PVB_RESULT {"script":"future-pay-out-2","loop":"d3","pid":401,"warmup":{"ops":11573,"ns":15013391992},"rounds":[{"ops":3923,"ns":5000348454.999999},{"ops":3939,"ns":5000283469.999998},{"ops":3931,"ns":5000135381}]}
+--- future-pay-out-3: process 409
+PVB_LOOP d3 future-pay-out-3
+d3 future-pay-out-3 pid 409 warm-up: 6.00 s, 4633 ops, 1296017 ns/op, 6 slices, steady
+PVB_WARMUP {"script":"future-pay-out-3","loop":"d3","slices":[{"ops":716,"ns":1000649318},{"ops":780,"ns":1000996600.9999999},{"ops":784,"ns":1000992694},{"ops":784,"ns":1001163170.9999996},{"ops":786,"ns":1000431358.9999998},{"ops":783,"ns":1000214543}],"capped":false,"end":"steady"}
+d3 future-pay-out-3 pid 409 round 1: 5.00 s, 3910 ops, 1278988 ns/op
+d3 future-pay-out-3 pid 409 round 2: 5.00 s, 3920 ops, 1275519 ns/op
+d3 future-pay-out-3 pid 409 round 3: 5.00 s, 3887 ops, 1286663 ns/op
+PVB_RESULT {"script":"future-pay-out-3","loop":"d3","pid":409,"warmup":{"ops":4633,"ns":6004447685.999999},"rounds":[{"ops":3910,"ns":5000841751},{"ops":3920,"ns":5000034530.000001},{"ops":3887,"ns":5001257353.999999}]}
+--- future-pay-out-4: process 417
+PVB_LOOP d3 future-pay-out-4
+d3 future-pay-out-4 pid 417 warm-up: 6.01 s, 2764 ops, 2172775 ns/op, 6 slices, steady
+PVB_WARMUP {"script":"future-pay-out-4","loop":"d3","slices":[{"ops":431,"ns":1000723554},{"ops":474,"ns":1000759048.0000001},{"ops":466,"ns":1000288339.0000001},{"ops":465,"ns":1001815919.0000001},{"ops":465,"ns":1000685126.0000004},{"ops":463,"ns":1001278900.0000002}],"capped":false,"end":"steady"}
+d3 future-pay-out-4 pid 417 round 1: 5.00 s, 2365 ops, 2114394 ns/op
+d3 future-pay-out-4 pid 417 round 2: 5.00 s, 2378 ops, 2102825 ns/op
+d3 future-pay-out-4 pid 417 round 3: 5.00 s, 2379 ops, 2101916 ns/op
+PVB_RESULT {"script":"future-pay-out-4","loop":"d3","pid":417,"warmup":{"ops":2764,"ns":6005550886},"rounds":[{"ops":2365,"ns":5000541193},{"ops":2378,"ns":5000518662.999999},{"ops":2379,"ns":5000459258.000001}]}
+--- future-settle-early-1: process 425
+PVB_LOOP d3 future-settle-early-1
+d3 future-settle-early-1 pid 425 warm-up: 6.00 s, 9592 ops, 625741 ns/op, 6 slices, steady
+PVB_WARMUP {"script":"future-settle-early-1","loop":"d3","slices":[{"ops":1469,"ns":1000248173.0000001},{"ops":1624,"ns":1000493201.9999999},{"ops":1622,"ns":1000454222.9999998},{"ops":1637,"ns":1000350798.9999999},{"ops":1629,"ns":1000375103.9999998},{"ops":1611,"ns":1000190405.9999998}],"capped":false,"end":"steady"}
+d3 future-settle-early-1 pid 425 round 1: 5.00 s, 8131 ops, 614967 ns/op
+d3 future-settle-early-1 pid 425 round 2: 5.00 s, 8133 ops, 614802 ns/op
+d3 future-settle-early-1 pid 425 round 3: 5.00 s, 8133 ops, 614827 ns/op
+PVB_RESULT {"script":"future-settle-early-1","loop":"d3","pid":425,"warmup":{"ops":9592,"ns":6002111907},"rounds":[{"ops":8131,"ns":5000299725},{"ops":8133,"ns":5000183243.000001},{"ops":8133,"ns":5000385983.000002}]}
+--- future-settle-early-2: process 433
+PVB_LOOP d3 future-settle-early-2
+d3 future-settle-early-2 pid 433 warm-up: 6.00 s, 4689 ops, 1280292 ns/op, 6 slices, steady
+PVB_WARMUP {"script":"future-settle-early-2","loop":"d3","slices":[{"ops":759,"ns":1000843105.0000001},{"ops":782,"ns":1000366738.0000001},{"ops":788,"ns":1000260778.9999998},{"ops":789,"ns":1000366727.0000001},{"ops":784,"ns":1000719438.0000006},{"ops":787,"ns":1000733409.9999999}],"capped":false,"end":"steady"}
+d3 future-settle-early-2 pid 433 round 1: 5.00 s, 3836 ops, 1303607 ns/op
+d3 future-settle-early-2 pid 433 round 2: 5.00 s, 3881 ops, 1288453 ns/op
+d3 future-settle-early-2 pid 433 round 3: 5.00 s, 3950 ops, 1265838 ns/op
+PVB_RESULT {"script":"future-settle-early-2","loop":"d3","pid":433,"warmup":{"ops":4689,"ns":6003290197.000001},"rounds":[{"ops":3836,"ns":5000637961},{"ops":3881,"ns":5000485955.999999},{"ops":3950,"ns":5000059358.999999}]}
+--- future-settle-early-3: process 441
+PVB_LOOP d3 future-settle-early-3
+d3 future-settle-early-3 pid 441 warm-up: 6.00 s, 4683 ops, 1282195 ns/op, 6 slices, steady
+PVB_WARMUP {"script":"future-settle-early-3","loop":"d3","slices":[{"ops":756,"ns":1000124288},{"ops":782,"ns":1001060847},{"ops":788,"ns":1000068244},{"ops":789,"ns":1000999234.0000004},{"ops":785,"ns":1001221439.9999994},{"ops":783,"ns":1001047466}],"capped":false,"end":"steady"}
+d3 future-settle-early-3 pid 441 round 1: 5.00 s, 3887 ops, 1286496 ns/op
+d3 future-settle-early-3 pid 441 round 2: 5.00 s, 3886 ops, 1286756 ns/op
+d3 future-settle-early-3 pid 441 round 3: 5.00 s, 3865 ops, 1293965 ns/op
+PVB_RESULT {"script":"future-settle-early-3","loop":"d3","pid":441,"warmup":{"ops":4683,"ns":6004521519},"rounds":[{"ops":3887,"ns":5000608665},{"ops":3886,"ns":5000333854.999999},{"ops":3865,"ns":5001174316.000001}]}
+--- future-settle-early-4: process 449
+PVB_LOOP d3 future-settle-early-4
+d3 future-settle-early-4 pid 449 warm-up: 6.01 s, 3601 ops, 1667807 ns/op, 6 slices, steady
+PVB_WARMUP {"script":"future-settle-early-4","loop":"d3","slices":[{"ops":566,"ns":1000550554.9999999},{"ops":610,"ns":1001259283.0000001},{"ops":603,"ns":1001475608.0000002},{"ops":603,"ns":1000943516.0000002},{"ops":606,"ns":1001276307.0000001},{"ops":613,"ns":1000268881}],"capped":false,"end":"steady"}
+d3 future-settle-early-4 pid 449 round 1: 5.00 s, 3052 ops, 1638705 ns/op
+d3 future-settle-early-4 pid 449 round 2: 5.00 s, 3034 ops, 1648164 ns/op
+d3 future-settle-early-4 pid 449 round 3: 5.00 s, 3067 ops, 1630754 ns/op
+PVB_RESULT {"script":"future-settle-early-4","loop":"d3","pid":449,"warmup":{"ops":3601,"ns":6005774150},"rounds":[{"ops":3052,"ns":5001326882.999999},{"ops":3034,"ns":5000528777},{"ops":3067,"ns":5001522077}]}
+--- game-sm-success_1-1: process 457
+PVB_LOOP d3 game-sm-success_1-1
+d3 game-sm-success_1-1 pid 457 warm-up: 6.00 s, 6430 ops, 933552 ns/op, 6 slices, steady
+PVB_WARMUP {"script":"game-sm-success_1-1","loop":"d3","slices":[{"ops":1035,"ns":1000441457},{"ops":1074,"ns":1000143497.9999999},{"ops":1076,"ns":1000879366.0000001},{"ops":1079,"ns":1000288777.0000002},{"ops":1083,"ns":1000797081.0000006},{"ops":1083,"ns":1000190910.0000002}],"capped":false,"end":"steady"}
+d3 game-sm-success_1-1 pid 457 round 1: 5.00 s, 5320 ops, 939925 ns/op
+d3 game-sm-success_1-1 pid 457 round 2: 5.00 s, 5336 ops, 937192 ns/op
+d3 game-sm-success_1-1 pid 457 round 3: 5.00 s, 5349 ops, 934770 ns/op
+PVB_RESULT {"script":"game-sm-success_1-1","loop":"d3","pid":457,"warmup":{"ops":6430,"ns":6002741089.000001},"rounds":[{"ops":5320,"ns":5000398674.999999},{"ops":5336,"ns":5000854117.000001},{"ops":5349,"ns":5000082940.999999}]}
+--- game-sm-success_1-2: process 465
+PVB_LOOP d3 game-sm-success_1-2
+d3 game-sm-success_1-2 pid 465 warm-up: 6.00 s, 15189 ops, 395084 ns/op, 6 slices, steady
+PVB_WARMUP {"script":"game-sm-success_1-2","loop":"d3","slices":[{"ops":2235,"ns":1000051516},{"ops":2572,"ns":1000264577.9999998},{"ops":2596,"ns":1000206659.0000004},{"ops":2600,"ns":1000060438.9999999},{"ops":2589,"ns":1000004705.9999998},{"ops":2597,"ns":1000344236.0000008}],"capped":false,"end":"steady"}
+d3 game-sm-success_1-2 pid 465 round 1: 5.00 s, 12916 ops, 387123 ns/op
+d3 game-sm-success_1-2 pid 465 round 2: 5.00 s, 12928 ops, 386778 ns/op
+d3 game-sm-success_1-2 pid 465 round 3: 5.00 s, 12734 ops, 392666 ns/op
+PVB_RESULT {"script":"game-sm-success_1-2","loop":"d3","pid":465,"warmup":{"ops":15189,"ns":6000932134.000001},"rounds":[{"ops":12916,"ns":5000082369.000001},{"ops":12928,"ns":5000270798},{"ops":12734,"ns":5000212205.000002}]}
+--- game-sm-success_1-3: process 473
+PVB_LOOP d3 game-sm-success_1-3
+d3 game-sm-success_1-3 pid 473 warm-up: 6.00 s, 3788 ops, 1585074 ns/op, 6 slices, steady
+PVB_WARMUP {"script":"game-sm-success_1-3","loop":"d3","slices":[{"ops":601,"ns":1000570994},{"ops":637,"ns":1001221514.0000001},{"ops":637,"ns":1001521074.0000002},{"ops":637,"ns":1000661881},{"ops":637,"ns":1000263201.0000007},{"ops":639,"ns":1000022216.9999998}],"capped":false,"end":"steady"}
+d3 game-sm-success_1-3 pid 473 round 1: 5.00 s, 3202 ops, 1561652 ns/op
+d3 game-sm-success_1-3 pid 473 round 2: 5.00 s, 3200 ops, 1562729 ns/op
+d3 game-sm-success_1-3 pid 473 round 3: 5.00 s, 3202 ops, 1561878 ns/op
+PVB_RESULT {"script":"game-sm-success_1-3","loop":"d3","pid":473,"warmup":{"ops":3788,"ns":6004260881.000001},"rounds":[{"ops":3202,"ns":5000410373.999999},{"ops":3200,"ns":5000734367.000001},{"ops":3202,"ns":5001132703.000001}]}
+--- game-sm-success_1-4: process 481
+PVB_LOOP d3 game-sm-success_1-4
+d3 game-sm-success_1-4 pid 481 warm-up: 6.00 s, 13227 ops, 453719 ns/op, 6 slices, steady
+PVB_WARMUP {"script":"game-sm-success_1-4","loop":"d3","slices":[{"ops":1995,"ns":1000334243.9999999},{"ops":2243,"ns":1000363898.0000001},{"ops":2245,"ns":1000113572.0000002},{"ops":2243,"ns":1000104548.9999996},{"ops":2248,"ns":1000322176.0000006},{"ops":2253,"ns":1000103876.0000001}],"capped":false,"end":"steady"}
+d3 game-sm-success_1-4 pid 481 round 1: 5.00 s, 11348 ops, 440607 ns/op
+d3 game-sm-success_1-4 pid 481 round 2: 5.00 s, 11327 ops, 441455 ns/op
+d3 game-sm-success_1-4 pid 481 round 3: 5.00 s, 11357 ops, 440272 ns/op
+PVB_RESULT {"script":"game-sm-success_1-4","loop":"d3","pid":481,"warmup":{"ops":13227,"ns":6001342315},"rounds":[{"ops":11348,"ns":5000013187},{"ops":11327,"ns":5000361569.000001},{"ops":11357,"ns":5000170566.000001}]}
+--- game-sm-success_2-1: process 489
+PVB_LOOP d3 game-sm-success_2-1
+d3 game-sm-success_2-1 pid 489 warm-up: 6.00 s, 6293 ops, 953815 ns/op, 6 slices, steady
+PVB_WARMUP {"script":"game-sm-success_2-1","loop":"d3","slices":[{"ops":973,"ns":1000710707},{"ops":1061,"ns":1000172026.0000002},{"ops":1056,"ns":1000133618.0000002},{"ops":1064,"ns":1000900060.9999999},{"ops":1068,"ns":1000184854.9999995},{"ops":1071,"ns":1000257584.0000008}],"capped":false,"end":"steady"}
+d3 game-sm-success_2-1 pid 489 round 1: 5.00 s, 5316 ops, 940717 ns/op
+d3 game-sm-success_2-1 pid 489 round 2: 5.00 s, 5324 ops, 939185 ns/op
+d3 game-sm-success_2-1 pid 489 round 3: 5.00 s, 5333 ops, 937677 ns/op
+PVB_RESULT {"script":"game-sm-success_2-1","loop":"d3","pid":489,"warmup":{"ops":6293,"ns":6002358851.000001},"rounds":[{"ops":5316,"ns":5000853025},{"ops":5324,"ns":5000221959.999999},{"ops":5333,"ns":5000631033}]}
+--- game-sm-success_2-2: process 497
+PVB_LOOP d3 game-sm-success_2-2
+d3 game-sm-success_2-2 pid 497 warm-up: 6.00 s, 15219 ops, 394349 ns/op, 6 slices, steady
+PVB_WARMUP {"script":"game-sm-success_2-2","loop":"d3","slices":[{"ops":2284,"ns":1000235307.9999999},{"ops":2581,"ns":1000091772},{"ops":2591,"ns":1000302619.9999999},{"ops":2589,"ns":1000338753.9999999},{"ops":2585,"ns":1000376199.9999996},{"ops":2589,"ns":1000254766}],"capped":false,"end":"steady"}
+d3 game-sm-success_2-2 pid 497 round 1: 5.00 s, 12866 ops, 388641 ns/op
+d3 game-sm-success_2-2 pid 497 round 2: 5.00 s, 12847 ops, 389221 ns/op
+d3 game-sm-success_2-2 pid 497 round 3: 5.00 s, 12845 ops, 389273 ns/op
+PVB_RESULT {"script":"game-sm-success_2-2","loop":"d3","pid":497,"warmup":{"ops":15219,"ns":6001599420},"rounds":[{"ops":12866,"ns":5000251423.000001},{"ops":12847,"ns":5000319529},{"ops":12845,"ns":5000213898}]}
+--- game-sm-success_2-3: process 505
+PVB_LOOP d3 game-sm-success_2-3
+d3 game-sm-success_2-3 pid 505 warm-up: 6.00 s, 3830 ops, 1567773 ns/op, 6 slices, steady
+PVB_WARMUP {"script":"game-sm-success_2-3","loop":"d3","slices":[{"ops":599,"ns":1000844783},{"ops":647,"ns":1000879784.9999999},{"ops":644,"ns":1000863400.0000002},{"ops":645,"ns":1000810811.9999998},{"ops":645,"ns":1000774236.0000002},{"ops":650,"ns":1000397807.9999998}],"capped":false,"end":"steady"}
+d3 game-sm-success_2-3 pid 505 round 1: 5.00 s, 3255 ops, 1536375 ns/op
+d3 game-sm-success_2-3 pid 505 round 2: 5.00 s, 3245 ops, 1541059 ns/op
+d3 game-sm-success_2-3 pid 505 round 3: 5.00 s, 3250 ops, 1538840 ns/op
+PVB_RESULT {"script":"game-sm-success_2-3","loop":"d3","pid":505,"warmup":{"ops":3830,"ns":6004570824},"rounds":[{"ops":3255,"ns":5000899522},{"ops":3245,"ns":5000736472.000001},{"ops":3250,"ns":5001229010.000001}]}
+--- game-sm-success_2-4: process 513
+PVB_LOOP d3 game-sm-success_2-4
+d3 game-sm-success_2-4 pid 513 warm-up: 6.00 s, 13214 ops, 454135 ns/op, 6 slices, steady
+PVB_WARMUP {"script":"game-sm-success_2-4","loop":"d3","slices":[{"ops":1954,"ns":1000221221},{"ops":2250,"ns":1000379779.0000001},{"ops":2253,"ns":1000009101.0000001},{"ops":2257,"ns":1000095289.9999998},{"ops":2252,"ns":1000134098},{"ops":2248,"ns":1000097072.9999999}],"capped":false,"end":"steady"}
+d3 game-sm-success_2-4 pid 513 round 1: 5.00 s, 11306 ops, 442258 ns/op
+d3 game-sm-success_2-4 pid 513 round 2: 5.00 s, 11328 ops, 441399 ns/op
+d3 game-sm-success_2-4 pid 513 round 3: 5.00 s, 11326 ops, 441471 ns/op
+PVB_RESULT {"script":"game-sm-success_2-4","loop":"d3","pid":513,"warmup":{"ops":13214,"ns":6000936562},"rounds":[{"ops":11306,"ns":5000169657},{"ops":11328,"ns":5000169834},{"ops":11326,"ns":5000099424.000002}]}
+--- game-sm-success_2-5: process 521
+PVB_LOOP d3 game-sm-success_2-5
+d3 game-sm-success_2-5 pid 521 warm-up: 6.00 s, 3823 ops, 1570744 ns/op, 6 slices, steady
+PVB_WARMUP {"script":"game-sm-success_2-5","loop":"d3","slices":[{"ops":577,"ns":1000898688.0000001},{"ops":646,"ns":1000483773.0000001},{"ops":651,"ns":1000985377.9999999},{"ops":651,"ns":1001041131},{"ops":650,"ns":1000763193.0000002},{"ops":648,"ns":1000783273.9999994}],"capped":false,"end":"steady"}
+d3 game-sm-success_2-5 pid 521 round 1: 5.00 s, 3238 ops, 1544455 ns/op
+d3 game-sm-success_2-5 pid 521 round 2: 5.00 s, 3233 ops, 1546577 ns/op
+d3 game-sm-success_2-5 pid 521 round 3: 5.00 s, 3163 ops, 1581195 ns/op
+PVB_RESULT {"script":"game-sm-success_2-5","loop":"d3","pid":521,"warmup":{"ops":3823,"ns":6004955436.999999},"rounds":[{"ops":3238,"ns":5000945679.999999},{"ops":3233,"ns":5000082296.999999},{"ops":3163,"ns":5001318675}]}
+--- game-sm-success_2-6: process 529
+PVB_LOOP d3 game-sm-success_2-6
+d3 game-sm-success_2-6 pid 529 warm-up: 6.00 s, 13218 ops, 454003 ns/op, 6 slices, steady
+PVB_WARMUP {"script":"game-sm-success_2-6","loop":"d3","slices":[{"ops":1982,"ns":1000313914},{"ops":2250,"ns":1000012710.0000002},{"ops":2245,"ns":1000339653},{"ops":2249,"ns":1000224510},{"ops":2246,"ns":1000002022.9999995},{"ops":2246,"ns":1000113881.9999996}],"capped":false,"end":"steady"}
+d3 game-sm-success_2-6 pid 529 round 1: 5.00 s, 10833 ops, 461584 ns/op
+d3 game-sm-success_2-6 pid 529 round 2: 5.00 s, 10776 ops, 464024 ns/op
+d3 game-sm-success_2-6 pid 529 round 3: 5.00 s, 10843 ops, 461149 ns/op
+PVB_RESULT {"script":"game-sm-success_2-6","loop":"d3","pid":529,"warmup":{"ops":13218,"ns":6001006692},"rounds":[{"ops":10833,"ns":5000344762},{"ops":10776,"ns":5000327882.000001},{"ops":10843,"ns":5000236901.999999}]}
+--- guardrail-sorted-large: process 537
+PVB_LOOP d3 guardrail-sorted-large
+d3 guardrail-sorted-large pid 537 warm-up: 6.00 s, 6304 ops, 952427 ns/op, 6 slices, steady
+PVB_WARMUP {"script":"guardrail-sorted-large","loop":"d3","slices":[{"ops":982,"ns":1001453727.0000001},{"ops":1048,"ns":1000048501.9999999},{"ops":1053,"ns":1000779532},{"ops":1066,"ns":1000767724.0000002},{"ops":1074,"ns":1000903677.9999996},{"ops":1081,"ns":1000145407}],"capped":false,"end":"steady"}
+d3 guardrail-sorted-large pid 537 round 1: 5.00 s, 5401 ops, 925809 ns/op
+d3 guardrail-sorted-large pid 537 round 2: 5.00 s, 5416 ops, 923257 ns/op
+d3 guardrail-sorted-large pid 537 round 3: 5.00 s, 5410 ops, 924337 ns/op
+PVB_RESULT {"script":"guardrail-sorted-large","loop":"d3","pid":537,"warmup":{"ops":6304,"ns":6004098570},"rounds":[{"ops":5401,"ns":5000292829},{"ops":5416,"ns":5000357383.999999},{"ops":5410,"ns":5000664723.999998}]}
+--- guardrail-sorted-small: process 545
+PVB_LOOP d3 guardrail-sorted-small
+d3 guardrail-sorted-small pid 545 warm-up: 6.00 s, 36764 ops, 163218 ns/op, 6 slices, steady
+PVB_WARMUP {"script":"guardrail-sorted-small","loop":"d3","slices":[{"ops":5558,"ns":1000092686.0000001},{"ops":6281,"ns":1000134437.9999998},{"ops":6202,"ns":1000111793.9999999},{"ops":6189,"ns":1000082770},{"ops":6218,"ns":1000075157.9999996},{"ops":6316,"ns":1000036801.0000002}],"capped":false,"end":"steady"}
+d3 guardrail-sorted-small pid 545 round 1: 5.00 s, 31104 ops, 160753 ns/op
+d3 guardrail-sorted-small pid 545 round 2: 5.00 s, 30999 ops, 161298 ns/op
+d3 guardrail-sorted-small pid 545 round 3: 5.00 s, 31410 ops, 159189 ns/op
+PVB_RESULT {"script":"guardrail-sorted-small","loop":"d3","pid":545,"warmup":{"ops":36764,"ns":6000533647},"rounds":[{"ops":31104,"ns":5000047879.000001},{"ops":30999,"ns":5000063938.000001},{"ops":31410,"ns":5000115674.000001}]}
+--- guardrail-unsorted-large: process 553
+PVB_LOOP d3 guardrail-unsorted-large
+d3 guardrail-unsorted-large pid 553 warm-up: 6.00 s, 4338 ops, 1384008 ns/op, 6 slices, steady
+PVB_WARMUP {"script":"guardrail-unsorted-large","loop":"d3","slices":[{"ops":674,"ns":1000073715},{"ops":734,"ns":1000899948},{"ops":733,"ns":1000277631.9999998},{"ops":731,"ns":1001055993},{"ops":728,"ns":1000151320},{"ops":738,"ns":1001366581.0000002}],"capped":false,"end":"steady"}
+d3 guardrail-unsorted-large pid 553 round 1: 5.00 s, 3747 ops, 1334575 ns/op
+d3 guardrail-unsorted-large pid 553 round 2: 5.00 s, 3734 ops, 1339295 ns/op
+d3 guardrail-unsorted-large pid 553 round 3: 5.00 s, 3693 ops, 1354037 ns/op
+PVB_RESULT {"script":"guardrail-unsorted-large","loop":"d3","pid":553,"warmup":{"ops":4338,"ns":6003825189},"rounds":[{"ops":3747,"ns":5000653366.999999},{"ops":3734,"ns":5000928729.000001},{"ops":3693,"ns":5000457836.000001}]}
+--- guardrail-unsorted-small: process 561
+PVB_LOOP d3 guardrail-unsorted-small
+d3 guardrail-unsorted-small pid 561 warm-up: 6.00 s, 38812 ops, 154605 ns/op, 6 slices, steady
+PVB_WARMUP {"script":"guardrail-unsorted-small","loop":"d3","slices":[{"ops":5809,"ns":1000086102.0000001},{"ops":6613,"ns":1000093211.0000001},{"ops":6588,"ns":1000125258.9999999},{"ops":6589,"ns":1000097538},{"ops":6597,"ns":1000082984.9999995},{"ops":6616,"ns":1000038078.9999999}],"capped":false,"end":"steady"}
+d3 guardrail-unsorted-small pid 561 round 1: 5.00 s, 33127 ops, 150936 ns/op
+d3 guardrail-unsorted-small pid 561 round 2: 5.00 s, 33263 ops, 150318 ns/op
+d3 guardrail-unsorted-small pid 561 round 3: 5.00 s, 33286 ops, 150213 ns/op
+PVB_RESULT {"script":"guardrail-unsorted-small","loop":"d3","pid":561,"warmup":{"ops":38812,"ns":6000523174},"rounds":[{"ops":33127,"ns":5000054293},{"ops":33263,"ns":5000016472.000001},{"ops":33286,"ns":5000002920.000001}]}
+--- multisig-sm-01: process 569
+PVB_LOOP d3 multisig-sm-01
+d3 multisig-sm-01 pid 569 warm-up: 6.00 s, 5905 ops, 1016635 ns/op, 6 slices, steady
+PVB_WARMUP {"script":"multisig-sm-01","loop":"d3","slices":[{"ops":968,"ns":1000032507},{"ops":961,"ns":1000624879},{"ops":968,"ns":1001052974.0000001},{"ops":987,"ns":1000887235.0000001},{"ops":1009,"ns":1000011845.9999994},{"ops":1012,"ns":1000621423.9999999}],"capped":false,"end":"steady"}
+d3 multisig-sm-01 pid 569 round 1: 5.00 s, 5039 ops, 992353 ns/op
+d3 multisig-sm-01 pid 569 round 2: 5.00 s, 5037 ops, 992813 ns/op
+d3 multisig-sm-01 pid 569 round 3: 5.00 s, 5032 ops, 993754 ns/op
+PVB_RESULT {"script":"multisig-sm-01","loop":"d3","pid":569,"warmup":{"ops":5905,"ns":6003230864.999999},"rounds":[{"ops":5039,"ns":5000465018.999999},{"ops":5037,"ns":5000799540},{"ops":5032,"ns":5000570782.999999}]}
+--- multisig-sm-02: process 577
+PVB_LOOP d3 multisig-sm-02
+d3 multisig-sm-02 pid 577 warm-up: 6.00 s, 6018 ops, 997704 ns/op, 6 slices, steady
+PVB_WARMUP {"script":"multisig-sm-02","loop":"d3","slices":[{"ops":933,"ns":1000567270.9999999},{"ops":1015,"ns":1000857817.9999998},{"ops":1022,"ns":1000981943.9999996},{"ops":1017,"ns":1000821823.0000002},{"ops":1016,"ns":1000804204.9999994},{"ops":1015,"ns":1000146797.0000004}],"capped":false,"end":"steady"}
+d3 multisig-sm-02 pid 577 round 1: 5.00 s, 5095 ops, 981371 ns/op
+d3 multisig-sm-02 pid 577 round 2: 5.00 s, 5097 ops, 981070 ns/op
+d3 multisig-sm-02 pid 577 round 3: 5.00 s, 5095 ops, 981521 ns/op
+PVB_RESULT {"script":"multisig-sm-02","loop":"d3","pid":577,"warmup":{"ops":6018,"ns":6004179857.999998},"rounds":[{"ops":5095,"ns":5000085165},{"ops":5097,"ns":5000514751.000001},{"ops":5095,"ns":5000847111.999999}]}
+--- multisig-sm-03: process 585
+PVB_LOOP d3 multisig-sm-03
+d3 multisig-sm-03 pid 585 warm-up: 6.00 s, 6205 ops, 967302 ns/op, 6 slices, steady
+PVB_WARMUP {"script":"multisig-sm-03","loop":"d3","slices":[{"ops":963,"ns":1000607775.0000001},{"ops":1045,"ns":1000790454.9999999},{"ops":1050,"ns":1000067163.0000001},{"ops":1046,"ns":1000510425.0000004},{"ops":1051,"ns":1000128124.9999993},{"ops":1050,"ns":1000003492.0000007}],"capped":false,"end":"steady"}
+d3 multisig-sm-03 pid 585 round 1: 5.00 s, 5263 ops, 950085 ns/op
+d3 multisig-sm-03 pid 585 round 2: 5.00 s, 5278 ops, 947488 ns/op
+d3 multisig-sm-03 pid 585 round 3: 5.00 s, 5278 ops, 947399 ns/op
+PVB_RESULT {"script":"multisig-sm-03","loop":"d3","pid":585,"warmup":{"ops":6205,"ns":6002107435.000001},"rounds":[{"ops":5263,"ns":5000297421},{"ops":5278,"ns":5000841246},{"ops":5278,"ns":5000370424.999999}]}
+--- multisig-sm-04: process 593
+PVB_LOOP d3 multisig-sm-04
+d3 multisig-sm-04 pid 593 warm-up: 6.00 s, 6159 ops, 974504 ns/op, 6 slices, steady
+PVB_WARMUP {"script":"multisig-sm-04","loop":"d3","slices":[{"ops":996,"ns":1000963820.9999999},{"ops":1030,"ns":1000224532.9999999},{"ops":1034,"ns":1000054754.0000002},{"ops":1030,"ns":1000375901.0000004},{"ops":1034,"ns":1000114893.0000004},{"ops":1035,"ns":1000233376.0000001}],"capped":false,"end":"steady"}
+d3 multisig-sm-04 pid 593 round 1: 5.00 s, 5157 ops, 969683 ns/op
+d3 multisig-sm-04 pid 593 round 2: 5.00 s, 5174 ops, 966455 ns/op
+d3 multisig-sm-04 pid 593 round 3: 5.00 s, 5155 ops, 970053 ns/op
+PVB_RESULT {"script":"multisig-sm-04","loop":"d3","pid":593,"warmup":{"ops":6159,"ns":6001967278.000001},"rounds":[{"ops":5157,"ns":5000656199.999999},{"ops":5174,"ns":5000439426.000001},{"ops":5155,"ns":5000623604}]}
+--- multisig-sm-05: process 601
+PVB_LOOP d3 multisig-sm-05
+d3 multisig-sm-05 pid 601 warm-up: 5.00 s, 3461 ops, 1445356 ns/op, 5 slices, steady
+PVB_WARMUP {"script":"multisig-sm-05","loop":"d3","slices":[{"ops":701,"ns":1000085455},{"ops":698,"ns":1000295156.0000001},{"ops":687,"ns":1000184613.0000004},{"ops":687,"ns":1000601213.9999998},{"ops":688,"ns":1001211536.0000007}],"capped":false,"end":"steady"}
+d3 multisig-sm-05 pid 601 round 1: 5.00 s, 3598 ops, 1389847 ns/op
+d3 multisig-sm-05 pid 601 round 2: 5.00 s, 3597 ops, 1390383 ns/op
+d3 multisig-sm-05 pid 601 round 3: 5.00 s, 3586 ops, 1394585 ns/op
+PVB_RESULT {"script":"multisig-sm-05","loop":"d3","pid":601,"warmup":{"ops":3461,"ns":5002377974.000001},"rounds":[{"ops":3598,"ns":5000668955.000001},{"ops":3597,"ns":5001206102},{"ops":3586,"ns":5000982281.999999}]}
+--- multisig-sm-06: process 609
+PVB_LOOP d3 multisig-sm-06
+d3 multisig-sm-06 pid 609 warm-up: 9.01 s, 8167 ops, 1102676 ns/op, 9 slices, steady
+PVB_WARMUP {"script":"multisig-sm-06","loop":"d3","slices":[{"ops":597,"ns":1000080326},{"ops":725,"ns":1000238596.9999998},{"ops":940,"ns":1000054986.0000001},{"ops":953,"ns":1000665195.9999999},{"ops":986,"ns":1000800896.0000002},{"ops":988,"ns":1000902652.0000007},{"ops":995,"ns":1000975676},{"ops":994,"ns":1000843642.0000007},{"ops":989,"ns":1000993120.9999995}],"capped":false,"end":"steady"}
+d3 multisig-sm-06 pid 609 round 1: 5.00 s, 4970 ops, 1006152 ns/op
+d3 multisig-sm-06 pid 609 round 2: 5.00 s, 4981 ops, 1003890 ns/op
+d3 multisig-sm-06 pid 609 round 3: 5.00 s, 4984 ops, 1003261 ns/op
+PVB_RESULT {"script":"multisig-sm-06","loop":"d3","pid":609,"warmup":{"ops":8167,"ns":9005555092.000002},"rounds":[{"ops":4970,"ns":5000576128.000001},{"ops":4981,"ns":5000376672.999999},{"ops":4984,"ns":5000252107.999997}]}
+--- multisig-sm-07: process 617
+PVB_LOOP d3 multisig-sm-07
+d3 multisig-sm-07 pid 617 warm-up: 6.00 s, 5952 ops, 1008615 ns/op, 6 slices, steady
+PVB_WARMUP {"script":"multisig-sm-07","loop":"d3","slices":[{"ops":939,"ns":1000732875.0000001},{"ops":1004,"ns":1000724708.0000002},{"ops":1004,"ns":1000751974.0000002},{"ops":1007,"ns":1000122019.9999998},{"ops":1001,"ns":1000496997.9999996},{"ops":997,"ns":1000450542.9999999}],"capped":false,"end":"steady"}
+d3 multisig-sm-07 pid 617 round 1: 5.00 s, 5042 ops, 991789 ns/op
+d3 multisig-sm-07 pid 617 round 2: 5.00 s, 5062 ops, 987772 ns/op
+d3 multisig-sm-07 pid 617 round 3: 5.00 s, 5054 ops, 989393 ns/op
+PVB_RESULT {"script":"multisig-sm-07","loop":"d3","pid":617,"warmup":{"ops":5952,"ns":6003279118.000001},"rounds":[{"ops":5042,"ns":5000598322},{"ops":5062,"ns":5000102067.000002},{"ops":5054,"ns":5000390118.000001}]}
+--- multisig-sm-08: process 625
+PVB_LOOP d3 multisig-sm-08
+d3 multisig-sm-08 pid 625 warm-up: 5.00 s, 5140 ops, 973323 ns/op, 5 slices, steady
+PVB_WARMUP {"script":"multisig-sm-08","loop":"d3","slices":[{"ops":1007,"ns":1000036092},{"ops":1025,"ns":1000175005.9999999},{"ops":1027,"ns":1000941652},{"ops":1037,"ns":1000944450},{"ops":1044,"ns":1000784041.9999998}],"capped":false,"end":"steady"}
+d3 multisig-sm-08 pid 625 round 1: 5.00 s, 5193 ops, 962976 ns/op
+d3 multisig-sm-08 pid 625 round 2: 5.00 s, 5234 ops, 955443 ns/op
+d3 multisig-sm-08 pid 625 round 3: 5.00 s, 5239 ops, 954452 ns/op
+PVB_RESULT {"script":"multisig-sm-08","loop":"d3","pid":625,"warmup":{"ops":5140,"ns":5002881242},"rounds":[{"ops":5193,"ns":5000733799.000001},{"ops":5234,"ns":5000786915.000001},{"ops":5239,"ns":5000373688.999998}]}
+--- multisig-sm-09: process 633
+PVB_LOOP d3 multisig-sm-09
+d3 multisig-sm-09 pid 633 warm-up: 5.00 s, 5104 ops, 979844 ns/op, 5 slices, steady
+PVB_WARMUP {"script":"multisig-sm-09","loop":"d3","slices":[{"ops":1019,"ns":1000193807.0000001},{"ops":1040,"ns":1000257877},{"ops":991,"ns":1000149005.9999996},{"ops":1035,"ns":1000523854},{"ops":1019,"ns":1000001201}],"capped":false,"end":"steady"}
+d3 multisig-sm-09 pid 633 round 1: 5.00 s, 5157 ops, 969739 ns/op
+d3 multisig-sm-09 pid 633 round 2: 5.00 s, 5150 ops, 970962 ns/op
+d3 multisig-sm-09 pid 633 round 3: 5.00 s, 5155 ops, 969941 ns/op
+PVB_RESULT {"script":"multisig-sm-09","loop":"d3","pid":633,"warmup":{"ops":5104,"ns":5001125745},"rounds":[{"ops":5157,"ns":5000945516.999999},{"ops":5150,"ns":5000452257.000001},{"ops":5155,"ns":5000045565.999999}]}
+--- multisig-sm-10: process 641
+PVB_LOOP d3 multisig-sm-10
+d3 multisig-sm-10 pid 641 warm-up: 6.00 s, 4322 ops, 1389043 ns/op, 6 slices, steady
+PVB_WARMUP {"script":"multisig-sm-10","loop":"d3","slices":[{"ops":672,"ns":1000647371.9999999},{"ops":729,"ns":1000459181.9999999},{"ops":729,"ns":1000196312},{"ops":730,"ns":1000483905.9999999},{"ops":728,"ns":1000582007.9999994},{"ops":734,"ns":1001074362.0000002}],"capped":false,"end":"steady"}
+d3 multisig-sm-10 pid 641 round 1: 5.00 s, 3629 ops, 1377861 ns/op
+d3 multisig-sm-10 pid 641 round 2: 5.00 s, 3621 ops, 1381127 ns/op
+d3 multisig-sm-10 pid 641 round 3: 5.00 s, 3611 ops, 1384775 ns/op
+PVB_RESULT {"script":"multisig-sm-10","loop":"d3","pid":641,"warmup":{"ops":4322,"ns":6003443141.999999},"rounds":[{"ops":3629,"ns":5000257914.000001},{"ops":3621,"ns":5001062171},{"ops":3611,"ns":5000422275.999999}]}
+--- ping-pong-1: process 649
+PVB_LOOP d3 ping-pong-1
+d3 ping-pong-1 pid 649 warm-up: 6.00 s, 7670 ops, 782637 ns/op, 6 slices, steady
+PVB_WARMUP {"script":"ping-pong-1","loop":"d3","slices":[{"ops":1234,"ns":1000512354.0000001},{"ops":1292,"ns":1000351304},{"ops":1286,"ns":1000752661.9999999},{"ops":1286,"ns":1000207124.9999999},{"ops":1288,"ns":1000616081.9999995},{"ops":1284,"ns":1000386151.0000006}],"capped":false,"end":"steady"}
+d3 ping-pong-1 pid 649 round 1: 5.00 s, 6414 ops, 779578 ns/op
+d3 ping-pong-1 pid 649 round 2: 5.00 s, 6453 ops, 774943 ns/op
+d3 ping-pong-1 pid 649 round 3: 5.00 s, 6469 ops, 772993 ns/op
+PVB_RESULT {"script":"ping-pong-1","loop":"d3","pid":649,"warmup":{"ops":7670,"ns":6002825678.000001},"rounds":[{"ops":6414,"ns":5000215427},{"ops":6453,"ns":5000704905.999999},{"ops":6469,"ns":5000490197.999999}]}
+--- ping-pong-2: process 657
+PVB_LOOP d3 ping-pong-2
+d3 ping-pong-2 pid 657 warm-up: 5.00 s, 6343 ops, 788559 ns/op, 5 slices, steady
+PVB_WARMUP {"script":"ping-pong-2","loop":"d3","slices":[{"ops":1234,"ns":1000590212.0000001},{"ops":1270,"ns":1000048869.9999999},{"ops":1266,"ns":1000195415.0000001},{"ops":1286,"ns":1000632615},{"ops":1287,"ns":1000364235.0000005}],"capped":false,"end":"steady"}
+d3 ping-pong-2 pid 657 round 1: 5.00 s, 6431 ops, 777555 ns/op
+d3 ping-pong-2 pid 657 round 2: 5.00 s, 6427 ops, 778014 ns/op
+d3 ping-pong-2 pid 657 round 3: 5.00 s, 6413 ops, 779721 ns/op
+PVB_RESULT {"script":"ping-pong-2","loop":"d3","pid":657,"warmup":{"ops":6343,"ns":5001831347},"rounds":[{"ops":6431,"ns":5000457576.999999},{"ops":6427,"ns":5000294351},{"ops":6413,"ns":5000351576.999999}]}
+--- ping-pong_2-1: process 665
+PVB_LOOP d3 ping-pong_2-1
+d3 ping-pong_2-1 pid 665 warm-up: 14.00 s, 28058 ops, 499098 ns/op, 14 slices, steady
+PVB_WARMUP {"script":"ping-pong_2-1","loop":"d3","slices":[{"ops":1821,"ns":1000019299},{"ops":2017,"ns":1000005431.9999999},{"ops":2026,"ns":1000293166.9999998},{"ops":1945,"ns":1000470926.9999999},{"ops":2016,"ns":1000170619.9999994},{"ops":2027,"ns":1000115329.0000002},{"ops":2043,"ns":1000438788.9999998},{"ops":2029,"ns":1000321074.0000004},{"ops":1958,"ns":1000175119.0000005},{"ops":2034,"ns":1000183382.9999996},{"ops":2041,"ns":1000408134.9999996},{"ops":2036,"ns":1000311482.9999995},{"ops":2039,"ns":1000499889.0000006},{"ops":2026,"ns":1000270638}],"capped":false,"end":"steady"}
+d3 ping-pong_2-1 pid 665 round 1: 5.00 s, 10151 ops, 492565 ns/op
+d3 ping-pong_2-1 pid 665 round 2: 5.00 s, 10174 ops, 491480 ns/op
+d3 ping-pong_2-1 pid 665 round 3: 5.00 s, 10212 ops, 489659 ns/op
+PVB_RESULT {"script":"ping-pong_2-1","loop":"d3","pid":665,"warmup":{"ops":28058,"ns":14003683284},"rounds":[{"ops":10151,"ns":5000025047.999999},{"ops":10174,"ns":5000313538.000002},{"ops":10212,"ns":5000394093.999999}]}
+--- prism-1: process 673
+PVB_LOOP d3 prism-1
+d3 prism-1 pid 673 warm-up: 6.00 s, 17873 ops, 335770 ns/op, 6 slices, steady
+PVB_WARMUP {"script":"prism-1","loop":"d3","slices":[{"ops":2652,"ns":1000108613.9999999},{"ops":3035,"ns":1000262667.9999999},{"ops":3046,"ns":1000187498.0000002},{"ops":3044,"ns":1000154371.0000001},{"ops":3052,"ns":1000192192},{"ops":3044,"ns":1000302990.9999995}],"capped":false,"end":"steady"}
+d3 prism-1 pid 673 round 1: 5.00 s, 14764 ops, 338679 ns/op
+d3 prism-1 pid 673 round 2: 5.00 s, 14755 ops, 338886 ns/op
+d3 prism-1 pid 673 round 3: 5.00 s, 14613 ops, 342170 ns/op
+PVB_RESULT {"script":"prism-1","loop":"d3","pid":673,"warmup":{"ops":17873,"ns":6001208334},"rounds":[{"ops":14764,"ns":5000252698},{"ops":14755,"ns":5000269308.000001},{"ops":14613,"ns":5000134536.999998}]}
+--- prism-2: process 681
+PVB_LOOP d3 prism-2
+d3 prism-2 pid 681 warm-up: 5.00 s, 4985 ops, 1003814 ns/op, 5 slices, steady
+PVB_WARMUP {"script":"prism-2","loop":"d3","slices":[{"ops":981,"ns":1001086896},{"ops":999,"ns":1000832957.0000001},{"ops":1000,"ns":1000850117},{"ops":998,"ns":1000293561.9999999},{"ops":1007,"ns":1000951585.0000002}],"capped":false,"end":"steady"}
+d3 prism-2 pid 681 round 1: 5.00 s, 5052 ops, 989852 ns/op
+d3 prism-2 pid 681 round 2: 5.00 s, 5070 ops, 986224 ns/op
+d3 prism-2 pid 681 round 3: 5.00 s, 5058 ops, 988571 ns/op
+PVB_RESULT {"script":"prism-2","loop":"d3","pid":681,"warmup":{"ops":4985,"ns":5004015117},"rounds":[{"ops":5052,"ns":5000730288.000001},{"ops":5070,"ns":5000153801},{"ops":5058,"ns":5000193412.000001}]}
+--- prism-3: process 689
+PVB_LOOP d3 prism-3
+d3 prism-3 pid 689 warm-up: 6.00 s, 6565 ops, 914408 ns/op, 6 slices, steady
+PVB_WARMUP {"script":"prism-3","loop":"d3","slices":[{"ops":1004,"ns":1000404206.9999999},{"ops":1117,"ns":1000789720},{"ops":1119,"ns":1000401257},{"ops":1107,"ns":1000660069.9999999},{"ops":1108,"ns":1000512590.0000002},{"ops":1110,"ns":1000321216.0000002}],"capped":false,"end":"steady"}
+d3 prism-3 pid 689 round 1: 5.00 s, 5540 ops, 902530 ns/op
+d3 prism-3 pid 689 round 2: 5.00 s, 5549 ops, 901087 ns/op
+d3 prism-3 pid 689 round 3: 5.00 s, 5543 ops, 902162 ns/op
+PVB_RESULT {"script":"prism-3","loop":"d3","pid":689,"warmup":{"ops":6565,"ns":6003089060},"rounds":[{"ops":5540,"ns":5000013675},{"ops":5549,"ns":5000132991.999999},{"ops":5543,"ns":5000682535.999998}]}
+--- pubkey-1: process 697
+PVB_LOOP d3 pubkey-1
+d3 pubkey-1 pid 697 warm-up: 6.00 s, 20673 ops, 290266 ns/op, 6 slices, steady
+PVB_WARMUP {"script":"pubkey-1","loop":"d3","slices":[{"ops":3121,"ns":1000148399.0000001},{"ops":3517,"ns":1000061652.0000001},{"ops":3497,"ns":1000212400.0000004},{"ops":3504,"ns":1000076509.9999999},{"ops":3522,"ns":1000113276.9999999},{"ops":3512,"ns":1000046489.0000002}],"capped":false,"end":"steady"}
+d3 pubkey-1 pid 697 round 1: 5.00 s, 17637 ops, 283508 ns/op
+d3 pubkey-1 pid 697 round 2: 5.00 s, 17510 ops, 285564 ns/op
+d3 pubkey-1 pid 697 round 3: 5.00 s, 17516 ops, 285462 ns/op
+PVB_RESULT {"script":"pubkey-1","loop":"d3","pid":697,"warmup":{"ops":20673,"ns":6000658727},"rounds":[{"ops":17637,"ns":5000237974},{"ops":17510,"ns":5000231570},{"ops":17516,"ns":5000152285}]}
+--- stablecoin_1-1: process 705
+PVB_LOOP d3 stablecoin_1-1
+d3 stablecoin_1-1 pid 705 warm-up: 6.01 s, 2538 ops, 2368512 ns/op, 6 slices, steady
+PVB_WARMUP {"script":"stablecoin_1-1","loop":"d3","slices":[{"ops":400,"ns":1000378049.0000001},{"ops":419,"ns":1002029674.9999998},{"ops":425,"ns":1002272383},{"ops":432,"ns":1001708417.0000002},{"ops":432,"ns":1001800831.0000005},{"ops":430,"ns":1003093847.0000001}],"capped":false,"end":"steady"}
+d3 stablecoin_1-1 pid 705 round 1: 5.00 s, 2132 ops, 2346325 ns/op
+d3 stablecoin_1-1 pid 705 round 2: 5.00 s, 2146 ops, 2330810 ns/op
+d3 stablecoin_1-1 pid 705 round 3: 5.00 s, 2167 ops, 2307587 ns/op
+PVB_RESULT {"script":"stablecoin_1-1","loop":"d3","pid":705,"warmup":{"ops":2538,"ns":6011283202},"rounds":[{"ops":2132,"ns":5002363851.999999},{"ops":2146,"ns":5001919076},{"ops":2167,"ns":5000541906}]}
+--- stablecoin_1-2: process 713
+PVB_LOOP d3 stablecoin_1-2
+d3 stablecoin_1-2 pid 713 warm-up: 11.00 s, 28517 ops, 385820 ns/op, 11 slices, steady
+PVB_WARMUP {"script":"stablecoin_1-2","loop":"d3","slices":[{"ops":2341,"ns":1000008687},{"ops":2622,"ns":1000296681.9999999},{"ops":2631,"ns":1000215303},{"ops":2648,"ns":1000231670.0000001},{"ops":2636,"ns":1000358132.0000002},{"ops":2492,"ns":1000150852.0000007},{"ops":2612,"ns":1000367040.9999995},{"ops":2643,"ns":1000247784.0000001},{"ops":2636,"ns":1000137960.000001},{"ops":2618,"ns":1000232366.0000002},{"ops":2638,"ns":1000183675.0000002}],"capped":false,"end":"steady"}
+d3 stablecoin_1-2 pid 713 round 1: 5.00 s, 12967 ops, 385597 ns/op
+d3 stablecoin_1-2 pid 713 round 2: 5.00 s, 13011 ops, 384306 ns/op
+d3 stablecoin_1-2 pid 713 round 3: 5.00 s, 13009 ops, 384374 ns/op
+PVB_RESULT {"script":"stablecoin_1-2","loop":"d3","pid":713,"warmup":{"ops":28517,"ns":11002430152},"rounds":[{"ops":12967,"ns":5000034879.999999},{"ops":13011,"ns":5000200088.000001},{"ops":13009,"ns":5000323292.000001}]}
+--- stablecoin_1-3: process 721
+PVB_LOOP d3 stablecoin_1-3
+d3 stablecoin_1-3 pid 721 warm-up: 6.01 s, 2265 ops, 2652785 ns/op, 6 slices, steady
+PVB_WARMUP {"script":"stablecoin_1-3","loop":"d3","slices":[{"ops":357,"ns":1002586347},{"ops":382,"ns":1001985755.9999998},{"ops":383,"ns":1000614765.0000002},{"ops":382,"ns":1002520855.0000002},{"ops":381,"ns":1000767649.9999998},{"ops":380,"ns":1000083654}],"capped":false,"end":"steady"}
+d3 stablecoin_1-3 pid 721 round 1: 5.00 s, 1915 ops, 2611953 ns/op
+d3 stablecoin_1-3 pid 721 round 2: 5.00 s, 1909 ops, 2619481 ns/op
+d3 stablecoin_1-3 pid 721 round 3: 5.00 s, 1913 ops, 2614479 ns/op
+PVB_RESULT {"script":"stablecoin_1-3","loop":"d3","pid":721,"warmup":{"ops":2265,"ns":6008559027},"rounds":[{"ops":1915,"ns":5001890368.000001},{"ops":1909,"ns":5000588787.999999},{"ops":1913,"ns":5001499272.999999}]}
+--- stablecoin_1-4: process 729
+PVB_LOOP d3 stablecoin_1-4
+d3 stablecoin_1-4 pid 729 warm-up: 6.00 s, 14563 ops, 412091 ns/op, 6 slices, steady
+PVB_WARMUP {"script":"stablecoin_1-4","loop":"d3","slices":[{"ops":2269,"ns":1000151772.9999999},{"ops":2449,"ns":1000410734.9999998},{"ops":2450,"ns":1000256165.0000002},{"ops":2463,"ns":1000112551.0000001},{"ops":2461,"ns":1000115827.9999995},{"ops":2471,"ns":1000231703.9999998}],"capped":false,"end":"steady"}
+d3 stablecoin_1-4 pid 729 round 1: 5.00 s, 12488 ops, 400403 ns/op
+d3 stablecoin_1-4 pid 729 round 2: 5.00 s, 12476 ops, 400779 ns/op
+d3 stablecoin_1-4 pid 729 round 3: 5.00 s, 12536 ops, 398873 ns/op
+PVB_RESULT {"script":"stablecoin_1-4","loop":"d3","pid":729,"warmup":{"ops":14563,"ns":6001278756},"rounds":[{"ops":12488,"ns":5000233923},{"ops":12476,"ns":5000118585},{"ops":12536,"ns":5000277919.000002}]}
+--- stablecoin_1-5: process 737
+PVB_LOOP d3 stablecoin_1-5
+d3 stablecoin_1-5 pid 737 warm-up: 6.01 s, 1891 ops, 3177575 ns/op, 6 slices, steady
+PVB_WARMUP {"script":"stablecoin_1-5","loop":"d3","slices":[{"ops":307,"ns":1001067977},{"ops":317,"ns":1000992025},{"ops":318,"ns":1000892167},{"ops":316,"ns":1002763864.0000005},{"ops":316,"ns":1000011185.9999998},{"ops":317,"ns":1003066513.9999992}],"capped":false,"end":"steady"}
+d3 stablecoin_1-5 pid 737 round 1: 5.00 s, 1584 ops, 3157265 ns/op
+d3 stablecoin_1-5 pid 737 round 2: 5.00 s, 1590 ops, 3146609 ns/op
+d3 stablecoin_1-5 pid 737 round 3: 5.00 s, 1589 ops, 3146927 ns/op
+PVB_RESULT {"script":"stablecoin_1-5","loop":"d3","pid":737,"warmup":{"ops":1891,"ns":6008793732.999999},"rounds":[{"ops":1584,"ns":5001107105.000001},{"ops":1590,"ns":5003108104.999999},{"ops":1589,"ns":5000467746.999999}]}
+--- stablecoin_1-6: process 745
+PVB_LOOP d3 stablecoin_1-6
+d3 stablecoin_1-6 pid 745 warm-up: 6.00 s, 11740 ops, 511229 ns/op, 6 slices, steady
+PVB_WARMUP {"script":"stablecoin_1-6","loop":"d3","slices":[{"ops":1776,"ns":1000374438},{"ops":1989,"ns":1000199095.9999999},{"ops":1996,"ns":1000469494.9999999},{"ops":2003,"ns":1000046652},{"ops":1996,"ns":1000481257.9999998},{"ops":1980,"ns":1000257834}],"capped":false,"end":"steady"}
+d3 stablecoin_1-6 pid 745 round 1: 5.00 s, 9962 ops, 501942 ns/op
+d3 stablecoin_1-6 pid 745 round 2: 5.00 s, 9953 ops, 502386 ns/op
+d3 stablecoin_1-6 pid 745 round 3: 5.00 s, 9941 ops, 502972 ns/op
+PVB_RESULT {"script":"stablecoin_1-6","loop":"d3","pid":745,"warmup":{"ops":11740,"ns":6001828773},"rounds":[{"ops":9962,"ns":5000349444},{"ops":9953,"ns":5000249072.000001},{"ops":9941,"ns":5000039848}]}
+--- stablecoin_2-1: process 753
+PVB_LOOP d3 stablecoin_2-1
+d3 stablecoin_2-1 pid 753 warm-up: 5.01 s, 2105 ops, 2378207 ns/op, 5 slices, steady
+PVB_WARMUP {"script":"stablecoin_2-1","loop":"d3","slices":[{"ops":412,"ns":1001517550},{"ops":427,"ns":1000037945.9999999},{"ops":422,"ns":1000570681.0000001},{"ops":423,"ns":1001996647.0000004},{"ops":421,"ns":1002003600}],"capped":false,"end":"steady"}
+d3 stablecoin_2-1 pid 753 round 1: 5.00 s, 2112 ops, 2367668 ns/op
+d3 stablecoin_2-1 pid 753 round 2: 5.00 s, 2175 ops, 2299274 ns/op
+d3 stablecoin_2-1 pid 753 round 3: 5.00 s, 2177 ops, 2297175 ns/op
+PVB_RESULT {"script":"stablecoin_2-1","loop":"d3","pid":753,"warmup":{"ops":2105,"ns":5006126424},"rounds":[{"ops":2112,"ns":5000514282.000001},{"ops":2175,"ns":5000920620.999999},{"ops":2177,"ns":5000949202}]}
+--- stablecoin_2-2: process 761
+PVB_LOOP d3 stablecoin_2-2
+d3 stablecoin_2-2 pid 761 warm-up: 6.00 s, 15370 ops, 390455 ns/op, 6 slices, steady
+PVB_WARMUP {"script":"stablecoin_2-2","loop":"d3","slices":[{"ops":2278,"ns":1000622181.0000001},{"ops":2560,"ns":1000176653.9999999},{"ops":2607,"ns":1000000552},{"ops":2626,"ns":1000254304.9999999},{"ops":2647,"ns":1000182988.9999994},{"ops":2652,"ns":1000059926.9999993}],"capped":false,"end":"steady"}
+d3 stablecoin_2-2 pid 761 round 1: 5.00 s, 13173 ops, 379570 ns/op
+d3 stablecoin_2-2 pid 761 round 2: 5.00 s, 13166 ops, 379780 ns/op
+d3 stablecoin_2-2 pid 761 round 3: 5.00 s, 13173 ops, 379576 ns/op
+PVB_RESULT {"script":"stablecoin_2-2","loop":"d3","pid":761,"warmup":{"ops":15370,"ns":6001296607.999998},"rounds":[{"ops":13173,"ns":5000077325.000001},{"ops":13166,"ns":5000177071},{"ops":13173,"ns":5000150367}]}
+--- stablecoin_2-3: process 769
+PVB_LOOP d3 stablecoin_2-3
+d3 stablecoin_2-3 pid 769 warm-up: 6.01 s, 2256 ops, 2661792 ns/op, 6 slices, steady
+PVB_WARMUP {"script":"stablecoin_2-3","loop":"d3","slices":[{"ops":354,"ns":1000117452.0000001},{"ops":380,"ns":1000575784.0000001},{"ops":379,"ns":1002046018},{"ops":382,"ns":1000105018.9999996},{"ops":382,"ns":1001876715.0000004},{"ops":379,"ns":1000281669}],"capped":false,"end":"steady"}
+d3 stablecoin_2-3 pid 769 round 1: 5.00 s, 1907 ops, 2622397 ns/op
+d3 stablecoin_2-3 pid 769 round 2: 5.00 s, 1919 ops, 2606159 ns/op
+d3 stablecoin_2-3 pid 769 round 3: 5.00 s, 1919 ops, 2606483 ns/op
+PVB_RESULT {"script":"stablecoin_2-3","loop":"d3","pid":769,"warmup":{"ops":2256,"ns":6005002657},"rounds":[{"ops":1907,"ns":5000911184},{"ops":1919,"ns":5001218550},{"ops":1919,"ns":5001840549.999999}]}
+--- stablecoin_2-4: process 777
+PVB_LOOP d3 stablecoin_2-4
+d3 stablecoin_2-4 pid 777 warm-up: 6.00 s, 14660 ops, 409353 ns/op, 6 slices, steady
+PVB_WARMUP {"script":"stablecoin_2-4","loop":"d3","slices":[{"ops":2183,"ns":1000140133.9999999},{"ops":2494,"ns":1000142871},{"ops":2496,"ns":1000271806.0000002},{"ops":2507,"ns":1000181533},{"ops":2497,"ns":1000255315.0000004},{"ops":2483,"ns":1000123207.0000006}],"capped":false,"end":"steady"}
+d3 stablecoin_2-4 pid 777 round 1: 5.00 s, 12348 ops, 404933 ns/op
+d3 stablecoin_2-4 pid 777 round 2: 5.00 s, 12419 ops, 402632 ns/op
+d3 stablecoin_2-4 pid 777 round 3: 5.00 s, 12437 ops, 402028 ns/op
+PVB_RESULT {"script":"stablecoin_2-4","loop":"d3","pid":777,"warmup":{"ops":14660,"ns":6001114866.000001},"rounds":[{"ops":12348,"ns":5000115941.999999},{"ops":12419,"ns":5000285199},{"ops":12437,"ns":5000026491.999999}]}
+--- token-account-1: process 785
+PVB_LOOP d3 token-account-1
+d3 token-account-1 pid 785 warm-up: 6.00 s, 12692 ops, 472869 ns/op, 6 slices, steady
+PVB_WARMUP {"script":"token-account-1","loop":"d3","slices":[{"ops":2015,"ns":1000011026.9999999},{"ops":2120,"ns":1000495526.9999998},{"ops":2133,"ns":1000408175.9999999},{"ops":2147,"ns":1000276171},{"ops":2136,"ns":1000329503.0000004},{"ops":2141,"ns":1000136033.9999992}],"capped":false,"end":"steady"}
+d3 token-account-1 pid 785 round 1: 5.00 s, 10801 ops, 462947 ns/op
+d3 token-account-1 pid 785 round 2: 5.00 s, 10786 ops, 463565 ns/op
+d3 token-account-1 pid 785 round 3: 5.00 s, 10819 ops, 462185 ns/op
+PVB_RESULT {"script":"token-account-1","loop":"d3","pid":785,"warmup":{"ops":12692,"ns":6001656437.999999},"rounds":[{"ops":10801,"ns":5000291904},{"ops":10786,"ns":5000016982.000001},{"ops":10819,"ns":5000384085}]}
+--- token-account-2: process 793
+PVB_LOOP d3 token-account-2
+d3 token-account-2 pid 793 warm-up: 6.00 s, 7365 ops, 814965 ns/op, 6 slices, steady
+PVB_WARMUP {"script":"token-account-2","loop":"d3","slices":[{"ops":1135,"ns":1000569781.9999999},{"ops":1242,"ns":1000354879.9999999},{"ops":1250,"ns":1000073377.9999996},{"ops":1244,"ns":1000181793.0000002},{"ops":1249,"ns":1000775638.0000001},{"ops":1245,"ns":1000258681.0000002}],"capped":false,"end":"steady"}
+d3 token-account-2 pid 793 round 1: 5.00 s, 6331 ops, 789835 ns/op
+d3 token-account-2 pid 793 round 2: 5.00 s, 6340 ops, 788724 ns/op
+d3 token-account-2 pid 793 round 3: 5.00 s, 6344 ops, 788261 ns/op
+PVB_RESULT {"script":"token-account-2","loop":"d3","pid":793,"warmup":{"ops":7365,"ns":6002214152},"rounds":[{"ops":6331,"ns":5000447859},{"ops":6340,"ns":5000513147.000002},{"ops":6344,"ns":5000724904.999999}]}
+--- uniswap-1: process 801
+PVB_LOOP d3 uniswap-1
+d3 uniswap-1 pid 801 warm-up: 6.00 s, 5632 ops, 1065929 ns/op, 6 slices, steady
+PVB_WARMUP {"script":"uniswap-1","loop":"d3","slices":[{"ops":881,"ns":1000596815.0000001},{"ops":944,"ns":1000250086.0000002},{"ops":945,"ns":1000015043.9999998},{"ops":947,"ns":1000570351.0000004},{"ops":958,"ns":1000938496.0000002},{"ops":957,"ns":1000940090}],"capped":false,"end":"steady"}
+d3 uniswap-1 pid 801 round 1: 5.00 s, 4773 ops, 1047593 ns/op
+d3 uniswap-1 pid 801 round 2: 5.00 s, 4784 ops, 1045169 ns/op
+d3 uniswap-1 pid 801 round 3: 5.00 s, 4778 ops, 1046463 ns/op
+PVB_RESULT {"script":"uniswap-1","loop":"d3","pid":801,"warmup":{"ops":5632,"ns":6003310882.000001},"rounds":[{"ops":4773,"ns":5000162184},{"ops":4784,"ns":5000086278.000001},{"ops":4778,"ns":5000002538.999999}]}
+--- uniswap-2: process 809
+PVB_LOOP d3 uniswap-2
+d3 uniswap-2 pid 809 warm-up: 6.00 s, 11227 ops, 534548 ns/op, 6 slices, steady
+PVB_WARMUP {"script":"uniswap-2","loop":"d3","slices":[{"ops":1728,"ns":1000005378.0000001},{"ops":1893,"ns":1000218200},{"ops":1879,"ns":1000410871.9999999},{"ops":1910,"ns":1000238323},{"ops":1907,"ns":1000211462.9999996},{"ops":1910,"ns":1000289322.0000006}],"capped":false,"end":"steady"}
+d3 uniswap-2 pid 809 round 1: 5.00 s, 8256 ops, 605655 ns/op
+d3 uniswap-2 pid 809 round 2: 5.00 s, 8272 ops, 604486 ns/op
+d3 uniswap-2 pid 809 round 3: 5.00 s, 8262 ops, 605242 ns/op
+PVB_RESULT {"script":"uniswap-2","loop":"d3","pid":809,"warmup":{"ops":11227,"ns":6001373558.000001},"rounds":[{"ops":8256,"ns":5000284315.999999},{"ops":8272,"ns":5000310922.000001},{"ops":8262,"ns":5000513441.000001}]}
+--- uniswap-3: process 817
+PVB_LOOP d3 uniswap-3
+d3 uniswap-3 pid 817 warm-up: 6.01 s, 1542 ops, 3897497 ns/op, 6 slices, steady
+PVB_WARMUP {"script":"uniswap-3","loop":"d3","slices":[{"ops":246,"ns":1002482987},{"ops":259,"ns":1001295269.9999999},{"ops":259,"ns":1001640481.9999998},{"ops":259,"ns":1000315479.9999998},{"ops":260,"ns":1002644212.9999995},{"ops":259,"ns":1001562698.0000006}],"capped":false,"end":"steady"}
+d3 uniswap-3 pid 817 round 1: 5.00 s, 1256 ops, 3981660 ns/op
+d3 uniswap-3 pid 817 round 2: 5.00 s, 1279 ops, 3910640 ns/op
+d3 uniswap-3 pid 817 round 3: 5.00 s, 1296 ops, 3859305 ns/op
+PVB_RESULT {"script":"uniswap-3","loop":"d3","pid":817,"warmup":{"ops":1542,"ns":6009941130.000001},"rounds":[{"ops":1256,"ns":5000964969},{"ops":1279,"ns":5001708542.999999},{"ops":1296,"ns":5001658993.000001}]}
+--- uniswap-4: process 825
+PVB_LOOP d3 uniswap-4
+d3 uniswap-4 pid 825 warm-up: 6.00 s, 8939 ops, 671405 ns/op, 6 slices, steady
+PVB_WARMUP {"script":"uniswap-4","loop":"d3","slices":[{"ops":1413,"ns":1000483025},{"ops":1495,"ns":1000102715},{"ops":1506,"ns":1000103378.0000002},{"ops":1519,"ns":1000174125.9999999},{"ops":1481,"ns":1000578676.0000001},{"ops":1525,"ns":1000243322.9999996}],"capped":false,"end":"steady"}
+d3 uniswap-4 pid 825 round 1: 5.00 s, 7657 ops, 653043 ns/op
+d3 uniswap-4 pid 825 round 2: 5.00 s, 7648 ops, 653792 ns/op
+d3 uniswap-4 pid 825 round 3: 5.00 s, 7400 ops, 675720 ns/op
+PVB_RESULT {"script":"uniswap-4","loop":"d3","pid":825,"warmup":{"ops":8939,"ns":6001685243},"rounds":[{"ops":7657,"ns":5000347396},{"ops":7648,"ns":5000200417},{"ops":7400,"ns":5000327851.999998}]}
+--- uniswap-5: process 833
+PVB_LOOP d3 uniswap-5
+d3 uniswap-5 pid 833 warm-up: 5.01 s, 1967 ops, 2546343 ns/op, 5 slices, steady
+PVB_WARMUP {"script":"uniswap-5","loop":"d3","slices":[{"ops":388,"ns":1002384676.0000001},{"ops":398,"ns":1002088020.9999998},{"ops":394,"ns":1000597128.9999998},{"ops":392,"ns":1002185240.0000002},{"ops":395,"ns":1001401591.0000007}],"capped":false,"end":"steady"}
+d3 uniswap-5 pid 833 round 1: 5.00 s, 2005 ops, 2494250 ns/op
+d3 uniswap-5 pid 833 round 2: 5.00 s, 1996 ops, 2505980 ns/op
+d3 uniswap-5 pid 833 round 3: 5.00 s, 2001 ops, 2499758 ns/op
+PVB_RESULT {"script":"uniswap-5","loop":"d3","pid":833,"warmup":{"ops":1967,"ns":5008656657.000001},"rounds":[{"ops":2005,"ns":5000971696.999999},{"ops":1996,"ns":5001935770},{"ops":2001,"ns":5002016233}]}
+--- uniswap-6: process 841
+PVB_LOOP d3 uniswap-6
+d3 uniswap-6 pid 841 warm-up: 6.00 s, 9546 ops, 628742 ns/op, 6 slices, steady
+PVB_WARMUP {"script":"uniswap-6","loop":"d3","slices":[{"ops":1456,"ns":1000141487.0000001},{"ops":1597,"ns":1000142308.9999999},{"ops":1608,"ns":1000436353.9999999},{"ops":1626,"ns":1000331997.0000002},{"ops":1631,"ns":1000375022.9999996},{"ops":1628,"ns":1000547875.0000002}],"capped":false,"end":"steady"}
+d3 uniswap-6 pid 841 round 1: 5.00 s, 8169 ops, 612121 ns/op
+d3 uniswap-6 pid 841 round 2: 5.00 s, 8207 ops, 609296 ns/op
+d3 uniswap-6 pid 841 round 3: 5.00 s, 8206 ops, 609357 ns/op
+PVB_RESULT {"script":"uniswap-6","loop":"d3","pid":841,"warmup":{"ops":9546,"ns":6001975045},"rounds":[{"ops":8169,"ns":5000417387},{"ops":8207,"ns":5000489546.999999},{"ops":8206,"ns":5000386511.999999}]}
+--- vesting-1: process 849
+PVB_LOOP d3 vesting-1
+d3 vesting-1 pid 849 warm-up: 5.00 s, 5684 ops, 880059 ns/op, 5 slices, steady
+PVB_WARMUP {"script":"vesting-1","loop":"d3","slices":[{"ops":1119,"ns":1000349817},{"ops":1151,"ns":1000235314.9999999},{"ops":1152,"ns":1000767357.0000001},{"ops":1135,"ns":1000692334.9999998},{"ops":1127,"ns":1000212414.0000005}],"capped":false,"end":"steady"}
+d3 vesting-1 pid 849 round 1: 5.00 s, 5699 ops, 877427 ns/op
+d3 vesting-1 pid 849 round 2: 5.00 s, 5712 ops, 875484 ns/op
+d3 vesting-1 pid 849 round 3: 5.00 s, 5732 ops, 872360 ns/op
+PVB_RESULT {"script":"vesting-1","loop":"d3","pid":849,"warmup":{"ops":5684,"ns":5002257238},"rounds":[{"ops":5699,"ns":5000458040},{"ops":5712,"ns":5000764831.999999},{"ops":5732,"ns":5000368133.999998}]}

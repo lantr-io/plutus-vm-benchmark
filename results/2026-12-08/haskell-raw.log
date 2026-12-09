@@ -1,0 +1,1538 @@
+RTS options: +RTS -T -I0 -A16m --disable-delayed-os-memory-return -RTS
+--- auction_1-1: process 127
+PlutusV3 cost model parameters: 350
+note: cost model has 350 of 369 parameters; plutus fills the missing ones with maxBound, as on the node
+PVB_LOOP d3 auction_1-1
+benchmarking d3/auction_1-1
+time                 393.8 μs   (385.7 μs .. 400.6 μs)
+                     0.998 R²   (0.996 R² .. 0.999 R²)
+mean                 382.1 μs   (378.8 μs .. 386.6 μs)
+std dev              13.05 μs   (9.991 μs .. 16.85 μs)
+variance introduced by outliers: 28% (moderately inflated)
+
+PVB_LOOP eval auction_1-1
+benchmarking eval/auction_1-1
+time                 129.1 μs   (128.7 μs .. 129.4 μs)
+                     1.000 R²   (1.000 R² .. 1.000 R²)
+mean                 129.6 μs   (129.2 μs .. 130.2 μs)
+std dev              1.646 μs   (1.281 μs .. 2.261 μs)
+
+--- auction_1-2: process 133
+PlutusV3 cost model parameters: 350
+note: cost model has 350 of 369 parameters; plutus fills the missing ones with maxBound, as on the node
+PVB_LOOP d3 auction_1-2
+benchmarking d3/auction_1-2
+time                 1.089 ms   (1.081 ms .. 1.095 ms)
+                     1.000 R²   (0.999 R² .. 1.000 R²)
+mean                 1.082 ms   (1.078 ms .. 1.087 ms)
+std dev              15.65 μs   (12.72 μs .. 21.71 μs)
+
+PVB_LOOP eval auction_1-2
+benchmarking eval/auction_1-2
+time                 422.1 μs   (417.0 μs .. 431.8 μs)
+                     0.998 R²   (0.996 R² .. 1.000 R²)
+mean                 419.7 μs   (418.0 μs .. 425.0 μs)
+std dev              9.217 μs   (3.738 μs .. 19.09 μs)
+variance introduced by outliers: 14% (moderately inflated)
+
+--- auction_1-3: process 139
+PlutusV3 cost model parameters: 350
+note: cost model has 350 of 369 parameters; plutus fills the missing ones with maxBound, as on the node
+PVB_LOOP d3 auction_1-3
+benchmarking d3/auction_1-3
+time                 1.099 ms   (1.088 ms .. 1.107 ms)
+                     1.000 R²   (0.999 R² .. 1.000 R²)
+mean                 1.102 ms   (1.097 ms .. 1.105 ms)
+std dev              13.33 μs   (10.07 μs .. 17.29 μs)
+
+PVB_LOOP eval auction_1-3
+benchmarking eval/auction_1-3
+time                 433.5 μs   (430.7 μs .. 437.4 μs)
+                     0.999 R²   (0.998 R² .. 0.999 R²)
+mean                 442.5 μs   (437.9 μs .. 451.2 μs)
+std dev              21.57 μs   (10.78 μs .. 34.01 μs)
+variance introduced by outliers: 43% (moderately inflated)
+
+--- auction_1-4: process 145
+PlutusV3 cost model parameters: 350
+note: cost model has 350 of 369 parameters; plutus fills the missing ones with maxBound, as on the node
+PVB_LOOP d3 auction_1-4
+benchmarking d3/auction_1-4
+time                 432.4 μs   (430.4 μs .. 433.9 μs)
+                     1.000 R²   (1.000 R² .. 1.000 R²)
+mean                 428.6 μs   (427.4 μs .. 429.8 μs)
+std dev              4.045 μs   (3.388 μs .. 4.914 μs)
+
+PVB_LOOP eval auction_1-4
+benchmarking eval/auction_1-4
+time                 170.8 μs   (169.9 μs .. 171.6 μs)
+                     1.000 R²   (1.000 R² .. 1.000 R²)
+mean                 170.3 μs   (169.8 μs .. 170.9 μs)
+std dev              1.842 μs   (1.534 μs .. 2.354 μs)
+
+--- auction_2-1: process 151
+PlutusV3 cost model parameters: 350
+note: cost model has 350 of 369 parameters; plutus fills the missing ones with maxBound, as on the node
+PVB_LOOP d3 auction_2-1
+benchmarking d3/auction_2-1
+time                 380.7 μs   (377.6 μs .. 385.5 μs)
+                     0.999 R²   (0.998 R² .. 1.000 R²)
+mean                 377.2 μs   (375.7 μs .. 380.0 μs)
+std dev              6.581 μs   (4.361 μs .. 10.72 μs)
+
+PVB_LOOP eval auction_2-1
+benchmarking eval/auction_2-1
+time                 130.5 μs   (130.1 μs .. 130.9 μs)
+                     1.000 R²   (1.000 R² .. 1.000 R²)
+mean                 130.4 μs   (130.1 μs .. 130.8 μs)
+std dev              1.126 μs   (818.8 ns .. 1.588 μs)
+
+--- auction_2-2: process 157
+PlutusV3 cost model parameters: 350
+note: cost model has 350 of 369 parameters; plutus fills the missing ones with maxBound, as on the node
+PVB_LOOP d3 auction_2-2
+benchmarking d3/auction_2-2
+time                 1.104 ms   (1.098 ms .. 1.108 ms)
+                     1.000 R²   (1.000 R² .. 1.000 R²)
+mean                 1.097 ms   (1.093 ms .. 1.101 ms)
+std dev              13.64 μs   (10.81 μs .. 18.43 μs)
+
+PVB_LOOP eval auction_2-2
+benchmarking eval/auction_2-2
+time                 422.2 μs   (421.2 μs .. 423.3 μs)
+                     1.000 R²   (1.000 R² .. 1.000 R²)
+mean                 421.9 μs   (421.1 μs .. 422.7 μs)
+std dev              2.679 μs   (2.177 μs .. 3.356 μs)
+
+--- auction_2-3: process 163
+PlutusV3 cost model parameters: 350
+note: cost model has 350 of 369 parameters; plutus fills the missing ones with maxBound, as on the node
+PVB_LOOP d3 auction_2-3
+benchmarking d3/auction_2-3
+time                 1.251 ms   (1.237 ms .. 1.264 ms)
+                     0.999 R²   (0.999 R² .. 1.000 R²)
+mean                 1.253 ms   (1.249 ms .. 1.258 ms)
+std dev              15.29 μs   (11.67 μs .. 22.83 μs)
+
+PVB_LOOP eval auction_2-3
+benchmarking eval/auction_2-3
+time                 540.6 μs   (538.6 μs .. 542.8 μs)
+                     1.000 R²   (1.000 R² .. 1.000 R²)
+mean                 544.3 μs   (542.7 μs .. 545.8 μs)
+std dev              5.395 μs   (4.571 μs .. 6.395 μs)
+
+--- auction_2-4: process 169
+PlutusV3 cost model parameters: 350
+note: cost model has 350 of 369 parameters; plutus fills the missing ones with maxBound, as on the node
+PVB_LOOP d3 auction_2-4
+benchmarking d3/auction_2-4
+time                 1.111 ms   (1.102 ms .. 1.118 ms)
+                     1.000 R²   (0.999 R² .. 1.000 R²)
+mean                 1.115 ms   (1.111 ms .. 1.120 ms)
+std dev              14.68 μs   (12.54 μs .. 17.61 μs)
+
+PVB_LOOP eval auction_2-4
+benchmarking eval/auction_2-4
+time                 435.3 μs   (433.3 μs .. 437.5 μs)
+                     1.000 R²   (1.000 R² .. 1.000 R²)
+mean                 437.3 μs   (435.8 μs .. 439.2 μs)
+std dev              5.748 μs   (4.234 μs .. 8.444 μs)
+
+--- auction_2-5: process 175
+PlutusV3 cost model parameters: 350
+note: cost model has 350 of 369 parameters; plutus fills the missing ones with maxBound, as on the node
+PVB_LOOP d3 auction_2-5
+benchmarking d3/auction_2-5
+time                 428.3 μs   (425.3 μs .. 431.2 μs)
+                     1.000 R²   (1.000 R² .. 1.000 R²)
+mean                 425.8 μs   (424.1 μs .. 427.4 μs)
+std dev              5.668 μs   (4.880 μs .. 6.732 μs)
+
+PVB_LOOP eval auction_2-5
+benchmarking eval/auction_2-5
+time                 173.4 μs   (173.0 μs .. 173.7 μs)
+                     1.000 R²   (1.000 R² .. 1.000 R²)
+mean                 171.8 μs   (171.1 μs .. 172.3 μs)
+std dev              1.850 μs   (1.553 μs .. 2.266 μs)
+
+--- coop-1: process 181
+PlutusV3 cost model parameters: 350
+note: cost model has 350 of 369 parameters; plutus fills the missing ones with maxBound, as on the node
+PVB_LOOP d3 coop-1
+benchmarking d3/coop-1
+time                 340.3 μs   (335.5 μs .. 345.9 μs)
+                     0.999 R²   (0.998 R² .. 1.000 R²)
+mean                 337.3 μs   (336.1 μs .. 339.7 μs)
+std dev              5.452 μs   (3.643 μs .. 9.104 μs)
+
+PVB_LOOP eval coop-1
+benchmarking eval/coop-1
+time                 180.7 μs   (180.0 μs .. 181.5 μs)
+                     1.000 R²   (1.000 R² .. 1.000 R²)
+mean                 180.8 μs   (180.3 μs .. 181.3 μs)
+std dev              1.498 μs   (1.266 μs .. 1.889 μs)
+
+--- coop-2: process 187
+PlutusV3 cost model parameters: 350
+note: cost model has 350 of 369 parameters; plutus fills the missing ones with maxBound, as on the node
+PVB_LOOP d3 coop-2
+benchmarking d3/coop-2
+time                 972.7 μs   (968.5 μs .. 977.6 μs)
+                     1.000 R²   (1.000 R² .. 1.000 R²)
+mean                 957.9 μs   (953.6 μs .. 961.3 μs)
+std dev              13.22 μs   (10.87 μs .. 16.75 μs)
+
+PVB_LOOP eval coop-2
+benchmarking eval/coop-2
+time                 567.8 μs   (566.2 μs .. 569.7 μs)
+                     1.000 R²   (1.000 R² .. 1.000 R²)
+mean                 567.9 μs   (566.5 μs .. 570.1 μs)
+std dev              5.943 μs   (4.360 μs .. 9.222 μs)
+
+--- coop-3: process 193
+PlutusV3 cost model parameters: 350
+note: cost model has 350 of 369 parameters; plutus fills the missing ones with maxBound, as on the node
+PVB_LOOP d3 coop-3
+benchmarking d3/coop-3
+time                 2.086 ms   (2.077 ms .. 2.096 ms)
+                     1.000 R²   (1.000 R² .. 1.000 R²)
+mean                 2.098 ms   (2.091 ms .. 2.106 ms)
+std dev              25.49 μs   (20.38 μs .. 31.31 μs)
+
+PVB_LOOP eval coop-3
+benchmarking eval/coop-3
+time                 1.558 ms   (1.547 ms .. 1.566 ms)
+                     1.000 R²   (1.000 R² .. 1.000 R²)
+mean                 1.547 ms   (1.543 ms .. 1.552 ms)
+std dev              15.56 μs   (13.53 μs .. 17.91 μs)
+
+--- coop-4: process 199
+PlutusV3 cost model parameters: 350
+note: cost model has 350 of 369 parameters; plutus fills the missing ones with maxBound, as on the node
+PVB_LOOP d3 coop-4
+benchmarking d3/coop-4
+time                 1.183 ms   (1.175 ms .. 1.196 ms)
+                     0.999 R²   (0.997 R² .. 1.000 R²)
+mean                 1.168 ms   (1.163 ms .. 1.180 ms)
+std dev              23.82 μs   (10.92 μs .. 46.02 μs)
+
+PVB_LOOP eval coop-4
+benchmarking eval/coop-4
+time                 693.9 μs   (692.2 μs .. 696.0 μs)
+                     1.000 R²   (1.000 R² .. 1.000 R²)
+mean                 693.5 μs   (692.2 μs .. 694.8 μs)
+std dev              4.250 μs   (3.659 μs .. 5.042 μs)
+
+--- coop-5: process 205
+PlutusV3 cost model parameters: 350
+note: cost model has 350 of 369 parameters; plutus fills the missing ones with maxBound, as on the node
+PVB_LOOP d3 coop-5
+benchmarking d3/coop-5
+time                 685.7 μs   (683.1 μs .. 688.0 μs)
+                     1.000 R²   (1.000 R² .. 1.000 R²)
+mean                 686.0 μs   (683.9 μs .. 688.5 μs)
+std dev              7.580 μs   (6.093 μs .. 9.505 μs)
+
+PVB_LOOP eval coop-5
+benchmarking eval/coop-5
+time                 307.4 μs   (306.6 μs .. 308.3 μs)
+                     1.000 R²   (1.000 R² .. 1.000 R²)
+mean                 309.1 μs   (308.0 μs .. 310.3 μs)
+std dev              3.806 μs   (3.058 μs .. 4.672 μs)
+
+--- coop-6: process 211
+PlutusV3 cost model parameters: 350
+note: cost model has 350 of 369 parameters; plutus fills the missing ones with maxBound, as on the node
+PVB_LOOP d3 coop-6
+benchmarking d3/coop-6
+time                 788.4 μs   (785.7 μs .. 791.1 μs)
+                     1.000 R²   (1.000 R² .. 1.000 R²)
+mean                 787.0 μs   (785.0 μs .. 790.2 μs)
+std dev              8.330 μs   (5.706 μs .. 13.40 μs)
+
+PVB_LOOP eval coop-6
+benchmarking eval/coop-6
+time                 538.6 μs   (535.3 μs .. 542.0 μs)
+                     1.000 R²   (1.000 R² .. 1.000 R²)
+mean                 536.4 μs   (535.6 μs .. 537.6 μs)
+std dev              3.507 μs   (2.636 μs .. 5.277 μs)
+
+--- coop-7: process 217
+PlutusV3 cost model parameters: 350
+note: cost model has 350 of 369 parameters; plutus fills the missing ones with maxBound, as on the node
+PVB_LOOP d3 coop-7
+benchmarking d3/coop-7
+time                 446.3 μs   (444.1 μs .. 449.2 μs)
+                     1.000 R²   (1.000 R² .. 1.000 R²)
+mean                 443.3 μs   (442.0 μs .. 444.9 μs)
+std dev              5.096 μs   (4.120 μs .. 6.895 μs)
+
+PVB_LOOP eval coop-7
+benchmarking eval/coop-7
+time                 252.1 μs   (251.5 μs .. 252.8 μs)
+                     0.999 R²   (0.996 R² .. 1.000 R²)
+mean                 256.8 μs   (253.0 μs .. 266.4 μs)
+std dev              19.69 μs   (9.050 μs .. 35.37 μs)
+variance introduced by outliers: 68% (severely inflated)
+
+--- crowdfunding-success-1: process 223
+PlutusV3 cost model parameters: 350
+note: cost model has 350 of 369 parameters; plutus fills the missing ones with maxBound, as on the node
+PVB_LOOP d3 crowdfunding-success-1
+benchmarking d3/crowdfunding-success-1
+time                 466.5 μs   (464.7 μs .. 467.8 μs)
+                     1.000 R²   (1.000 R² .. 1.000 R²)
+mean                 464.2 μs   (463.2 μs .. 465.3 μs)
+std dev              3.570 μs   (3.046 μs .. 4.431 μs)
+
+PVB_LOOP eval crowdfunding-success-1
+benchmarking eval/crowdfunding-success-1
+time                 159.6 μs   (158.2 μs .. 161.5 μs)
+                     1.000 R²   (0.999 R² .. 1.000 R²)
+mean                 158.9 μs   (158.5 μs .. 159.8 μs)
+std dev              1.804 μs   (715.3 ns .. 3.249 μs)
+
+--- crowdfunding-success-2: process 229
+PlutusV3 cost model parameters: 350
+note: cost model has 350 of 369 parameters; plutus fills the missing ones with maxBound, as on the node
+PVB_LOOP d3 crowdfunding-success-2
+benchmarking d3/crowdfunding-success-2
+time                 461.6 μs   (457.5 μs .. 466.6 μs)
+                     1.000 R²   (0.999 R² .. 1.000 R²)
+mean                 466.9 μs   (465.0 μs .. 469.2 μs)
+std dev              6.946 μs   (5.326 μs .. 9.365 μs)
+
+PVB_LOOP eval crowdfunding-success-2
+benchmarking eval/crowdfunding-success-2
+time                 159.2 μs   (158.9 μs .. 159.5 μs)
+                     1.000 R²   (1.000 R² .. 1.000 R²)
+mean                 159.5 μs   (159.3 μs .. 159.7 μs)
+std dev              739.9 ns   (600.1 ns .. 912.6 ns)
+
+--- crowdfunding-success-3: process 235
+PlutusV3 cost model parameters: 350
+note: cost model has 350 of 369 parameters; plutus fills the missing ones with maxBound, as on the node
+PVB_LOOP d3 crowdfunding-success-3
+benchmarking d3/crowdfunding-success-3
+time                 461.0 μs   (458.3 μs .. 463.4 μs)
+                     1.000 R²   (1.000 R² .. 1.000 R²)
+mean                 457.0 μs   (455.1 μs .. 458.9 μs)
+std dev              6.579 μs   (5.681 μs .. 7.653 μs)
+
+PVB_LOOP eval crowdfunding-success-3
+benchmarking eval/crowdfunding-success-3
+time                 158.6 μs   (158.3 μs .. 158.9 μs)
+                     1.000 R²   (1.000 R² .. 1.000 R²)
+mean                 159.3 μs   (159.0 μs .. 159.7 μs)
+std dev              1.148 μs   (823.4 ns .. 1.584 μs)
+
+--- currency-1: process 241
+PlutusV3 cost model parameters: 350
+note: cost model has 350 of 369 parameters; plutus fills the missing ones with maxBound, as on the node
+PVB_LOOP d3 currency-1
+benchmarking d3/currency-1
+time                 467.1 μs   (465.5 μs .. 469.1 μs)
+                     1.000 R²   (1.000 R² .. 1.000 R²)
+mean                 468.3 μs   (466.8 μs .. 469.7 μs)
+std dev              4.905 μs   (4.034 μs .. 6.011 μs)
+
+PVB_LOOP eval currency-1
+benchmarking eval/currency-1
+time                 177.2 μs   (175.0 μs .. 180.7 μs)
+                     0.999 R²   (0.998 R² .. 1.000 R²)
+mean                 176.4 μs   (175.8 μs .. 177.4 μs)
+std dev              2.652 μs   (1.530 μs .. 4.890 μs)
+
+--- escrow-redeem_1-1: process 247
+PlutusV3 cost model parameters: 350
+note: cost model has 350 of 369 parameters; plutus fills the missing ones with maxBound, as on the node
+PVB_LOOP d3 escrow-redeem_1-1
+benchmarking d3/escrow-redeem_1-1
+time                 649.4 μs   (646.3 μs .. 653.7 μs)
+                     1.000 R²   (1.000 R² .. 1.000 R²)
+mean                 647.3 μs   (644.3 μs .. 650.6 μs)
+std dev              10.29 μs   (8.869 μs .. 12.31 μs)
+
+PVB_LOOP eval escrow-redeem_1-1
+benchmarking eval/escrow-redeem_1-1
+time                 249.8 μs   (249.1 μs .. 250.6 μs)
+                     1.000 R²   (1.000 R² .. 1.000 R²)
+mean                 250.6 μs   (250.2 μs .. 251.1 μs)
+std dev              1.505 μs   (1.251 μs .. 1.933 μs)
+
+--- escrow-redeem_1-2: process 253
+PlutusV3 cost model parameters: 350
+note: cost model has 350 of 369 parameters; plutus fills the missing ones with maxBound, as on the node
+PVB_LOOP d3 escrow-redeem_1-2
+benchmarking d3/escrow-redeem_1-2
+time                 648.6 μs   (644.3 μs .. 652.3 μs)
+                     1.000 R²   (1.000 R² .. 1.000 R²)
+mean                 645.3 μs   (642.8 μs .. 647.8 μs)
+std dev              8.890 μs   (8.070 μs .. 10.01 μs)
+
+PVB_LOOP eval escrow-redeem_1-2
+benchmarking eval/escrow-redeem_1-2
+time                 249.6 μs   (249.0 μs .. 250.4 μs)
+                     1.000 R²   (1.000 R² .. 1.000 R²)
+mean                 250.3 μs   (249.8 μs .. 250.8 μs)
+std dev              1.442 μs   (1.219 μs .. 1.926 μs)
+
+--- escrow-redeem_2-1: process 259
+PlutusV3 cost model parameters: 350
+note: cost model has 350 of 369 parameters; plutus fills the missing ones with maxBound, as on the node
+PVB_LOOP d3 escrow-redeem_2-1
+benchmarking d3/escrow-redeem_2-1
+time                 698.9 μs   (694.9 μs .. 701.7 μs)
+                     1.000 R²   (1.000 R² .. 1.000 R²)
+mean                 692.7 μs   (690.7 μs .. 694.9 μs)
+std dev              7.240 μs   (6.088 μs .. 8.535 μs)
+
+PVB_LOOP eval escrow-redeem_2-1
+benchmarking eval/escrow-redeem_2-1
+time                 289.2 μs   (288.3 μs .. 290.1 μs)
+                     1.000 R²   (1.000 R² .. 1.000 R²)
+mean                 288.5 μs   (288.1 μs .. 289.0 μs)
+std dev              1.602 μs   (1.332 μs .. 1.978 μs)
+
+--- escrow-redeem_2-2: process 265
+PlutusV3 cost model parameters: 350
+note: cost model has 350 of 369 parameters; plutus fills the missing ones with maxBound, as on the node
+PVB_LOOP d3 escrow-redeem_2-2
+benchmarking d3/escrow-redeem_2-2
+time                 692.2 μs   (687.8 μs .. 696.9 μs)
+                     1.000 R²   (1.000 R² .. 1.000 R²)
+mean                 689.2 μs   (687.6 μs .. 691.2 μs)
+std dev              5.761 μs   (4.550 μs .. 7.881 μs)
+
+PVB_LOOP eval escrow-redeem_2-2
+benchmarking eval/escrow-redeem_2-2
+time                 288.6 μs   (287.8 μs .. 289.3 μs)
+                     1.000 R²   (1.000 R² .. 1.000 R²)
+mean                 288.1 μs   (287.6 μs .. 288.6 μs)
+std dev              1.494 μs   (1.269 μs .. 1.807 μs)
+
+--- escrow-redeem_2-3: process 271
+PlutusV3 cost model parameters: 350
+note: cost model has 350 of 369 parameters; plutus fills the missing ones with maxBound, as on the node
+PVB_LOOP d3 escrow-redeem_2-3
+benchmarking d3/escrow-redeem_2-3
+time                 696.1 μs   (693.2 μs .. 700.8 μs)
+                     1.000 R²   (1.000 R² .. 1.000 R²)
+mean                 696.2 μs   (693.9 μs .. 699.9 μs)
+std dev              9.217 μs   (6.654 μs .. 14.95 μs)
+
+PVB_LOOP eval escrow-redeem_2-3
+benchmarking eval/escrow-redeem_2-3
+time                 288.2 μs   (287.4 μs .. 289.0 μs)
+                     1.000 R²   (1.000 R² .. 1.000 R²)
+mean                 288.0 μs   (287.6 μs .. 288.5 μs)
+std dev              1.435 μs   (1.173 μs .. 1.908 μs)
+
+--- escrow-refund-1: process 277
+PlutusV3 cost model parameters: 350
+note: cost model has 350 of 369 parameters; plutus fills the missing ones with maxBound, as on the node
+PVB_LOOP d3 escrow-refund-1
+benchmarking d3/escrow-refund-1
+time                 503.4 μs   (497.6 μs .. 508.9 μs)
+                     0.999 R²   (0.999 R² .. 1.000 R²)
+mean                 506.5 μs   (503.6 μs .. 508.8 μs)
+std dev              8.947 μs   (7.365 μs .. 11.01 μs)
+
+PVB_LOOP eval escrow-refund-1
+benchmarking eval/escrow-refund-1
+time                 118.8 μs   (118.4 μs .. 119.3 μs)
+                     1.000 R²   (1.000 R² .. 1.000 R²)
+mean                 118.3 μs   (118.0 μs .. 118.5 μs)
+std dev              813.7 ns   (638.5 ns .. 1.026 μs)
+
+--- future-increase-margin-1: process 283
+PlutusV3 cost model parameters: 350
+note: cost model has 350 of 369 parameters; plutus fills the missing ones with maxBound, as on the node
+PVB_LOOP d3 future-increase-margin-1
+benchmarking d3/future-increase-margin-1
+time                 467.4 μs   (465.1 μs .. 469.6 μs)
+                     1.000 R²   (1.000 R² .. 1.000 R²)
+mean                 469.5 μs   (468.1 μs .. 471.1 μs)
+std dev              4.784 μs   (3.521 μs .. 6.494 μs)
+
+PVB_LOOP eval future-increase-margin-1
+benchmarking eval/future-increase-margin-1
+time                 174.1 μs   (173.7 μs .. 174.6 μs)
+                     1.000 R²   (1.000 R² .. 1.000 R²)
+mean                 174.4 μs   (174.0 μs .. 175.0 μs)
+std dev              1.662 μs   (1.073 μs .. 2.892 μs)
+
+--- future-increase-margin-2: process 289
+PlutusV3 cost model parameters: 350
+note: cost model has 350 of 369 parameters; plutus fills the missing ones with maxBound, as on the node
+PVB_LOOP d3 future-increase-margin-2
+benchmarking d3/future-increase-margin-2
+time                 805.5 μs   (803.2 μs .. 807.6 μs)
+                     1.000 R²   (1.000 R² .. 1.000 R²)
+mean                 800.9 μs   (799.0 μs .. 802.7 μs)
+std dev              6.420 μs   (5.474 μs .. 7.530 μs)
+
+PVB_LOOP eval future-increase-margin-2
+benchmarking eval/future-increase-margin-2
+time                 376.5 μs   (375.6 μs .. 377.5 μs)
+                     1.000 R²   (1.000 R² .. 1.000 R²)
+mean                 378.2 μs   (377.3 μs .. 379.7 μs)
+std dev              3.821 μs   (2.959 μs .. 5.046 μs)
+
+--- future-increase-margin-3: process 295
+PlutusV3 cost model parameters: 350
+note: cost model has 350 of 369 parameters; plutus fills the missing ones with maxBound, as on the node
+PVB_LOOP d3 future-increase-margin-3
+benchmarking d3/future-increase-margin-3
+time                 796.9 μs   (790.2 μs .. 804.4 μs)
+                     1.000 R²   (1.000 R² .. 1.000 R²)
+mean                 794.2 μs   (790.9 μs .. 797.8 μs)
+std dev              11.50 μs   (9.467 μs .. 14.98 μs)
+
+PVB_LOOP eval future-increase-margin-3
+benchmarking eval/future-increase-margin-3
+time                 375.6 μs   (374.8 μs .. 376.5 μs)
+                     1.000 R²   (1.000 R² .. 1.000 R²)
+mean                 376.3 μs   (375.7 μs .. 377.0 μs)
+std dev              2.129 μs   (1.836 μs .. 2.525 μs)
+
+--- future-increase-margin-4: process 301
+PlutusV3 cost model parameters: 350
+note: cost model has 350 of 369 parameters; plutus fills the missing ones with maxBound, as on the node
+PVB_LOOP d3 future-increase-margin-4
+benchmarking d3/future-increase-margin-4
+time                 1.161 ms   (1.152 ms .. 1.168 ms)
+                     1.000 R²   (1.000 R² .. 1.000 R²)
+mean                 1.149 ms   (1.144 ms .. 1.154 ms)
+std dev              16.33 μs   (13.68 μs .. 19.67 μs)
+
+PVB_LOOP eval future-increase-margin-4
+benchmarking eval/future-increase-margin-4
+time                 338.4 μs   (336.9 μs .. 339.7 μs)
+                     1.000 R²   (1.000 R² .. 1.000 R²)
+mean                 338.1 μs   (337.3 μs .. 338.8 μs)
+std dev              2.358 μs   (2.044 μs .. 2.909 μs)
+
+--- future-increase-margin-5: process 307
+PlutusV3 cost model parameters: 350
+note: cost model has 350 of 369 parameters; plutus fills the missing ones with maxBound, as on the node
+PVB_LOOP d3 future-increase-margin-5
+benchmarking d3/future-increase-margin-5
+time                 1.367 ms   (1.361 ms .. 1.377 ms)
+                     1.000 R²   (0.999 R² .. 1.000 R²)
+mean                 1.375 ms   (1.369 ms .. 1.381 ms)
+std dev              19.40 μs   (16.07 μs .. 27.30 μs)
+
+PVB_LOOP eval future-increase-margin-5
+benchmarking eval/future-increase-margin-5
+time                 560.6 μs   (557.7 μs .. 563.4 μs)
+                     1.000 R²   (1.000 R² .. 1.000 R²)
+mean                 560.0 μs   (558.4 μs .. 561.8 μs)
+std dev              5.628 μs   (4.528 μs .. 7.480 μs)
+
+--- future-pay-out-1: process 313
+PlutusV3 cost model parameters: 350
+note: cost model has 350 of 369 parameters; plutus fills the missing ones with maxBound, as on the node
+PVB_LOOP d3 future-pay-out-1
+benchmarking d3/future-pay-out-1
+time                 468.3 μs   (464.1 μs .. 471.9 μs)
+                     1.000 R²   (0.999 R² .. 1.000 R²)
+mean                 473.1 μs   (470.6 μs .. 475.3 μs)
+std dev              8.021 μs   (6.438 μs .. 9.824 μs)
+
+PVB_LOOP eval future-pay-out-1
+benchmarking eval/future-pay-out-1
+time                 174.5 μs   (174.1 μs .. 174.8 μs)
+                     1.000 R²   (1.000 R² .. 1.000 R²)
+mean                 174.9 μs   (174.6 μs .. 175.2 μs)
+std dev              974.5 ns   (788.2 ns .. 1.244 μs)
+
+--- future-pay-out-2: process 319
+PlutusV3 cost model parameters: 350
+note: cost model has 350 of 369 parameters; plutus fills the missing ones with maxBound, as on the node
+PVB_LOOP d3 future-pay-out-2
+benchmarking d3/future-pay-out-2
+time                 800.8 μs   (796.9 μs .. 803.8 μs)
+                     1.000 R²   (1.000 R² .. 1.000 R²)
+mean                 794.4 μs   (791.6 μs .. 796.9 μs)
+std dev              9.028 μs   (7.439 μs .. 11.07 μs)
+
+PVB_LOOP eval future-pay-out-2
+benchmarking eval/future-pay-out-2
+time                 379.2 μs   (378.3 μs .. 380.3 μs)
+                     1.000 R²   (1.000 R² .. 1.000 R²)
+mean                 378.4 μs   (377.6 μs .. 379.5 μs)
+std dev              3.057 μs   (2.225 μs .. 4.597 μs)
+
+--- future-pay-out-3: process 325
+PlutusV3 cost model parameters: 350
+note: cost model has 350 of 369 parameters; plutus fills the missing ones with maxBound, as on the node
+PVB_LOOP d3 future-pay-out-3
+benchmarking d3/future-pay-out-3
+time                 801.7 μs   (789.2 μs .. 814.4 μs)
+                     0.999 R²   (0.998 R² .. 1.000 R²)
+mean                 794.8 μs   (791.1 μs .. 800.3 μs)
+std dev              14.67 μs   (10.93 μs .. 22.14 μs)
+
+PVB_LOOP eval future-pay-out-3
+benchmarking eval/future-pay-out-3
+time                 379.9 μs   (378.9 μs .. 380.8 μs)
+                     1.000 R²   (1.000 R² .. 1.000 R²)
+mean                 377.3 μs   (376.4 μs .. 378.2 μs)
+std dev              2.964 μs   (2.490 μs .. 3.641 μs)
+
+--- future-pay-out-4: process 331
+PlutusV3 cost model parameters: 350
+note: cost model has 350 of 369 parameters; plutus fills the missing ones with maxBound, as on the node
+PVB_LOOP d3 future-pay-out-4
+benchmarking d3/future-pay-out-4
+time                 1.425 ms   (1.412 ms .. 1.431 ms)
+                     1.000 R²   (0.999 R² .. 1.000 R²)
+mean                 1.400 ms   (1.395 ms .. 1.407 ms)
+std dev              19.62 μs   (17.22 μs .. 23.25 μs)
+
+PVB_LOOP eval future-pay-out-4
+benchmarking eval/future-pay-out-4
+time                 559.7 μs   (557.8 μs .. 561.9 μs)
+                     1.000 R²   (1.000 R² .. 1.000 R²)
+mean                 560.6 μs   (559.1 μs .. 562.4 μs)
+std dev              5.627 μs   (4.623 μs .. 6.892 μs)
+
+--- future-settle-early-1: process 337
+PlutusV3 cost model parameters: 350
+note: cost model has 350 of 369 parameters; plutus fills the missing ones with maxBound, as on the node
+PVB_LOOP d3 future-settle-early-1
+benchmarking d3/future-settle-early-1
+time                 474.7 μs   (467.8 μs .. 486.0 μs)
+                     0.998 R²   (0.997 R² .. 1.000 R²)
+mean                 474.9 μs   (472.7 μs .. 478.3 μs)
+std dev              9.172 μs   (5.940 μs .. 16.19 μs)
+variance introduced by outliers: 11% (moderately inflated)
+
+PVB_LOOP eval future-settle-early-1
+benchmarking eval/future-settle-early-1
+time                 174.6 μs   (173.8 μs .. 175.5 μs)
+                     1.000 R²   (1.000 R² .. 1.000 R²)
+mean                 174.6 μs   (174.1 μs .. 175.5 μs)
+std dev              2.412 μs   (1.783 μs .. 3.685 μs)
+
+--- future-settle-early-2: process 343
+PlutusV3 cost model parameters: 350
+note: cost model has 350 of 369 parameters; plutus fills the missing ones with maxBound, as on the node
+PVB_LOOP d3 future-settle-early-2
+benchmarking d3/future-settle-early-2
+time                 802.5 μs   (800.0 μs .. 805.3 μs)
+                     1.000 R²   (1.000 R² .. 1.000 R²)
+mean                 799.1 μs   (796.4 μs .. 801.3 μs)
+std dev              8.074 μs   (6.373 μs .. 11.85 μs)
+
+PVB_LOOP eval future-settle-early-2
+benchmarking eval/future-settle-early-2
+time                 378.8 μs   (378.1 μs .. 379.8 μs)
+                     1.000 R²   (1.000 R² .. 1.000 R²)
+mean                 378.7 μs   (378.0 μs .. 379.4 μs)
+std dev              2.400 μs   (2.057 μs .. 3.016 μs)
+
+--- future-settle-early-3: process 349
+PlutusV3 cost model parameters: 350
+note: cost model has 350 of 369 parameters; plutus fills the missing ones with maxBound, as on the node
+PVB_LOOP d3 future-settle-early-3
+benchmarking d3/future-settle-early-3
+time                 806.0 μs   (801.3 μs .. 810.2 μs)
+                     1.000 R²   (1.000 R² .. 1.000 R²)
+mean                 799.0 μs   (795.6 μs .. 802.6 μs)
+std dev              12.15 μs   (10.20 μs .. 14.86 μs)
+
+PVB_LOOP eval future-settle-early-3
+benchmarking eval/future-settle-early-3
+time                 377.3 μs   (376.1 μs .. 378.7 μs)
+                     1.000 R²   (1.000 R² .. 1.000 R²)
+mean                 378.6 μs   (377.8 μs .. 379.4 μs)
+std dev              2.735 μs   (2.283 μs .. 3.381 μs)
+
+--- future-settle-early-4: process 355
+PlutusV3 cost model parameters: 350
+note: cost model has 350 of 369 parameters; plutus fills the missing ones with maxBound, as on the node
+PVB_LOOP d3 future-settle-early-4
+benchmarking d3/future-settle-early-4
+time                 1.278 ms   (1.265 ms .. 1.287 ms)
+                     1.000 R²   (0.999 R² .. 1.000 R²)
+mean                 1.245 ms   (1.239 ms .. 1.253 ms)
+std dev              23.01 μs   (19.69 μs .. 27.20 μs)
+
+PVB_LOOP eval future-settle-early-4
+benchmarking eval/future-settle-early-4
+time                 433.9 μs   (432.9 μs .. 435.2 μs)
+                     1.000 R²   (1.000 R² .. 1.000 R²)
+mean                 432.9 μs   (432.1 μs .. 434.1 μs)
+std dev              3.485 μs   (2.530 μs .. 5.271 μs)
+
+--- game-sm-success_1-1: process 361
+PlutusV3 cost model parameters: 350
+note: cost model has 350 of 369 parameters; plutus fills the missing ones with maxBound, as on the node
+PVB_LOOP d3 game-sm-success_1-1
+benchmarking d3/game-sm-success_1-1
+time                 885.6 μs   (878.8 μs .. 890.1 μs)
+                     1.000 R²   (1.000 R² .. 1.000 R²)
+mean                 877.0 μs   (874.4 μs .. 879.5 μs)
+std dev              9.155 μs   (7.769 μs .. 10.66 μs)
+
+PVB_LOOP eval game-sm-success_1-1
+benchmarking eval/game-sm-success_1-1
+time                 275.3 μs   (274.5 μs .. 276.1 μs)
+                     1.000 R²   (1.000 R² .. 1.000 R²)
+mean                 275.8 μs   (275.2 μs .. 276.7 μs)
+std dev              2.327 μs   (1.798 μs .. 3.364 μs)
+
+--- game-sm-success_1-2: process 367
+PlutusV3 cost model parameters: 350
+note: cost model has 350 of 369 parameters; plutus fills the missing ones with maxBound, as on the node
+PVB_LOOP d3 game-sm-success_1-2
+benchmarking d3/game-sm-success_1-2
+time                 366.4 μs   (363.7 μs .. 370.2 μs)
+                     0.999 R²   (0.998 R² .. 1.000 R²)
+mean                 366.3 μs   (364.8 μs .. 370.4 μs)
+std dev              7.555 μs   (3.148 μs .. 14.94 μs)
+variance introduced by outliers: 12% (moderately inflated)
+
+PVB_LOOP eval game-sm-success_1-2
+benchmarking eval/game-sm-success_1-2
+time                 146.4 μs   (145.8 μs .. 146.9 μs)
+                     1.000 R²   (1.000 R² .. 1.000 R²)
+mean                 145.7 μs   (145.4 μs .. 146.0 μs)
+std dev              1.114 μs   (927.3 ns .. 1.389 μs)
+
+--- game-sm-success_1-3: process 373
+PlutusV3 cost model parameters: 350
+note: cost model has 350 of 369 parameters; plutus fills the missing ones with maxBound, as on the node
+PVB_LOOP d3 game-sm-success_1-3
+benchmarking d3/game-sm-success_1-3
+time                 1.119 ms   (1.116 ms .. 1.123 ms)
+                     1.000 R²   (1.000 R² .. 1.000 R²)
+mean                 1.115 ms   (1.112 ms .. 1.118 ms)
+std dev              10.10 μs   (8.621 μs .. 13.01 μs)
+
+PVB_LOOP eval game-sm-success_1-3
+benchmarking eval/game-sm-success_1-3
+time                 439.4 μs   (437.3 μs .. 441.0 μs)
+                     1.000 R²   (0.999 R² .. 1.000 R²)
+mean                 438.1 μs   (437.1 μs .. 439.1 μs)
+std dev              3.255 μs   (2.751 μs .. 3.935 μs)
+
+--- game-sm-success_1-4: process 379
+PlutusV3 cost model parameters: 350
+note: cost model has 350 of 369 parameters; plutus fills the missing ones with maxBound, as on the node
+PVB_LOOP d3 game-sm-success_1-4
+benchmarking d3/game-sm-success_1-4
+time                 394.2 μs   (393.5 μs .. 395.0 μs)
+                     1.000 R²   (1.000 R² .. 1.000 R²)
+mean                 393.4 μs   (392.3 μs .. 394.3 μs)
+std dev              3.403 μs   (2.731 μs .. 4.524 μs)
+
+PVB_LOOP eval game-sm-success_1-4
+benchmarking eval/game-sm-success_1-4
+time                 173.0 μs   (172.2 μs .. 173.6 μs)
+                     1.000 R²   (1.000 R² .. 1.000 R²)
+mean                 171.9 μs   (171.5 μs .. 172.4 μs)
+std dev              1.512 μs   (1.289 μs .. 1.751 μs)
+
+--- game-sm-success_2-1: process 385
+PlutusV3 cost model parameters: 350
+note: cost model has 350 of 369 parameters; plutus fills the missing ones with maxBound, as on the node
+PVB_LOOP d3 game-sm-success_2-1
+benchmarking d3/game-sm-success_2-1
+time                 888.1 μs   (878.6 μs .. 896.2 μs)
+                     0.999 R²   (0.999 R² .. 1.000 R²)
+mean                 889.4 μs   (885.9 μs .. 892.9 μs)
+std dev              11.31 μs   (8.734 μs .. 14.38 μs)
+
+PVB_LOOP eval game-sm-success_2-1
+benchmarking eval/game-sm-success_2-1
+time                 274.9 μs   (274.1 μs .. 275.7 μs)
+                     1.000 R²   (1.000 R² .. 1.000 R²)
+mean                 275.8 μs   (275.0 μs .. 276.7 μs)
+std dev              2.807 μs   (2.246 μs .. 3.462 μs)
+
+--- game-sm-success_2-2: process 391
+PlutusV3 cost model parameters: 350
+note: cost model has 350 of 369 parameters; plutus fills the missing ones with maxBound, as on the node
+PVB_LOOP d3 game-sm-success_2-2
+benchmarking d3/game-sm-success_2-2
+time                 365.0 μs   (364.0 μs .. 366.1 μs)
+                     1.000 R²   (1.000 R² .. 1.000 R²)
+mean                 364.7 μs   (363.7 μs .. 366.2 μs)
+std dev              4.251 μs   (3.151 μs .. 6.815 μs)
+
+PVB_LOOP eval game-sm-success_2-2
+benchmarking eval/game-sm-success_2-2
+time                 145.2 μs   (144.8 μs .. 145.5 μs)
+                     1.000 R²   (1.000 R² .. 1.000 R²)
+mean                 144.3 μs   (143.9 μs .. 144.6 μs)
+std dev              1.151 μs   (955.2 ns .. 1.447 μs)
+
+--- game-sm-success_2-3: process 397
+PlutusV3 cost model parameters: 350
+note: cost model has 350 of 369 parameters; plutus fills the missing ones with maxBound, as on the node
+PVB_LOOP d3 game-sm-success_2-3
+benchmarking d3/game-sm-success_2-3
+time                 1.102 ms   (1.097 ms .. 1.107 ms)
+                     1.000 R²   (1.000 R² .. 1.000 R²)
+mean                 1.100 ms   (1.097 ms .. 1.103 ms)
+std dev              8.803 μs   (6.944 μs .. 11.52 μs)
+
+PVB_LOOP eval game-sm-success_2-3
+benchmarking eval/game-sm-success_2-3
+time                 438.1 μs   (437.0 μs .. 439.3 μs)
+                     1.000 R²   (1.000 R² .. 1.000 R²)
+mean                 439.4 μs   (438.7 μs .. 440.2 μs)
+std dev              2.607 μs   (2.151 μs .. 3.712 μs)
+
+--- game-sm-success_2-4: process 403
+PlutusV3 cost model parameters: 350
+note: cost model has 350 of 369 parameters; plutus fills the missing ones with maxBound, as on the node
+PVB_LOOP d3 game-sm-success_2-4
+benchmarking d3/game-sm-success_2-4
+time                 385.1 μs   (384.3 μs .. 386.5 μs)
+                     1.000 R²   (1.000 R² .. 1.000 R²)
+mean                 390.3 μs   (388.5 μs .. 392.2 μs)
+std dev              6.125 μs   (5.411 μs .. 7.113 μs)
+
+PVB_LOOP eval game-sm-success_2-4
+benchmarking eval/game-sm-success_2-4
+time                 171.2 μs   (170.8 μs .. 171.6 μs)
+                     1.000 R²   (1.000 R² .. 1.000 R²)
+mean                 172.0 μs   (171.6 μs .. 172.7 μs)
+std dev              1.886 μs   (1.413 μs .. 2.512 μs)
+
+--- game-sm-success_2-5: process 409
+PlutusV3 cost model parameters: 350
+note: cost model has 350 of 369 parameters; plutus fills the missing ones with maxBound, as on the node
+PVB_LOOP d3 game-sm-success_2-5
+benchmarking d3/game-sm-success_2-5
+time                 1.123 ms   (1.115 ms .. 1.131 ms)
+                     1.000 R²   (0.999 R² .. 1.000 R²)
+mean                 1.110 ms   (1.105 ms .. 1.115 ms)
+std dev              16.93 μs   (14.44 μs .. 21.40 μs)
+
+PVB_LOOP eval game-sm-success_2-5
+benchmarking eval/game-sm-success_2-5
+time                 439.6 μs   (438.8 μs .. 440.5 μs)
+                     1.000 R²   (1.000 R² .. 1.000 R²)
+mean                 439.7 μs   (439.0 μs .. 440.5 μs)
+std dev              2.527 μs   (2.111 μs .. 3.039 μs)
+
+--- game-sm-success_2-6: process 415
+PlutusV3 cost model parameters: 350
+note: cost model has 350 of 369 parameters; plutus fills the missing ones with maxBound, as on the node
+PVB_LOOP d3 game-sm-success_2-6
+benchmarking d3/game-sm-success_2-6
+time                 397.0 μs   (394.3 μs .. 400.0 μs)
+                     0.999 R²   (0.999 R² .. 1.000 R²)
+mean                 398.0 μs   (395.1 μs .. 404.4 μs)
+std dev              14.28 μs   (5.207 μs .. 24.73 μs)
+variance introduced by outliers: 30% (moderately inflated)
+
+PVB_LOOP eval game-sm-success_2-6
+benchmarking eval/game-sm-success_2-6
+time                 172.9 μs   (171.5 μs .. 174.8 μs)
+                     1.000 R²   (0.999 R² .. 1.000 R²)
+mean                 172.5 μs   (172.0 μs .. 173.3 μs)
+std dev              2.208 μs   (1.554 μs .. 3.230 μs)
+
+--- guardrail-sorted-large: process 421
+PlutusV3 cost model parameters: 350
+note: cost model has 350 of 369 parameters; plutus fills the missing ones with maxBound, as on the node
+PVB_LOOP d3 guardrail-sorted-large
+benchmarking d3/guardrail-sorted-large
+time                 573.9 μs   (571.4 μs .. 576.8 μs)
+                     1.000 R²   (1.000 R² .. 1.000 R²)
+mean                 570.6 μs   (569.4 μs .. 572.2 μs)
+std dev              4.395 μs   (3.363 μs .. 6.001 μs)
+
+PVB_LOOP eval guardrail-sorted-large
+benchmarking eval/guardrail-sorted-large
+time                 321.3 μs   (320.7 μs .. 322.0 μs)
+                     1.000 R²   (1.000 R² .. 1.000 R²)
+mean                 321.5 μs   (320.9 μs .. 322.2 μs)
+std dev              2.046 μs   (1.678 μs .. 2.488 μs)
+
+--- guardrail-sorted-small: process 427
+PlutusV3 cost model parameters: 350
+note: cost model has 350 of 369 parameters; plutus fills the missing ones with maxBound, as on the node
+PVB_LOOP d3 guardrail-sorted-small
+benchmarking d3/guardrail-sorted-small
+time                 179.5 μs   (178.7 μs .. 180.3 μs)
+                     1.000 R²   (1.000 R² .. 1.000 R²)
+mean                 179.7 μs   (179.3 μs .. 180.2 μs)
+std dev              1.555 μs   (1.293 μs .. 1.969 μs)
+
+PVB_LOOP eval guardrail-sorted-small
+benchmarking eval/guardrail-sorted-small
+time                 50.71 μs   (50.52 μs .. 50.92 μs)
+                     1.000 R²   (1.000 R² .. 1.000 R²)
+mean                 51.06 μs   (50.85 μs .. 51.32 μs)
+std dev              778.1 ns   (644.2 ns .. 931.7 ns)
+variance introduced by outliers: 10% (moderately inflated)
+
+--- guardrail-unsorted-large: process 433
+PlutusV3 cost model parameters: 350
+note: cost model has 350 of 369 parameters; plutus fills the missing ones with maxBound, as on the node
+PVB_LOOP d3 guardrail-unsorted-large
+benchmarking d3/guardrail-unsorted-large
+time                 700.9 μs   (699.9 μs .. 702.0 μs)
+                     1.000 R²   (1.000 R² .. 1.000 R²)
+mean                 697.6 μs   (696.4 μs .. 698.7 μs)
+std dev              3.857 μs   (3.254 μs .. 4.783 μs)
+
+PVB_LOOP eval guardrail-unsorted-large
+benchmarking eval/guardrail-unsorted-large
+time                 447.5 μs   (446.2 μs .. 448.8 μs)
+                     1.000 R²   (1.000 R² .. 1.000 R²)
+mean                 446.1 μs   (445.5 μs .. 446.8 μs)
+std dev              2.086 μs   (1.795 μs .. 2.518 μs)
+
+--- guardrail-unsorted-small: process 439
+PlutusV3 cost model parameters: 350
+note: cost model has 350 of 369 parameters; plutus fills the missing ones with maxBound, as on the node
+PVB_LOOP d3 guardrail-unsorted-small
+benchmarking d3/guardrail-unsorted-small
+time                 173.6 μs   (173.0 μs .. 174.3 μs)
+                     1.000 R²   (1.000 R² .. 1.000 R²)
+mean                 173.7 μs   (173.3 μs .. 174.2 μs)
+std dev              1.505 μs   (1.262 μs .. 1.948 μs)
+
+PVB_LOOP eval guardrail-unsorted-small
+benchmarking eval/guardrail-unsorted-small
+time                 49.49 μs   (49.13 μs .. 50.01 μs)
+                     1.000 R²   (0.999 R² .. 1.000 R²)
+mean                 49.50 μs   (49.40 μs .. 49.69 μs)
+std dev              453.0 ns   (297.4 ns .. 779.2 ns)
+
+--- multisig-sm-01: process 445
+PlutusV3 cost model parameters: 350
+note: cost model has 350 of 369 parameters; plutus fills the missing ones with maxBound, as on the node
+PVB_LOOP d3 multisig-sm-01
+benchmarking d3/multisig-sm-01
+time                 1.001 ms   (988.3 μs .. 1.019 ms)
+                     0.998 R²   (0.997 R² .. 0.999 R²)
+mean                 994.4 μs   (985.7 μs .. 1.007 ms)
+std dev              34.16 μs   (23.99 μs .. 46.39 μs)
+variance introduced by outliers: 24% (moderately inflated)
+
+PVB_LOOP eval multisig-sm-01
+benchmarking eval/multisig-sm-01
+time                 281.1 μs   (278.9 μs .. 283.9 μs)
+                     0.999 R²   (0.998 R² .. 1.000 R²)
+mean                 279.3 μs   (278.1 μs .. 282.9 μs)
+std dev              6.301 μs   (2.556 μs .. 12.96 μs)
+variance introduced by outliers: 16% (moderately inflated)
+
+--- multisig-sm-02: process 451
+PlutusV3 cost model parameters: 350
+note: cost model has 350 of 369 parameters; plutus fills the missing ones with maxBound, as on the node
+PVB_LOOP d3 multisig-sm-02
+benchmarking d3/multisig-sm-02
+time                 978.1 μs   (971.0 μs .. 985.2 μs)
+                     1.000 R²   (1.000 R² .. 1.000 R²)
+mean                 972.8 μs   (968.7 μs .. 976.1 μs)
+std dev              12.67 μs   (9.899 μs .. 16.99 μs)
+
+PVB_LOOP eval multisig-sm-02
+benchmarking eval/multisig-sm-02
+time                 273.0 μs   (271.6 μs .. 274.4 μs)
+                     1.000 R²   (1.000 R² .. 1.000 R²)
+mean                 274.1 μs   (273.3 μs .. 274.9 μs)
+std dev              2.695 μs   (2.156 μs .. 3.346 μs)
+
+--- multisig-sm-03: process 457
+PlutusV3 cost model parameters: 350
+note: cost model has 350 of 369 parameters; plutus fills the missing ones with maxBound, as on the node
+PVB_LOOP d3 multisig-sm-03
+benchmarking d3/multisig-sm-03
+time                 967.9 μs   (963.7 μs .. 971.9 μs)
+                     1.000 R²   (1.000 R² .. 1.000 R²)
+mean                 963.9 μs   (960.9 μs .. 966.8 μs)
+std dev              9.788 μs   (7.700 μs .. 12.68 μs)
+
+PVB_LOOP eval multisig-sm-03
+benchmarking eval/multisig-sm-03
+time                 277.6 μs   (276.0 μs .. 279.8 μs)
+                     1.000 R²   (1.000 R² .. 1.000 R²)
+mean                 276.0 μs   (275.2 μs .. 276.9 μs)
+std dev              2.642 μs   (2.153 μs .. 3.912 μs)
+
+--- multisig-sm-04: process 463
+PlutusV3 cost model parameters: 350
+note: cost model has 350 of 369 parameters; plutus fills the missing ones with maxBound, as on the node
+PVB_LOOP d3 multisig-sm-04
+benchmarking d3/multisig-sm-04
+time                 990.4 μs   (985.9 μs .. 994.7 μs)
+                     1.000 R²   (1.000 R² .. 1.000 R²)
+mean                 979.0 μs   (975.7 μs .. 982.1 μs)
+std dev              9.904 μs   (8.334 μs .. 12.15 μs)
+
+PVB_LOOP eval multisig-sm-04
+benchmarking eval/multisig-sm-04
+time                 279.4 μs   (278.8 μs .. 280.1 μs)
+                     1.000 R²   (1.000 R² .. 1.000 R²)
+mean                 280.4 μs   (279.7 μs .. 281.2 μs)
+std dev              2.424 μs   (1.941 μs .. 3.275 μs)
+
+--- multisig-sm-05: process 469
+PlutusV3 cost model parameters: 350
+note: cost model has 350 of 369 parameters; plutus fills the missing ones with maxBound, as on the node
+PVB_LOOP d3 multisig-sm-05
+benchmarking d3/multisig-sm-05
+time                 1.096 ms   (1.091 ms .. 1.101 ms)
+                     1.000 R²   (1.000 R² .. 1.000 R²)
+mean                 1.098 ms   (1.095 ms .. 1.100 ms)
+std dev              7.984 μs   (6.562 μs .. 9.841 μs)
+
+PVB_LOOP eval multisig-sm-05
+benchmarking eval/multisig-sm-05
+time                 378.6 μs   (377.5 μs .. 379.8 μs)
+                     1.000 R²   (1.000 R² .. 1.000 R²)
+mean                 378.1 μs   (377.5 μs .. 379.3 μs)
+std dev              2.951 μs   (2.103 μs .. 4.761 μs)
+
+--- multisig-sm-06: process 475
+PlutusV3 cost model parameters: 350
+note: cost model has 350 of 369 parameters; plutus fills the missing ones with maxBound, as on the node
+PVB_LOOP d3 multisig-sm-06
+benchmarking d3/multisig-sm-06
+time                 986.7 μs   (983.2 μs .. 990.6 μs)
+                     1.000 R²   (1.000 R² .. 1.000 R²)
+mean                 975.0 μs   (971.3 μs .. 978.3 μs)
+std dev              11.83 μs   (9.949 μs .. 14.26 μs)
+
+PVB_LOOP eval multisig-sm-06
+benchmarking eval/multisig-sm-06
+time                 278.8 μs   (277.8 μs .. 279.8 μs)
+                     1.000 R²   (1.000 R² .. 1.000 R²)
+mean                 278.7 μs   (278.3 μs .. 279.2 μs)
+std dev              1.478 μs   (1.200 μs .. 1.889 μs)
+
+--- multisig-sm-07: process 481
+PlutusV3 cost model parameters: 350
+note: cost model has 350 of 369 parameters; plutus fills the missing ones with maxBound, as on the node
+PVB_LOOP d3 multisig-sm-07
+benchmarking d3/multisig-sm-07
+time                 979.2 μs   (975.3 μs .. 982.4 μs)
+                     1.000 R²   (1.000 R² .. 1.000 R²)
+mean                 966.4 μs   (962.8 μs .. 970.8 μs)
+std dev              13.10 μs   (10.97 μs .. 17.03 μs)
+
+PVB_LOOP eval multisig-sm-07
+benchmarking eval/multisig-sm-07
+time                 275.1 μs   (273.7 μs .. 276.3 μs)
+                     1.000 R²   (1.000 R² .. 1.000 R²)
+mean                 273.5 μs   (272.8 μs .. 274.3 μs)
+std dev              2.614 μs   (2.151 μs .. 3.678 μs)
+
+--- multisig-sm-08: process 487
+PlutusV3 cost model parameters: 350
+note: cost model has 350 of 369 parameters; plutus fills the missing ones with maxBound, as on the node
+PVB_LOOP d3 multisig-sm-08
+benchmarking d3/multisig-sm-08
+time                 972.8 μs   (966.1 μs .. 983.4 μs)
+                     0.999 R²   (0.995 R² .. 1.000 R²)
+mean                 972.6 μs   (968.1 μs .. 987.2 μs)
+std dev              26.13 μs   (7.708 μs .. 53.93 μs)
+variance introduced by outliers: 16% (moderately inflated)
+
+PVB_LOOP eval multisig-sm-08
+benchmarking eval/multisig-sm-08
+time                 279.5 μs   (279.0 μs .. 280.1 μs)
+                     1.000 R²   (1.000 R² .. 1.000 R²)
+mean                 279.3 μs   (278.8 μs .. 279.9 μs)
+std dev              1.727 μs   (1.443 μs .. 2.203 μs)
+
+--- multisig-sm-09: process 493
+PlutusV3 cost model parameters: 350
+note: cost model has 350 of 369 parameters; plutus fills the missing ones with maxBound, as on the node
+PVB_LOOP d3 multisig-sm-09
+benchmarking d3/multisig-sm-09
+time                 976.2 μs   (972.5 μs .. 979.7 μs)
+                     1.000 R²   (1.000 R² .. 1.000 R²)
+mean                 973.9 μs   (971.7 μs .. 976.8 μs)
+std dev              7.929 μs   (6.296 μs .. 12.36 μs)
+
+PVB_LOOP eval multisig-sm-09
+benchmarking eval/multisig-sm-09
+time                 279.2 μs   (278.5 μs .. 279.9 μs)
+                     1.000 R²   (1.000 R² .. 1.000 R²)
+mean                 280.1 μs   (279.5 μs .. 280.7 μs)
+std dev              2.076 μs   (1.677 μs .. 2.718 μs)
+
+--- multisig-sm-10: process 499
+PlutusV3 cost model parameters: 350
+note: cost model has 350 of 369 parameters; plutus fills the missing ones with maxBound, as on the node
+PVB_LOOP d3 multisig-sm-10
+benchmarking d3/multisig-sm-10
+time                 1.106 ms   (1.098 ms .. 1.117 ms)
+                     0.999 R²   (0.998 R² .. 1.000 R²)
+mean                 1.099 ms   (1.095 ms .. 1.107 ms)
+std dev              19.47 μs   (10.62 μs .. 34.93 μs)
+
+PVB_LOOP eval multisig-sm-10
+benchmarking eval/multisig-sm-10
+time                 380.6 μs   (379.8 μs .. 381.7 μs)
+                     1.000 R²   (1.000 R² .. 1.000 R²)
+mean                 380.3 μs   (379.6 μs .. 381.3 μs)
+std dev              2.902 μs   (2.413 μs .. 3.820 μs)
+
+--- ping-pong-1: process 505
+PlutusV3 cost model parameters: 350
+note: cost model has 350 of 369 parameters; plutus fills the missing ones with maxBound, as on the node
+PVB_LOOP d3 ping-pong-1
+benchmarking d3/ping-pong-1
+time                 809.1 μs   (801.4 μs .. 819.7 μs)
+                     0.998 R²   (0.995 R² .. 1.000 R²)
+mean                 828.8 μs   (823.0 μs .. 844.1 μs)
+std dev              29.45 μs   (12.51 μs .. 58.93 μs)
+variance introduced by outliers: 26% (moderately inflated)
+
+PVB_LOOP eval ping-pong-1
+benchmarking eval/ping-pong-1
+time                 232.5 μs   (232.0 μs .. 232.9 μs)
+                     1.000 R²   (1.000 R² .. 1.000 R²)
+mean                 232.6 μs   (232.2 μs .. 233.0 μs)
+std dev              1.267 μs   (1.022 μs .. 1.654 μs)
+
+--- ping-pong-2: process 511
+PlutusV3 cost model parameters: 350
+note: cost model has 350 of 369 parameters; plutus fills the missing ones with maxBound, as on the node
+PVB_LOOP d3 ping-pong-2
+benchmarking d3/ping-pong-2
+time                 836.4 μs   (830.8 μs .. 841.5 μs)
+                     1.000 R²   (0.999 R² .. 1.000 R²)
+mean                 842.8 μs   (838.6 μs .. 850.5 μs)
+std dev              18.53 μs   (12.08 μs .. 30.19 μs)
+variance introduced by outliers: 12% (moderately inflated)
+
+PVB_LOOP eval ping-pong-2
+benchmarking eval/ping-pong-2
+time                 233.7 μs   (233.3 μs .. 234.1 μs)
+                     1.000 R²   (1.000 R² .. 1.000 R²)
+mean                 233.7 μs   (233.3 μs .. 234.1 μs)
+std dev              1.255 μs   (1.060 μs .. 1.528 μs)
+
+--- ping-pong_2-1: process 517
+PlutusV3 cost model parameters: 350
+note: cost model has 350 of 369 parameters; plutus fills the missing ones with maxBound, as on the node
+PVB_LOOP d3 ping-pong_2-1
+benchmarking d3/ping-pong_2-1
+time                 719.1 μs   (716.7 μs .. 721.5 μs)
+                     1.000 R²   (1.000 R² .. 1.000 R²)
+mean                 715.5 μs   (712.7 μs .. 717.7 μs)
+std dev              7.793 μs   (5.833 μs .. 10.13 μs)
+
+PVB_LOOP eval ping-pong_2-1
+benchmarking eval/ping-pong_2-1
+time                 149.8 μs   (149.4 μs .. 150.3 μs)
+                     1.000 R²   (1.000 R² .. 1.000 R²)
+mean                 150.5 μs   (150.1 μs .. 150.8 μs)
+std dev              1.278 μs   (1.073 μs .. 1.560 μs)
+
+--- prism-1: process 523
+PlutusV3 cost model parameters: 350
+note: cost model has 350 of 369 parameters; plutus fills the missing ones with maxBound, as on the node
+PVB_LOOP d3 prism-1
+benchmarking d3/prism-1
+time                 331.5 μs   (326.8 μs .. 334.6 μs)
+                     0.999 R²   (0.999 R² .. 0.999 R²)
+mean                 327.5 μs   (325.7 μs .. 329.3 μs)
+std dev              6.074 μs   (5.235 μs .. 7.198 μs)
+variance introduced by outliers: 11% (moderately inflated)
+
+PVB_LOOP eval prism-1
+benchmarking eval/prism-1
+time                 121.0 μs   (120.4 μs .. 121.5 μs)
+                     1.000 R²   (1.000 R² .. 1.000 R²)
+mean                 120.7 μs   (120.5 μs .. 121.0 μs)
+std dev              879.9 ns   (769.8 ns .. 1.033 μs)
+
+--- prism-2: process 529
+PlutusV3 cost model parameters: 350
+note: cost model has 350 of 369 parameters; plutus fills the missing ones with maxBound, as on the node
+PVB_LOOP d3 prism-2
+benchmarking d3/prism-2
+time                 930.7 μs   (926.8 μs .. 934.5 μs)
+                     1.000 R²   (1.000 R² .. 1.000 R²)
+mean                 921.2 μs   (917.4 μs .. 924.6 μs)
+std dev              12.62 μs   (10.30 μs .. 16.37 μs)
+
+PVB_LOOP eval prism-2
+benchmarking eval/prism-2
+time                 295.2 μs   (293.1 μs .. 298.9 μs)
+                     0.999 R²   (0.998 R² .. 1.000 R²)
+mean                 295.1 μs   (293.5 μs .. 299.4 μs)
+std dev              7.845 μs   (4.044 μs .. 16.41 μs)
+variance introduced by outliers: 20% (moderately inflated)
+
+--- prism-3: process 535
+PlutusV3 cost model parameters: 350
+note: cost model has 350 of 369 parameters; plutus fills the missing ones with maxBound, as on the node
+PVB_LOOP d3 prism-3
+benchmarking d3/prism-3
+time                 580.3 μs   (576.1 μs .. 583.9 μs)
+                     1.000 R²   (1.000 R² .. 1.000 R²)
+mean                 578.9 μs   (577.2 μs .. 580.7 μs)
+std dev              5.934 μs   (4.566 μs .. 7.675 μs)
+
+PVB_LOOP eval prism-3
+benchmarking eval/prism-3
+time                 266.4 μs   (265.4 μs .. 267.2 μs)
+                     1.000 R²   (1.000 R² .. 1.000 R²)
+mean                 265.8 μs   (264.8 μs .. 268.3 μs)
+std dev              4.787 μs   (2.260 μs .. 9.919 μs)
+variance introduced by outliers: 11% (moderately inflated)
+
+--- pubkey-1: process 541
+PlutusV3 cost model parameters: 350
+note: cost model has 350 of 369 parameters; plutus fills the missing ones with maxBound, as on the node
+PVB_LOOP d3 pubkey-1
+benchmarking d3/pubkey-1
+time                 317.9 μs   (314.4 μs .. 321.3 μs)
+                     1.000 R²   (0.999 R² .. 1.000 R²)
+mean                 315.6 μs   (314.3 μs .. 317.1 μs)
+std dev              4.910 μs   (4.310 μs .. 5.688 μs)
+
+PVB_LOOP eval pubkey-1
+benchmarking eval/pubkey-1
+time                 104.1 μs   (103.9 μs .. 104.4 μs)
+                     1.000 R²   (1.000 R² .. 1.000 R²)
+mean                 104.3 μs   (104.1 μs .. 104.5 μs)
+std dev              653.1 ns   (564.2 ns .. 743.9 ns)
+
+--- stablecoin_1-1: process 547
+PlutusV3 cost model parameters: 350
+note: cost model has 350 of 369 parameters; plutus fills the missing ones with maxBound, as on the node
+PVB_LOOP d3 stablecoin_1-1
+benchmarking d3/stablecoin_1-1
+time                 1.575 ms   (1.570 ms .. 1.580 ms)
+                     1.000 R²   (1.000 R² .. 1.000 R²)
+mean                 1.558 ms   (1.552 ms .. 1.564 ms)
+std dev              20.37 μs   (16.86 μs .. 28.97 μs)
+
+PVB_LOOP eval stablecoin_1-1
+benchmarking eval/stablecoin_1-1
+time                 668.9 μs   (665.6 μs .. 672.1 μs)
+                     1.000 R²   (1.000 R² .. 1.000 R²)
+mean                 668.3 μs   (667.0 μs .. 670.9 μs)
+std dev              5.928 μs   (4.003 μs .. 9.805 μs)
+
+--- stablecoin_1-2: process 553
+PlutusV3 cost model parameters: 350
+note: cost model has 350 of 369 parameters; plutus fills the missing ones with maxBound, as on the node
+PVB_LOOP d3 stablecoin_1-2
+benchmarking d3/stablecoin_1-2
+time                 367.0 μs   (364.9 μs .. 369.2 μs)
+                     1.000 R²   (0.999 R² .. 1.000 R²)
+mean                 361.1 μs   (358.9 μs .. 363.5 μs)
+std dev              7.541 μs   (6.654 μs .. 8.829 μs)
+variance introduced by outliers: 13% (moderately inflated)
+
+PVB_LOOP eval stablecoin_1-2
+benchmarking eval/stablecoin_1-2
+time                 141.5 μs   (140.9 μs .. 142.6 μs)
+                     1.000 R²   (1.000 R² .. 1.000 R²)
+mean                 143.2 μs   (142.7 μs .. 144.0 μs)
+std dev              2.115 μs   (1.646 μs .. 3.135 μs)
+
+--- stablecoin_1-3: process 559
+PlutusV3 cost model parameters: 350
+note: cost model has 350 of 369 parameters; plutus fills the missing ones with maxBound, as on the node
+PVB_LOOP d3 stablecoin_1-3
+benchmarking d3/stablecoin_1-3
+time                 1.821 ms   (1.813 ms .. 1.828 ms)
+                     1.000 R²   (1.000 R² .. 1.000 R²)
+mean                 1.834 ms   (1.827 ms .. 1.843 ms)
+std dev              25.40 μs   (17.29 μs .. 43.28 μs)
+
+PVB_LOOP eval stablecoin_1-3
+benchmarking eval/stablecoin_1-3
+time                 760.7 μs   (758.9 μs .. 762.2 μs)
+                     1.000 R²   (1.000 R² .. 1.000 R²)
+mean                 757.7 μs   (756.2 μs .. 759.8 μs)
+std dev              6.053 μs   (4.426 μs .. 8.802 μs)
+
+--- stablecoin_1-4: process 565
+PlutusV3 cost model parameters: 350
+note: cost model has 350 of 369 parameters; plutus fills the missing ones with maxBound, as on the node
+PVB_LOOP d3 stablecoin_1-4
+benchmarking d3/stablecoin_1-4
+time                 371.1 μs   (370.0 μs .. 372.2 μs)
+                     1.000 R²   (1.000 R² .. 1.000 R²)
+mean                 369.7 μs   (368.8 μs .. 370.6 μs)
+std dev              3.074 μs   (2.379 μs .. 4.050 μs)
+
+PVB_LOOP eval stablecoin_1-4
+benchmarking eval/stablecoin_1-4
+time                 154.8 μs   (154.4 μs .. 155.2 μs)
+                     1.000 R²   (1.000 R² .. 1.000 R²)
+mean                 154.8 μs   (154.5 μs .. 155.0 μs)
+std dev              811.9 ns   (648.2 ns .. 1.081 μs)
+
+--- stablecoin_1-5: process 571
+PlutusV3 cost model parameters: 350
+note: cost model has 350 of 369 parameters; plutus fills the missing ones with maxBound, as on the node
+PVB_LOOP d3 stablecoin_1-5
+benchmarking d3/stablecoin_1-5
+time                 2.093 ms   (2.064 ms .. 2.122 ms)
+                     0.999 R²   (0.998 R² .. 0.999 R²)
+mean                 2.085 ms   (2.071 ms .. 2.103 ms)
+std dev              55.58 μs   (44.83 μs .. 67.58 μs)
+variance introduced by outliers: 13% (moderately inflated)
+
+PVB_LOOP eval stablecoin_1-5
+benchmarking eval/stablecoin_1-5
+time                 976.0 μs   (964.2 μs .. 990.2 μs)
+                     0.999 R²   (0.998 R² .. 1.000 R²)
+mean                 974.1 μs   (970.1 μs .. 980.1 μs)
+std dev              16.33 μs   (12.65 μs .. 21.93 μs)
+
+--- stablecoin_1-6: process 577
+PlutusV3 cost model parameters: 350
+note: cost model has 350 of 369 parameters; plutus fills the missing ones with maxBound, as on the node
+PVB_LOOP d3 stablecoin_1-6
+benchmarking d3/stablecoin_1-6
+time                 418.8 μs   (414.8 μs .. 422.5 μs)
+                     0.999 R²   (0.999 R² .. 1.000 R²)
+mean                 416.2 μs   (414.6 μs .. 418.5 μs)
+std dev              6.557 μs   (5.191 μs .. 8.956 μs)
+
+PVB_LOOP eval stablecoin_1-6
+benchmarking eval/stablecoin_1-6
+time                 191.7 μs   (191.4 μs .. 192.1 μs)
+                     1.000 R²   (1.000 R² .. 1.000 R²)
+mean                 192.2 μs   (191.9 μs .. 192.5 μs)
+std dev              1.083 μs   (910.4 ns .. 1.265 μs)
+
+--- stablecoin_2-1: process 583
+PlutusV3 cost model parameters: 350
+note: cost model has 350 of 369 parameters; plutus fills the missing ones with maxBound, as on the node
+PVB_LOOP d3 stablecoin_2-1
+benchmarking d3/stablecoin_2-1
+time                 1.582 ms   (1.577 ms .. 1.586 ms)
+                     1.000 R²   (1.000 R² .. 1.000 R²)
+mean                 1.565 ms   (1.559 ms .. 1.570 ms)
+std dev              18.99 μs   (15.88 μs .. 24.47 μs)
+
+PVB_LOOP eval stablecoin_2-1
+benchmarking eval/stablecoin_2-1
+time                 670.6 μs   (668.3 μs .. 673.6 μs)
+                     1.000 R²   (1.000 R² .. 1.000 R²)
+mean                 671.2 μs   (670.0 μs .. 672.5 μs)
+std dev              4.228 μs   (3.340 μs .. 5.532 μs)
+
+--- stablecoin_2-2: process 589
+PlutusV3 cost model parameters: 350
+note: cost model has 350 of 369 parameters; plutus fills the missing ones with maxBound, as on the node
+PVB_LOOP d3 stablecoin_2-2
+benchmarking d3/stablecoin_2-2
+time                 365.2 μs   (364.4 μs .. 366.0 μs)
+                     1.000 R²   (1.000 R² .. 1.000 R²)
+mean                 363.4 μs   (362.5 μs .. 364.2 μs)
+std dev              2.797 μs   (2.192 μs .. 3.567 μs)
+
+PVB_LOOP eval stablecoin_2-2
+benchmarking eval/stablecoin_2-2
+time                 144.0 μs   (143.6 μs .. 144.5 μs)
+                     1.000 R²   (1.000 R² .. 1.000 R²)
+mean                 144.3 μs   (143.9 μs .. 144.7 μs)
+std dev              1.414 μs   (1.125 μs .. 1.792 μs)
+
+--- stablecoin_2-3: process 595
+PlutusV3 cost model parameters: 350
+note: cost model has 350 of 369 parameters; plutus fills the missing ones with maxBound, as on the node
+PVB_LOOP d3 stablecoin_2-3
+benchmarking d3/stablecoin_2-3
+time                 1.825 ms   (1.816 ms .. 1.836 ms)
+                     0.999 R²   (0.996 R² .. 1.000 R²)
+mean                 1.851 ms   (1.838 ms .. 1.903 ms)
+std dev              78.00 μs   (15.71 μs .. 164.0 μs)
+variance introduced by outliers: 28% (moderately inflated)
+
+PVB_LOOP eval stablecoin_2-3
+benchmarking eval/stablecoin_2-3
+time                 763.9 μs   (752.2 μs .. 780.4 μs)
+                     0.999 R²   (0.997 R² .. 1.000 R²)
+mean                 760.6 μs   (756.7 μs .. 767.6 μs)
+std dev              16.89 μs   (10.30 μs .. 25.66 μs)
+variance introduced by outliers: 12% (moderately inflated)
+
+--- stablecoin_2-4: process 601
+PlutusV3 cost model parameters: 350
+note: cost model has 350 of 369 parameters; plutus fills the missing ones with maxBound, as on the node
+PVB_LOOP d3 stablecoin_2-4
+benchmarking d3/stablecoin_2-4
+time                 378.6 μs   (371.5 μs .. 390.1 μs)
+                     0.996 R²   (0.990 R² .. 1.000 R²)
+mean                 372.4 μs   (369.9 μs .. 380.1 μs)
+std dev              13.00 μs   (5.013 μs .. 26.08 μs)
+variance introduced by outliers: 29% (moderately inflated)
+
+PVB_LOOP eval stablecoin_2-4
+benchmarking eval/stablecoin_2-4
+time                 158.4 μs   (157.7 μs .. 159.6 μs)
+                     1.000 R²   (1.000 R² .. 1.000 R²)
+mean                 158.1 μs   (157.8 μs .. 158.6 μs)
+std dev              1.139 μs   (600.2 ns .. 2.053 μs)
+
+--- token-account-1: process 607
+PlutusV3 cost model parameters: 350
+note: cost model has 350 of 369 parameters; plutus fills the missing ones with maxBound, as on the node
+PVB_LOOP d3 token-account-1
+benchmarking d3/token-account-1
+time                 438.5 μs   (435.5 μs .. 441.7 μs)
+                     1.000 R²   (1.000 R² .. 1.000 R²)
+mean                 433.4 μs   (431.6 μs .. 435.4 μs)
+std dev              6.358 μs   (5.297 μs .. 7.866 μs)
+
+PVB_LOOP eval token-account-1
+benchmarking eval/token-account-1
+time                 145.7 μs   (145.3 μs .. 146.1 μs)
+                     1.000 R²   (1.000 R² .. 1.000 R²)
+mean                 145.7 μs   (145.5 μs .. 145.9 μs)
+std dev              841.3 ns   (707.9 ns .. 1.049 μs)
+
+--- token-account-2: process 613
+PlutusV3 cost model parameters: 350
+note: cost model has 350 of 369 parameters; plutus fills the missing ones with maxBound, as on the node
+PVB_LOOP d3 token-account-2
+benchmarking d3/token-account-2
+time                 525.2 μs   (523.2 μs .. 526.7 μs)
+                     1.000 R²   (1.000 R² .. 1.000 R²)
+mean                 524.1 μs   (522.9 μs .. 525.2 μs)
+std dev              3.859 μs   (3.290 μs .. 4.603 μs)
+
+PVB_LOOP eval token-account-2
+benchmarking eval/token-account-2
+time                 240.0 μs   (239.3 μs .. 240.6 μs)
+                     1.000 R²   (1.000 R² .. 1.000 R²)
+mean                 240.5 μs   (240.1 μs .. 240.9 μs)
+std dev              1.312 μs   (1.090 μs .. 1.622 μs)
+
+--- uniswap-1: process 619
+PlutusV3 cost model parameters: 350
+note: cost model has 350 of 369 parameters; plutus fills the missing ones with maxBound, as on the node
+PVB_LOOP d3 uniswap-1
+benchmarking d3/uniswap-1
+time                 583.1 μs   (580.6 μs .. 586.6 μs)
+                     1.000 R²   (1.000 R² .. 1.000 R²)
+mean                 582.2 μs   (580.3 μs .. 584.5 μs)
+std dev              6.999 μs   (5.762 μs .. 8.444 μs)
+
+PVB_LOOP eval uniswap-1
+benchmarking eval/uniswap-1
+time                 279.1 μs   (278.1 μs .. 280.5 μs)
+                     1.000 R²   (1.000 R² .. 1.000 R²)
+mean                 281.2 μs   (280.3 μs .. 282.2 μs)
+std dev              3.171 μs   (2.688 μs .. 3.787 μs)
+
+--- uniswap-2: process 625
+PlutusV3 cost model parameters: 350
+note: cost model has 350 of 369 parameters; plutus fills the missing ones with maxBound, as on the node
+PVB_LOOP d3 uniswap-2
+benchmarking d3/uniswap-2
+time                 457.5 μs   (454.0 μs .. 460.7 μs)
+                     1.000 R²   (0.999 R² .. 1.000 R²)
+mean                 456.0 μs   (454.1 μs .. 458.2 μs)
+std dev              6.792 μs   (5.237 μs .. 8.639 μs)
+
+PVB_LOOP eval uniswap-2
+benchmarking eval/uniswap-2
+time                 162.8 μs   (162.5 μs .. 163.1 μs)
+                     1.000 R²   (1.000 R² .. 1.000 R²)
+mean                 163.3 μs   (163.0 μs .. 163.9 μs)
+std dev              1.374 μs   (856.9 ns .. 2.308 μs)
+
+--- uniswap-3: process 631
+PlutusV3 cost model parameters: 350
+note: cost model has 350 of 369 parameters; plutus fills the missing ones with maxBound, as on the node
+PVB_LOOP d3 uniswap-3
+benchmarking d3/uniswap-3
+time                 2.182 ms   (2.173 ms .. 2.191 ms)
+                     1.000 R²   (0.999 R² .. 1.000 R²)
+mean                 2.151 ms   (2.143 ms .. 2.161 ms)
+std dev              30.67 μs   (24.44 μs .. 41.34 μs)
+
+PVB_LOOP eval uniswap-3
+benchmarking eval/uniswap-3
+time                 1.184 ms   (1.179 ms .. 1.192 ms)
+                     1.000 R²   (1.000 R² .. 1.000 R²)
+mean                 1.187 ms   (1.184 ms .. 1.191 ms)
+std dev              11.60 μs   (9.019 μs .. 16.69 μs)
+
+--- uniswap-4: process 637
+PlutusV3 cost model parameters: 350
+note: cost model has 350 of 369 parameters; plutus fills the missing ones with maxBound, as on the node
+PVB_LOOP d3 uniswap-4
+benchmarking d3/uniswap-4
+time                 506.7 μs   (503.3 μs .. 510.4 μs)
+                     1.000 R²   (1.000 R² .. 1.000 R²)
+mean                 502.0 μs   (500.0 μs .. 504.1 μs)
+std dev              7.054 μs   (5.948 μs .. 8.589 μs)
+
+PVB_LOOP eval uniswap-4
+benchmarking eval/uniswap-4
+time                 245.0 μs   (244.4 μs .. 245.7 μs)
+                     1.000 R²   (1.000 R² .. 1.000 R²)
+mean                 246.8 μs   (245.7 μs .. 249.1 μs)
+std dev              5.299 μs   (3.541 μs .. 7.585 μs)
+variance introduced by outliers: 14% (moderately inflated)
+
+--- uniswap-5: process 643
+PlutusV3 cost model parameters: 350
+note: cost model has 350 of 369 parameters; plutus fills the missing ones with maxBound, as on the node
+PVB_LOOP d3 uniswap-5
+benchmarking d3/uniswap-5
+time                 1.733 ms   (1.721 ms .. 1.744 ms)
+                     1.000 R²   (0.999 R² .. 1.000 R²)
+mean                 1.722 ms   (1.715 ms .. 1.733 ms)
+std dev              27.91 μs   (18.07 μs .. 40.81 μs)
+
+PVB_LOOP eval uniswap-5
+benchmarking eval/uniswap-5
+time                 808.6 μs   (803.5 μs .. 816.5 μs)
+                     0.999 R²   (0.998 R² .. 1.000 R²)
+mean                 812.2 μs   (807.9 μs .. 819.9 μs)
+std dev              19.40 μs   (12.93 μs .. 30.46 μs)
+variance introduced by outliers: 14% (moderately inflated)
+
+--- uniswap-6: process 649
+PlutusV3 cost model parameters: 350
+note: cost model has 350 of 369 parameters; plutus fills the missing ones with maxBound, as on the node
+PVB_LOOP d3 uniswap-6
+benchmarking d3/uniswap-6
+time                 491.6 μs   (489.8 μs .. 493.3 μs)
+                     1.000 R²   (1.000 R² .. 1.000 R²)
+mean                 491.8 μs   (490.4 μs .. 493.3 μs)
+std dev              4.865 μs   (3.855 μs .. 6.215 μs)
+
+PVB_LOOP eval uniswap-6
+benchmarking eval/uniswap-6
+time                 235.6 μs   (234.9 μs .. 236.2 μs)
+                     0.999 R²   (0.998 R² .. 1.000 R²)
+mean                 240.3 μs   (237.4 μs .. 253.1 μs)
+std dev              15.36 μs   (3.215 μs .. 34.73 μs)
+variance introduced by outliers: 60% (severely inflated)
+
+--- vesting-1: process 655
+PlutusV3 cost model parameters: 350
+note: cost model has 350 of 369 parameters; plutus fills the missing ones with maxBound, as on the node
+PVB_LOOP d3 vesting-1
+benchmarking d3/vesting-1
+time                 652.1 μs   (648.2 μs .. 655.0 μs)
+                     1.000 R²   (1.000 R² .. 1.000 R²)
+mean                 649.9 μs   (648.0 μs .. 652.5 μs)
+std dev              7.549 μs   (5.764 μs .. 11.13 μs)
+
+PVB_LOOP eval vesting-1
+benchmarking eval/vesting-1
+time                 248.2 μs   (247.3 μs .. 249.1 μs)
+                     1.000 R²   (1.000 R² .. 1.000 R²)
+mean                 250.1 μs   (249.5 μs .. 251.0 μs)
+std dev              2.461 μs   (1.988 μs .. 3.393 μs)
+

@@ -1,0 +1,32 @@
+17:14 haskell 1/15 running lane0
+17:29 haskell 1/15 ok in 15 min lane0
+17:29 chrysalis 2/15 running lane0
+17:29 scalus-cek 3/15 running lane1
+17:29 julc-java 4/15 running lane2
+19:47 julc-java 4/15 ok in 137 min lane2
+19:47 scalus-jit 5/15 running lane2
+19:48 scalus-cek 3/15 ok in 138 min lane1
+19:48 scalus-js 6/15 running lane1
+20:55 scalus-js 6/15 ok in 67 min lane1
+20:55 blaze-v8 7/15 running lane1
+21:15 chrysalis 2/15 ok in 225 min lane0
+21:15 chrysalis-aot 8/15 running lane0
+21:19 scalus-jit 5/15 ok in 92 min lane2
+21:19 llvm-uplc-jit 9/15 running lane2
+21:58 llvm-uplc-jit 9/15 ok in 38 min lane2
+21:58 aiken 10/15 running lane2
+22:00 blaze-v8 7/15 ok in 64 min lane1
+22:00 aiken-wasm 11/15 running lane1
+22:10 chrysalis-aot 8/15 ok in 54 min lane0
+22:10 uplc-turbo 12/15 running lane0
+22:29 aiken 10/15 ok in 31 min lane2
+22:29 uplc-turbo-bc 13/15 running lane2
+22:32 aiken-wasm 11/15 ok in 31 min lane1
+22:32 plutigo 14/15 running lane1
+22:42 uplc-turbo 12/15 ok in 31 min lane0
+22:42 plutuz 15/15 running lane0
+22:49 plutigo 14/15 ok in 17 min lane1
+22:57 plutuz 15/15 ok in 14 min lane0
+22:59 uplc-turbo-bc 13/15 ok in 30 min lane2
+22:59 drift probe (haskell) running lane0
+23:00 VMs done after 345 min; building unified.csv, gate, report

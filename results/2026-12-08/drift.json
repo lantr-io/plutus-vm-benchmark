@@ -1,0 +1,32 @@
+{
+  "vm": "haskell",
+  "ratio": 0.9802968388140533,
+  "percent": -1.9703161185946727,
+  "scripts": {
+    "auction_1-1": {
+      "start_ns": 382074.0,
+      "end_ns": 369538.0,
+      "ratio": 0.9671896020142695
+    },
+    "crowdfunding-success-2": {
+      "start_ns": 466922.0,
+      "end_ns": 458420.0,
+      "ratio": 0.9817913912816273
+    },
+    "future-settle-early-1": {
+      "start_ns": 474918.0,
+      "end_ns": 467001.0,
+      "ratio": 0.9833297537680189
+    },
+    "multisig-sm-01": {
+      "start_ns": 994380.0,
+      "end_ns": 972259.0,
+      "ratio": 0.9777539773527223
+    },
+    "stablecoin_1-2": {
+      "start_ns": 361108.0,
+      "end_ns": 358068.0,
+      "ratio": 0.9915814659326295
+    }
+  }
+}
