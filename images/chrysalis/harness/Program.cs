@@ -10,16 +10,16 @@
 //
 // Parameters (check/README.md): PlutusV3 with the mainnet cost model of <cost-model.json>
 // (array "PlutusV3"), costing on with a restricting budget too large to run out
-// (ExBudget.Unlimited). Chrysalis.Plutus 1.7.14-alpha has no public API that takes a cost model
-// once and then evaluates many terms: Evaluator.EvaluateScript rebuilds the cost model on every
-// call, and the public CekMachine constructor uses the conformance model DefaultCosts.Create()
-// (variant C division costs). So the harness calls the two internal members that EvaluateScript
-// uses, CostModelLoader.FromFlatV3 (once) and the CekMachine constructor that takes the builtin
-// costs (every iteration), through UnsafeAccessor. This works the same under the JIT and
-// NativeAOT. Every iteration makes a new machine: its budget counter and evaluation state.
+// (ExBudget.Unlimited). Chrysalis.Plutus has no public API that takes a cost model once and then
+// evaluates many terms: Evaluator.EvaluateScript rebuilds the cost model on every call, and the
+// public CekMachine constructor uses the costs of protocol versions 9 and 10. So the harness calls
+// the internal members that EvaluateScript uses, with its values for PlutusV3 at protocol version
+// 11: CostModelLoader.FromFlat (once) and the CekMachine constructor that takes the cost model
+// (every iteration). Krafs.Publicizer (the .csproj) makes them visible to the compiler, so they
+// are plain calls under the JIT and NativeAOT. Every iteration makes a new machine: its budget
+// counter and evaluation state.
 
 using System.Globalization;
-using System.Runtime.CompilerServices;
 using System.Text.Json;
 using BenchmarkDotNet.Attributes;
 using BenchmarkDotNet.Configs;
@@ -33,40 +33,31 @@ using Perfolizer.Horology;
 using Chrysalis.Plutus.Cek;
 using Chrysalis.Plutus.Flat;
 using Chrysalis.Plutus.Types;
+using Chrysalis.Plutus.VM.EvalTx;
 
 namespace Pvb.Chrysalis;
 
-static class Internals
-{
-    const string CostArray = "Chrysalis.Plutus.Cek.BuiltinCostModel[], Chrysalis.Plutus";
-
-    /// CostModelLoader.FromFlatV3(IReadOnlyList<long>): the structured PlutusV3 builtin costs.
-    [UnsafeAccessor(UnsafeAccessorKind.StaticMethod, Name = "FromFlatV3")]
-    [return: UnsafeAccessorType(CostArray)]
-    public static extern object FromFlatV3(
-        [UnsafeAccessorType("Chrysalis.Plutus.Cek.CostModelLoader, Chrysalis.Plutus")] object? loader,
-        IReadOnlyList<long> costs);
-
-    /// internal CekMachine(ExBudget initialBudget, BuiltinCostModel[] builtinCosts)
-    [UnsafeAccessor(UnsafeAccessorKind.Constructor)]
-    public static extern CekMachine NewMachine(ExBudget initialBudget, [UnsafeAccessorType(CostArray)] object builtinCosts);
-}
-
 static class Vm
 {
-    public static readonly ExBudget Budget = ExBudget.Unlimited;
+    const int PlutusV3 = 3;
+    const int ProtocolVersion = 11;
 
-    public static object LoadCosts(string path)
+    public static readonly ExBudget Budget = ExBudget.Unlimited;
+    static readonly Caser CaseRules = Availability.CaserFor(ProtocolVersion, new ProgramVersion(1, 1, 0));
+
+    public static CekMachine NewMachine(CostModel costs) => new(Budget, costs, CaseRules);
+
+    public static CostModel LoadCosts(string path)
     {
         using JsonDocument doc = JsonDocument.Parse(File.ReadAllBytes(path));
         long[] costs = doc.RootElement.GetProperty("PlutusV3").EnumerateArray().Select(e => e.GetInt64()).ToArray();
-        return Internals.FromFlatV3(null, costs);
+        return CostModelLoader.FromFlat(costs, PlutusV3, Availability.VariantFor(PlutusV3, ProtocolVersion));
     }
 
     /// One evaluation; returns the status and the ExUnits spent (also when the evaluation fails).
-    public static (string Status, long Cpu, long Mem, string? Error) Evaluate(Term<DeBruijn> term, object costs)
+    public static (string Status, long Cpu, long Mem, string? Error) Evaluate(Term<DeBruijn> term, CostModel costs)
     {
-        CekMachine machine = Internals.NewMachine(Budget, costs);
+        CekMachine machine = NewMachine(costs);
         string status = "ok";
         string? error = null;
         try
@@ -88,19 +79,19 @@ public class ChrysalisBench
 {
     public static byte[] Flat = [];
     public static Term<DeBruijn> Decoded = null!;
-    public static object Costs = null!;
+    public static CostModel Costs = null!;
 
     /// d3: flat decode + evaluation.
     [Benchmark]
     public Term<DeBruijn> D3()
     {
         Program<DeBruijn> program = FlatDecoder.DecodeProgram(Flat);
-        return Internals.NewMachine(Vm.Budget, Costs).Run(program.Term);
+        return Vm.NewMachine(Costs).Run(program.Term);
     }
 
     /// eval: evaluation of the program decoded once before timing.
     [Benchmark]
-    public Term<DeBruijn> Eval() => Internals.NewMachine(Vm.Budget, Costs).Run(Decoded);
+    public Term<DeBruijn> Eval() => Vm.NewMachine(Costs).Run(Decoded);
 }
 
 static class Program
@@ -122,7 +113,7 @@ static class Program
 
     static int Check(string vm, string dataDir, string costModel, string outCsv)
     {
-        object costs = Vm.LoadCosts(costModel);
+        CostModel costs = Vm.LoadCosts(costModel);
         using StreamWriter csv = new(outCsv);
         csv.WriteLine("vm,script,status,cpu,mem");
         foreach (string file in Directory.GetFiles(dataDir, "*.flat").Order(StringComparer.Ordinal))

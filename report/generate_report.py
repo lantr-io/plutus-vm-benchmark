@@ -226,8 +226,8 @@ VM_FACTS = {
     "blaze-jsc": {"lang": "TypeScript", "runtime": "Bun (JSC)", "model": "Interpreter (CEK)"},
     "blaze-v8": {"lang": "TypeScript", "runtime": "Node (V8)", "model": "Interpreter (CEK)"},
     "julc-java": {"lang": "Java", "runtime": "GraalVM", "model": "Interpreter (CEK)"},
-    "chrysalis": {"lang": "C#", "runtime": ".NET 10 (JIT)", "model": "Interpreter (CEK)"},
-    "chrysalis-aot": {"lang": "C#", "runtime": ".NET 10 (NativeAOT)", "model": "Interpreter (CEK)"},
+    "chrysalis": {"lang": "C#", "runtime": ".NET 11 (JIT)", "model": "Interpreter (CEK)"},
+    "chrysalis-aot": {"lang": "C#", "runtime": ".NET 11 (NativeAOT)", "model": "Interpreter (CEK)"},
     "plutuz": {"lang": "Zig", "runtime": "native", "model": "Interpreter (CEK)"},
     "uplc-turbo-bc": {"lang": "Rust", "runtime": "native", "model": "Bytecode VM (UPLC → bytecode)"},
     "llvm-uplc-jit": {"lang": "C / C++", "runtime": "native (LLVM 22 LLJIT)", "model": "JIT compiler (UPLC → native code)"},
@@ -245,15 +245,15 @@ VM_SOURCES = {
         "release": "https://github.com/IntersectMBO/plutus/releases/tag/{tag}"},
     "scalus-jit": {
         "repo": _SCALUS_REPO, "home": "https://scalus.org",
-        "env": "SCALUS_SHA", "pattern": r"#\s*(v\d+(?:\.\d+)+)", "tag": "v1.5.0",
+        "env": "SCALUS_SHA", "pattern": r"#\s*(v\d+(?:\.\d+)+)", "tag": "v1.6.0",
         "release": _SCALUS_REPO + "/releases/tag/{tag}"},
     "scalus-cek": {
         "repo": _SCALUS_REPO, "home": "https://scalus.org",
-        "env": "SCALUS_VERSION", "pattern": r"^(\d+(?:\.\d+)+)", "tag": "1.5.0", "version": "v{tag}",
+        "env": "SCALUS_VERSION", "pattern": r"^(\d+(?:\.\d+)+)", "tag": "1.6.0", "version": "v{tag}",
         "release": _SCALUS_REPO + "/releases/tag/v{tag}"},
     "scalus-js": {
         "repo": _SCALUS_REPO, "home": "https://scalus.org",
-        "env": "SCALUS_JS_VERSION", "pattern": r"^(\d+(?:\.\d+)+)", "tag": "1.5.0", "version": "scalus {tag} (npm)",
+        "env": "SCALUS_JS_VERSION", "pattern": r"^(\d+(?:\.\d+)+)", "tag": "1.6.0", "version": "scalus {tag} (npm)",
         "release": _SCALUS_REPO + "/releases/tag/v{tag}"},
     "aiken": {
         "repo": "https://github.com/aiken-lang/aiken", "home": "https://aiken-lang.org",
@@ -262,17 +262,17 @@ VM_SOURCES = {
     "aiken-wasm": {
         "repo": "https://github.com/Anastasia-Labs/lucid-evolution",
         "home": "https://anastasia-labs.github.io/lucid-evolution/",
-        "env": "LUCID_UPLC_VERSION", "pattern": r"^(\d+(?:\.\d+)+)", "tag": "0.4.0",
+        "env": "LUCID_UPLC_VERSION", "pattern": r"^(\d+(?:\.\d+)+)", "tag": "0.5.3",
         "version": "@lucid-evolution/uplc {tag}",
         "release": "https://github.com/Anastasia-Labs/lucid-evolution/releases/tag/@lucid-evolution/uplc@{tag}"},
     "amaru-uplc": {
         "repo": "https://github.com/pragma-org/amaru", "home": None,
-        "env": "AMARU_UPLC_VERSION", "pattern": r"^(\d+(?:\.\d+)+)", "tag": "0.6.0",
-        "version": "amaru-uplc {tag}",
-        "release": "https://crates.io/crates/amaru-uplc/{tag}"},
+        "env": "AMARU_UPLC_SHA", "pattern": r"#\s*(v\d+(?:\.\d+)+)", "tag": "v10.11.20261224",
+        "version": "Amaru {tag}",
+        "release": "https://github.com/pragma-org/amaru/releases/tag/{tag}"},
     "plutigo": {
         "repo": "https://github.com/blinklabs-io/plutigo", "home": None,
-        "env": "PLUTIGO_SHA", "pattern": r"#\s*(v\d+(?:\.\d+)+)", "tag": "v0.13.1",
+        "env": "PLUTIGO_SHA", "pattern": r"#\s*(v\d+(?:\.\d+)+)", "tag": "v0.13.6",
         "release": "https://github.com/blinklabs-io/plutigo/releases/tag/{tag}"},
     "blaze-jsc": {
         "repo": _BLAZE_REPO, "home": "https://blaze.butane.dev",
@@ -286,15 +286,15 @@ VM_SOURCES = {
         "release": _BLAZE_REPO + "/releases/tag/@blaze-cardano/plutus@{tag}"},
     "julc-java": {
         "repo": "https://github.com/bloxbean/julc", "home": None,
-        "env": "JULC_VERSION", "pattern": r"^(\d+\.\d+\.\d+-pre\d+)", "tag": "0.1.0-pre19", "version": "v{tag}",
+        "env": "JULC_VERSION", "pattern": r"^(\d+\.\d+\.\d+-pre\d+)", "tag": "0.1.0-pre24", "version": "v{tag}",
         "release": "https://github.com/bloxbean/julc/releases/tag/v{tag}"},
     "chrysalis": {
         "repo": "https://github.com/SAIB-Inc/Chrysalis", "home": None,
-        "env": "CHRYSALIS_VERSION", "pattern": r"^(\S+)", "tag": "1.7.14-alpha", "version": "Chrysalis.Plutus {tag} (NuGet)",
+        "env": "CHRYSALIS_VERSION", "pattern": r"^(\S+)", "tag": "2.1.0-alpha", "version": "Chrysalis.Plutus {tag} (NuGet)",
         "release": "https://www.nuget.org/packages/Chrysalis.Plutus/{tag}"},
     "chrysalis-aot": {
         "repo": "https://github.com/SAIB-Inc/Chrysalis", "home": None,
-        "env": "CHRYSALIS_VERSION", "pattern": r"^(\S+)", "tag": "1.7.14-alpha", "version": "Chrysalis.Plutus {tag} (NuGet)",
+        "env": "CHRYSALIS_VERSION", "pattern": r"^(\S+)", "tag": "2.1.0-alpha", "version": "Chrysalis.Plutus {tag} (NuGet)",
         "release": "https://www.nuget.org/packages/Chrysalis.Plutus/{tag}"},
     # No release: the pin is a main commit; the version is its short SHA, linked to the commit.
     "plutuz": {
@@ -371,9 +371,9 @@ def vm_links(env: dict[str, str]) -> dict[str, dict]:
     the .env pin when its pattern matches, else from VM_SOURCES."""
     out = {}
     for vm, s in VM_SOURCES.items():
-        # Runs before the rename have UPLC_TURBO_SHA instead of AMARU_UPLC_VERSION. Preserve their
+        # Runs before the rename have UPLC_TURBO_SHA instead of AMARU_UPLC_SHA. Preserve their
         # historical source link while exposing it under the canonical VM id.
-        if vm == "amaru-uplc" and not env.get("AMARU_UPLC_VERSION") and env.get("UPLC_TURBO_SHA"):
+        if vm == "amaru-uplc" and not env.get("AMARU_UPLC_SHA") and env.get("UPLC_TURBO_SHA"):
             s = {
                 "repo": "https://github.com/pragma-org/uplc", "home": None,
                 "env": "UPLC_TURBO_SHA", "pattern": r"#\s*(amaru-uplc-v\d+(?:\.\d+)+)",

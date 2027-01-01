@@ -91,24 +91,24 @@ What changed:
 | Image | VM | Language | Benchmark framework | Project | Pinned version |
 |---|---|---|---|---|---|
 | `haskell` | plutus-core | Haskell | Criterion | [IntersectMBO/plutus](https://github.com/IntersectMBO/plutus) | [1.71.0.0](https://github.com/IntersectMBO/plutus/releases/tag/1.71.0.0) |
-| `scalus-cek` | Scalus CEK | Scala / GraalVM 25 | JMH (`images/jvm-base`) | [scalus3/scalus](https://github.com/scalus3/scalus) | [v1.5.0](https://github.com/scalus3/scalus/releases/tag/v1.5.0) |
-| `scalus-jit` | Scalus JIT (UPLC → JVM bytecode), [experimental](#experimental), not ranked | Scala / GraalVM 25 | JMH (`images/jvm-base`) | [scalus3/scalus](https://github.com/scalus3/scalus) | [v1.5.0](https://github.com/scalus3/scalus/releases/tag/v1.5.0) |
-| `scalus-js` | Scalus.js | Scala.js / Node.js | shared Node.js loop (`images/node-base`) | [scalus3/scalus](https://github.com/scalus3/scalus) | npm `scalus` [1.5.0](https://github.com/scalus3/scalus/releases/tag/v1.5.0) |
+| `scalus-cek` | Scalus CEK | Scala / GraalVM 25 | JMH (`images/jvm-base`) | [scalus3/scalus](https://github.com/scalus3/scalus) | [v1.6.0](https://github.com/scalus3/scalus/releases/tag/v1.6.0) |
+| `scalus-jit` | Scalus JIT (UPLC → JVM bytecode), [experimental](#experimental), not ranked | Scala / GraalVM 25 | JMH (`images/jvm-base`) | [scalus3/scalus](https://github.com/scalus3/scalus) | [v1.6.0](https://github.com/scalus3/scalus/releases/tag/v1.6.0) |
+| `scalus-js` | Scalus.js | Scala.js / Node.js | shared Node.js loop (`images/node-base`) | [scalus3/scalus](https://github.com/scalus3/scalus) | npm `scalus` [1.6.0](https://github.com/scalus3/scalus/releases/tag/v1.6.0) |
 | `aiken` | Aiken uplc | Rust | Criterion.rs | [aiken-lang/aiken](https://github.com/aiken-lang/aiken) | [v1.1.24](https://github.com/aiken-lang/aiken/releases/tag/v1.1.24) |
-| `aiken-wasm` | Aiken uplc as WASM (Lucid Evolution), badge "decode cached (by the library)" | Rust → WASM / Node.js | shared Node.js loop (`images/node-base`) | [Anastasia-Labs/lucid-evolution](https://github.com/Anastasia-Labs/lucid-evolution/tree/main/packages/uplc) | npm `@lucid-evolution/uplc` [0.4.0](https://github.com/Anastasia-Labs/lucid-evolution/releases/tag/%40lucid-evolution%2Fuplc%400.4.0) |
-| `amaru-uplc` | amaru-uplc (Amaru) | Rust | Criterion.rs | [pragma-org/amaru](https://github.com/pragma-org/amaru) | [`amaru-uplc` 0.6.0 (Amaru v10.11.20261105)](https://github.com/pragma-org/amaru/releases/tag/v10.11.20261105) |
-| `plutigo` | Plutigo (Dingo) | Go | testing.B | [blinklabs-io/plutigo](https://github.com/blinklabs-io/plutigo) | [v0.13.1](https://github.com/blinklabs-io/plutigo/releases/tag/v0.13.1) |
+| `aiken-wasm` | Aiken uplc as WASM (Lucid Evolution), badge "decode cached (by the library)" | Rust → WASM / Node.js | shared Node.js loop (`images/node-base`) | [Anastasia-Labs/lucid-evolution](https://github.com/Anastasia-Labs/lucid-evolution/tree/main/packages/uplc) | npm `@lucid-evolution/uplc` [0.5.3](https://github.com/Anastasia-Labs/lucid-evolution/releases/tag/%40lucid-evolution%2Fuplc%400.5.3) |
+| `amaru-uplc` | amaru-uplc (Amaru) | Rust | Criterion.rs | [pragma-org/amaru](https://github.com/pragma-org/amaru) | [Amaru v10.11.20261224](https://github.com/pragma-org/amaru/releases/tag/v10.11.20261224) |
+| `plutigo` | Plutigo (Dingo) | Go | testing.B | [blinklabs-io/plutigo](https://github.com/blinklabs-io/plutigo) | [v0.13.6](https://github.com/blinklabs-io/plutigo/releases/tag/v0.13.6) |
 | `blaze-v8` | blaze-plutus on Node (V8), [experimental](#experimental), not ranked | TypeScript | shared Node.js loop (`images/node-base`) | [butaneprotocol/blaze-cardano](https://github.com/butaneprotocol/blaze-cardano) | [@blaze-cardano/plutus 0.1.1](https://github.com/butaneprotocol/blaze-cardano/releases/tag/%40blaze-cardano%2Fplutus%400.1.1) |
-| `chrysalis` | Chrysalis CEK, [experimental](#experimental), not ranked | C# / .NET 10 (JIT) | BenchmarkDotNet | [SAIB-Inc/Chrysalis](https://github.com/SAIB-Inc/Chrysalis) | NuGet `Chrysalis.Plutus` [1.7.14-alpha](https://www.nuget.org/packages/Chrysalis.Plutus/1.7.14-alpha) (pre-release) |
-| `chrysalis-aot` | Chrysalis CEK, [experimental](#experimental), not ranked | C# / .NET 10 (NativeAOT) | BenchmarkDotNet | [SAIB-Inc/Chrysalis](https://github.com/SAIB-Inc/Chrysalis) | NuGet `Chrysalis.Plutus` [1.7.14-alpha](https://www.nuget.org/packages/Chrysalis.Plutus/1.7.14-alpha) (pre-release) |
-| `julc-java` | Julc Java CEK, [experimental](#experimental), not ranked | Java / GraalVM 25 | JMH (`images/jvm-base`) | [bloxbean/julc](https://github.com/bloxbean/julc) | [v0.1.0-pre19](https://github.com/bloxbean/julc/releases/tag/v0.1.0-pre19) (pre-release) |
+| `chrysalis` | Chrysalis CEK, [experimental](#experimental), not ranked | C# / .NET 11 (JIT) | BenchmarkDotNet | [SAIB-Inc/Chrysalis](https://github.com/SAIB-Inc/Chrysalis) | NuGet `Chrysalis.Plutus` [2.1.0-alpha](https://www.nuget.org/packages/Chrysalis.Plutus/2.1.0-alpha) (pre-release) |
+| `chrysalis-aot` | Chrysalis CEK, [experimental](#experimental), not ranked | C# / .NET 11 (NativeAOT) | BenchmarkDotNet | [SAIB-Inc/Chrysalis](https://github.com/SAIB-Inc/Chrysalis) | NuGet `Chrysalis.Plutus` [2.1.0-alpha](https://www.nuget.org/packages/Chrysalis.Plutus/2.1.0-alpha) (pre-release) |
+| `julc-java` | Julc Java CEK, [experimental](#experimental), not ranked | Java / GraalVM 25 | JMH (`images/jvm-base`) | [bloxbean/julc](https://github.com/bloxbean/julc) | [v0.1.0-pre24](https://github.com/bloxbean/julc/releases/tag/v0.1.0-pre24) (pre-release) |
 | `plutuz` | Plutuz CEK, [experimental](#experimental), not ranked | Zig | own timing loop | [utxo-company/plutuz](https://github.com/utxo-company/plutuz) | `main` [33b812d](https://github.com/utxo-company/plutuz/commit/33b812dbcf88f6851286e54cb93a4a443353f94c) (no release) |
 | `uplc-turbo-bc` | amaru-uplc bytecode VM, [experimental](#experimental), not ranked | Rust | Criterion.rs | [jonathanlim222/uplc](https://github.com/jonathanlim222/uplc) (fork) | [069cef5](https://github.com/jonathanlim222/uplc/commit/069cef5684d57064d040ab498a5d2eac01e63275) (no release) |
 | `llvm-uplc-jit` | llvm-uplc (UPLC → native code JIT), [experimental](#experimental), not ranked | C++ / LLVM 22 | own timing loop (uplcbench) | [SeungheonOh/llvm-uplc](https://github.com/SeungheonOh/llvm-uplc) | `main` [6bcef67](https://github.com/SeungheonOh/llvm-uplc/commit/6bcef67ce1995d232327f13d9080fe2f0261a55c) (no release) |
 
 That is 15 VMs in 13 images: `scripts/images.sh list` prints them. The pins are in [`.env`](.env).
 
-The `aiken-wasm` row times the published npm package `@lucid-evolution/uplc` 0.4.0 as is. The
+The `aiken-wasm` row times the published npm package `@lucid-evolution/uplc` 0.5.3 as is. The
 package is built from [colll78/aiken](https://github.com/colll78/aiken): aiken main after v1.1.24,
 plus fixes. The package caches the decoded program, and it has no switch to turn the cache off.
 So after the first call its timed loop does not decode again. The row has the badge "decode
@@ -132,7 +132,7 @@ is left out. A row with no passing script is listed as "failed check".
 |---|---|
 | `scalus-jit` | The `scalus-uplc-jit-compiler` module is published to Maven since Scalus v1.4.1, but it has no downstream users yet. Its timed loop runs the compiled script: badge "decode and compile excluded". So its time is shown only as an eval-only time. |
 | `blaze-v8` | No released project outside the Blaze repo depends on `@blaze-cardano/plutus` 0.1.1. Blaze itself evaluates scripts with `@blaze-cardano/vm`, which wraps the Aiken `uplc` crate as WASM. It moves to the ranking when a project depends on it. |
-| `chrysalis`, `chrysalis-aot` | Pre-release only. The NuGet package `Chrysalis.Plutus` has only `-alpha` versions (1.7.14-alpha or newer); the one stable version, 1.7.1, is unlisted. Pinned to the newest pre-release tag. |
+| `chrysalis`, `chrysalis-aot` | Pre-release only. The NuGet package `Chrysalis.Plutus` has only `-alpha` versions (2.1.0-alpha is the newest); the one stable version, 1.7.1, is unlisted. Pinned to the newest pre-release tag. |
 | `julc-java` | Pre-release only (`0.1.0-preNN`). Pinned to the newest pre-release tag. |
 | `plutuz` | No release: no tags or releases on GitHub. Pinned to a `main` commit. |
 | `uplc-turbo-bc` | amaru-uplc bytecode mode. No release has it: the mode is only in the fork [jonathanlim222/uplc](https://github.com/jonathanlim222/uplc) (closed PR pragma-org/uplc#47). Pinned to a commit of the fork. |

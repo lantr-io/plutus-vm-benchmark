@@ -47,7 +47,7 @@ Experimental section (see [Inclusion rules](#inclusion-rules)).
 
 ### Cached decode
 
-The published npm package `@lucid-evolution/uplc` 0.4.0 (the `aiken-wasm` row) caches the decoded
+The published npm package `@lucid-evolution/uplc` 0.5.3 (the `aiken-wasm` row) caches the decoded
 program, and it has no switch to turn the cache off. The harness uses the package as is. After the
 first call, its timed loop does not decode the script again: it hashes the flat bytes, finds the
 decoded program in the cache and evaluates it. So its time is hash + evaluation, an eval-only time
@@ -75,7 +75,7 @@ eval only (D21: its decode runs outside the timed loop):
 | Badge | Meaning | Example |
 |---|---|---|
 | decode and compile excluded | The decode and the compile run once per script, before timing | Scalus JIT |
-| decode cached (by the library) | The library caches the decoded program; the harness cannot turn the cache off | Aiken WASM (`@lucid-evolution/uplc` 0.4.0) |
+| decode cached (by the library) | The library caches the decoded program; the harness cannot turn the cache off | Aiken WASM (`@lucid-evolution/uplc` 0.5.3) |
 
 The page shows an unranked "Experimental" section (spec D22). It holds VMs that miss rule 1 or
 rule 2. Each is pinned by full commit SHA, on any branch. Each row shows its reason:
@@ -268,9 +268,9 @@ Decisions D13 to D17 of the
   call-depth limit needs. Tuning flags (compact object headers, inlining limits, code cache) gave
   no speed-up on GraalVM 25 in a test on 5 scripts (2026-10-24): CEK within ±2 %, JIT 2–5 % slower.
 
-  In particular, amaru-uplc is built with `--feature malachite` enabled, which
-  is not the default integer backends for the library but matches what is used
-  in production in the distributed binary.
+  In particular, amaru-uplc is built from the source of the Amaru release with
+  `--features malachite`. That is not the default integer backend of the library,
+  but it is the one of the released Amaru binaries.
 - **Inclusion rules (D17)**: a ranked VM has a published release, a downstream user today, and
   passes the gate. See [Inclusion rules](#inclusion-rules).
 

@@ -1,4 +1,4 @@
-// plutus-vm-benchmark harness for the released amaru-uplc crate. docs/IMAGE_CONTRACT.md, spec
+// plutus-vm-benchmark harness for amaru-uplc, built in the workspace of the Amaru release. docs/IMAGE_CONTRACT.md, spec
 // D3/D4/D11.
 //
 // Parameters (check/README.md, "Evaluation parameters"): PlutusV3, protocol version 11,
@@ -31,7 +31,6 @@ use amaru_uplc::{
     flat,
     machine::{CostModel, ExBudget},
 };
-use bumpalo::Bump;
 use criterion::Criterion;
 use std::{fs, io::Write, path::PathBuf};
 
@@ -97,7 +96,7 @@ fn check(out: &str) {
     let mainnet = load_cost_model();
     let default_cost_model = CostModel::v3();
     let mainnet_cost_model = CostModel::new(PlutusVersion::V3, PROTOCOL_VERSION_11, &mainnet);
-    let mut arena = Arena::from_bump(Bump::with_capacity(1_048_576));
+    let mut arena = Arena::with_capacity(1_048_576);
     let mut csv = String::from("vm,script,status,cpu,mem\n");
     for (name, bytes) in scripts() {
         let result = eval_once(&arena, &bytes, &default_cost_model);
@@ -130,7 +129,7 @@ fn check(out: &str) {
 fn bench(c: &mut Criterion, loops: &[&str]) {
     let mainnet = load_cost_model();
     let cost_model = CostModel::new(PlutusVersion::V3, PROTOCOL_VERSION_11, &mainnet);
-    let mut arena = Arena::from_bump(Bump::with_capacity(10_485_760));
+    let mut arena = Arena::with_capacity(10_485_760);
     for (name, bytes) in scripts() {
         // A panic inside b.iter would abort the whole run: evaluate once first, skip on failure.
         let first = eval_once(&arena, &bytes, &cost_model);
@@ -143,8 +142,8 @@ fn bench(c: &mut Criterion, loops: &[&str]) {
         }
         if loops.contains(&"d3") {
             println!("PVB_LOOP d3 {name}");
-            let mut decode_arena = Arena::from_bump(Bump::with_capacity(10_485_760));
-            let mut eval_arena = Arena::from_bump(Bump::with_capacity(10_485_760));
+            let mut decode_arena = Arena::with_capacity(10_485_760);
+            let mut eval_arena = Arena::with_capacity(10_485_760);
             c.bench_function(&name, |b| {
                 b.iter(|| {
                     let (program, _) = flat::decode::<DeBruijn>(
@@ -165,7 +164,7 @@ fn bench(c: &mut Criterion, loops: &[&str]) {
         if loops.contains(&"eval") {
             println!("PVB_LOOP eval {name}");
             // The decoded program lives in its own arena for the whole benchmark of this script.
-            let program_arena = Arena::from_bump(Bump::with_capacity(10_485_760));
+            let program_arena = Arena::with_capacity(10_485_760);
             let (program, _) = flat::decode::<DeBruijn>(
                 &program_arena,
                 &bytes,
@@ -173,7 +172,7 @@ fn bench(c: &mut Criterion, loops: &[&str]) {
                 PROTOCOL_VERSION_11,
             )
             .expect("decode");
-            let mut eval_arena = Arena::from_bump(Bump::with_capacity(10_485_760));
+            let mut eval_arena = Arena::with_capacity(10_485_760);
             let mut group = c.benchmark_group("eval");
             group.bench_function(&name, |b| {
                 b.iter(|| {
