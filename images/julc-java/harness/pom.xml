@@ -12,7 +12,7 @@
     <packaging>jar</packaging>
 
     <properties>
-        <julc.version>0.1.0-pre19</julc.version>
+        <julc.version>0.1.0-pre24</julc.version>
         <jmh.version>1.37</jmh.version>
         <!-- Julc is Java 25 bytecode. -->
         <maven.compiler.release>25</maven.compiler.release>

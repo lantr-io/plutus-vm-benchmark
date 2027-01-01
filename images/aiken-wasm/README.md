@@ -13,7 +13,7 @@ scripts/images.sh build aiken-wasm
 scripts/run-images.sh results/<date> aiken-wasm
 ```
 
-`@lucid-evolution/uplc` 0.4.0 is built from `colll78/aiken@28e42883` (`uplc_build_info()`): aiken
+`@lucid-evolution/uplc` 0.5.3 is built from `colll78/aiken@2b206fb3` (`uplc_build_info()`): aiken
 `main` after v1.1.24 plus fixes for protocol versions 11 and 12. That code has the CEK fixes that
 the v1.1.24 release lacks, so the `aiken` (native, v1.1.24) and `aiken-wasm` rows are different
 code, not only different targets. The image build fails if the package's self-test

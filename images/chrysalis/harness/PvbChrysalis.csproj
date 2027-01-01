@@ -8,7 +8,7 @@
   -->
   <PropertyGroup>
     <OutputType>Exe</OutputType>
-    <TargetFramework>net10.0</TargetFramework>
+    <TargetFramework>net11.0</TargetFramework>
     <ImplicitUsings>enable</ImplicitUsings>
     <Nullable>enable</Nullable>
     <AssemblyName>pvb-chrysalis</AssemblyName>
@@ -21,6 +21,9 @@
   <ItemGroup>
     <PackageReference Include="Chrysalis.Plutus" Version="$(CHRYSALIS_VERSION)" />
     <PackageReference Include="BenchmarkDotNet" Version="0.15.8" />
+    <!-- Build time only: lets Program.cs call the internal members it names. -->
+    <PackageReference Include="Krafs.Publicizer" Version="2.3.2" PrivateAssets="all" />
+    <Publicize Include="Chrysalis.Plutus" />
   </ItemGroup>
 
 </Project>
